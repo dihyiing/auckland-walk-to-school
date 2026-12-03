@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can they walk to it?</title>
+<meta name="description" content="Can Auckland children walk, safely, to the state primary school whose home zone guarantees them a place?">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="map" aria-label="Map of Auckland primary school home zones"></div>
+
+<aside id="panel">
+  <button id="toggle" aria-expanded="true" aria-controls="panel-body">Hide</button>
+  <h1>Can they walk to it?</h1>
+  <div id="panel-body">
+    <p class="lede">For each Auckland state primary school with a home zone: how many of the children who live in the zone could walk to it, and how many would cross a busy road where no marked crossing is mapped.</p>
+
+    <fieldset id="metrics">
+      <legend>Colour zones by</legend>
+      <label><input type="radio" name="metric" value="b13" checked> Within 1.3 km walk</label>
+      <label><input type="radio" name="metric" value="b32"> 2.3–3.2 km “squeeze band”</label>
+      <label><input type="radio" name="metric" value="other"> Nearest school is another zone</label>
+      <label><input type="radio" name="metric" value="cross"> Route crosses a busy road unprotected</label>
+    </fieldset>
+    <p id="metric-note" class="note"></p>
+    <div id="legend" aria-live="polite"></div>
+    <label class="check"><input type="checkbox" id="show-crossings" checked> Busy-road crossings with no marked crossing mapped (top 200, sized by children)</label>
+
+    <details>
+      <summary>What this is, and what it is not</summary>
+      <p>Children are estimated from census counts and spread over residential addresses; walking distances follow the street and path network to the school gate. Shares are of the estimated primary-age children living in each zone.</p>
+      <p><strong>This is not a school-choice or house-hunting tool.</strong> Zone boundaries are approximate and change; always confirm an address with the school. A “crossing hotspot” means no marked crossing, signals or school patrol is mapped there in OpenStreetMap or Auckland Transport records; one may still exist on the street.</p>
+      <p>Zones with fewer than 20 estimated children are grey.</p>
+    </details>
+
+    <p class="attrib">Data: Ministry of Education (school zones, directory); LINZ (addresses); Stats NZ (census); NZTA (Crash Analysis System); University of Otago (NZDep); © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> (ODbL). Basemap: <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a>.</p>
+  </div>
+</aside>
+
+<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+[project]
+name = "schoolwalk"
+version = "0.1.0"
+description = "Can Auckland children walk to the school they are guaranteed a place at?"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "geopandas>=1.0",
+    "shapely>=2.0",
+    "pyproj>=3.6",
+    "pyogrio>=0.10",
+    "pyarrow>=17",
+    "scipy>=1.13",
+    "networkx>=3.3",
+    "osmnx>=2.0",
+    "matplotlib>=3.9",
+    "requests>=2.32",
+    "openpyxl>=3.1.5",
+    "pillow>=10",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.3"]
+
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/schoolwalk"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

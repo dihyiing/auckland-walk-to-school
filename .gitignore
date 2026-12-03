@@ -1,0 +1,12 @@
+# Raw and derived data are never committed: rebuild them with the fetch scripts.
+/data/
+/cache/
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env.*
+.DS_Store
+*.log
+.claude/
