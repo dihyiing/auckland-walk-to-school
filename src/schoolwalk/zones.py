@@ -95,6 +95,10 @@ def one_zone_per_school(z: gpd.GeoDataFrame) -> gpd.GeoDataFrame:
         junior = g[g.PolyName.str.contains(r"(?:yrs?|years?)\s*1\s*-\s*6", case=False, regex=True)]
         if len(junior) == 1:
             out.append(junior)
+        elif g.PolyName.str.contains("extension", case=False).sum() != len(g) - 1:
+            # Neither known case: do not guess which polygons belong together.
+            sys.exit(f"school {g.SchoolID.iloc[0]} has {len(g)} zone polygons of an unknown kind: "
+                     f"{list(g.PolyName)}; decide how to combine them in one_zone_per_school")
         else:
             first = g.iloc[[0]].copy()
             first["geometry"] = [g.union_all()]

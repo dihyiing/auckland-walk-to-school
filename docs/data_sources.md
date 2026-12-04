@@ -1,7 +1,7 @@
 # Data sources
 
 Checked 3 December 2026. Every scripted fetch is logged with URL, date and the SHA-256 of the saved file in
-`data/raw/manifest.csv`; the two manual downloads and the aerial clips are not.
+`data/raw/manifest.csv`; the two manual downloads and the aerial clips are not. `outputs/inputs.csv` is the published copy: the latest fetch of each source, plus the two manual files with their checksums.
 
 | Data | Publisher | Access | Licence | Notes |
 |---|---|---|---|---|
@@ -15,8 +15,11 @@ Checked 3 December 2026. Every scripted fetch is logged with URL, date and the S
 | Crash Analysis System | NZ Transport Agency | NZTA's public ArcGIS service `CAS_Data_Public` (no key) | CC BY 4.0 ([ArcGIS item](https://www.arcgis.com/home/item.html?id=8d684f1841fa4dbea6afaefc8a1ba0fc), checked 4 Dec 2026) | Crashes involving a pedestrian or cyclist, 2016 on. Confidentialised; about one month behind. |
 | Crossings and traffic signals | OpenStreetMap contributors | Overpass API, nodes tagged `highway=crossing`, `highway=traffic_signals` or `crossing=*` | ODbL | Includes crossing ways (`footway=crossing`). `crossing=unmarked`, `informal`, `no` and crossings with no type do not count as protection, nor does a crossing that is not on a busy road. Mapping is incomplete. |
 | Road assets: signs and controlled intersections | Auckland Transport | AT's public ArcGIS service `RoadingService` (no key), layers Signs (school patrol and kea crossing signs only) and Controlled Intersections (`controlled = 'Yes'`) | CC BY 4.0 ([ArcGIS item](https://www.arcgis.com/home/item.html?id=d43c489e7027489b88bcdedffc3be6c6), checked 4 Dec 2026) | From AT's RAMM asset database. Used only to mark busy-road crossings as protected. |
+| NZ Facilities, school grounds | Toitū Te Whenua LINZ | LINZ's public ArcGIS service `LINZ_NZ_Facilities` (no key), `use_ = 'School'` | CC BY 4.0 ([layer 105588](https://data.linz.govt.nz/layer/105588-nz-facilities/)) | Used only to check each school's point against its grounds (`schoolwalk.checks points`). |
+| 2023 Census totals by topic for individuals by SA2, part 2 | Stats NZ | Stats NZ's public ArcGIS service (no key) | CC BY 4.0 | Main means of travel to education by usual residence; used only for the plausibility check (`schoolwalk.checks travel`). |
 | Aerial imagery 2024-25 (urban, about 7 cm) | Auckland Council | Auckland Council's public map service `Basemap/AerialBasemap` (no key) | CC BY 4.0: the same imagery is published by LINZ as [Auckland 0.075m Urban Aerial Photos (2024-2025)](https://data.linz.govt.nz/layer/121752), captured for Auckland Council (checked 4 Dec 2026) | Used only for the desk check of the top hotspots; the clips stay in `data/` and are not published. |
 
-Not used: the EagleGIS "NZ School Enrolment Zones" layer is generalised for
-cartography and under Eagle Technology's own terms of use; at most it serves as a
-visual cross-check.
+Not kept: Eagle Technology's "NZ School Zone boundaries" layer is under Eagle's own
+terms of use. `schoolwalk.checks zones` reads it once to compare each zone's shape with
+the Ministry's file and writes only the summary figures; nothing from the layer is saved
+or published.

@@ -1,0 +1,38 @@
+{
+ "school_points": {
+  "source": "LINZ NZ Facilities, fetched 2026-12-04",
+  "schools": 286,
+  "no_grounds_on_record": 5,
+  "point_inside_grounds": 275,
+  "point_outside_grounds": 6,
+  "furthest_outside_m": 37,
+  "inside_median_m_from_edge": 17,
+  "inside_p90_m_from_edge": 42
+ },
+ "zone_polygons": {
+  "source": "Eagle Technology NZ School Zone boundaries, read 2026-12-04, not kept",
+  "zones": 286,
+  "in_both": 286,
+  "only_in_ministry_file": [],
+  "mismatch_median_pct": 0.28,
+  "mismatch_p90_pct": 0.55,
+  "over_1pct": {
+   "1219": 52.9,
+   "1567": 23.4,
+   "565": 5.1,
+   "1579": 1.9,
+   "6921": 1.6
+  }
+ },
+ "walking_in_census": {
+  "source": "2023 Census, main means of travel to education by usual residence, SA2; fetched 2026-12-04",
+  "sa2_compared": 577,
+  "spearman_rho": 0.55,
+  "p_value": 2e-46,
+  "median_walk_share_where_under_half_within_1300m": 0.063,
+  "sa2_under_half": 156,
+  "median_walk_share_where_90pct_within_1300m": 0.217,
+  "sa2_90pct": 218,
+  "note": "census counts students of every age who travel to study; a plausibility check, not a calibration"
+ }
+}

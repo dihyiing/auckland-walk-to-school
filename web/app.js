@@ -30,7 +30,7 @@ const METRICS = {
 
 const pct = (v) => (v == null ? "–" : `${Math.round(v * 100)}%`);
 const km = (m) => (m == null ? "–" : `${(m / 1000).toFixed(1)} km`);
-const num = (n) => (n == null ? "–" : n.toLocaleString("en-NZ"));
+const num = (n) => (n == null ? "–" : esc(Number(n).toLocaleString("en-NZ")));
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
 function fillExpr(key) {

@@ -9,6 +9,9 @@ Usage:
   uv run python -m schoolwalk.fetch crossings   # OSM crossings and traffic signals (Overpass)
   uv run python -m schoolwalk.fetch at          # Auckland Transport patrol/kea crossing signs, signals
   uv run python -m schoolwalk.fetch osm         # OSM walking network for the AOI (Overpass; islands kept)
+  uv run python -m schoolwalk.fetch grounds     # LINZ NZ Facilities school grounds (public, no key)
+  uv run python -m schoolwalk.fetch travel      # 2023 Census main means of travel to education by SA2
+  uv run python -m schoolwalk.fetch inputs      # no download: write outputs/inputs.csv from the manifest
 
 Two sources sit behind a browser check that scripts cannot pass, and we do not
 disguise this script as a browser. Download them by hand into data/raw/manual/:
@@ -154,6 +157,38 @@ def fetch_addresses() -> Path:
     return p
 
 
+LINZ_FACILITIES_FS = ("https://services.arcgis.com/xdsHIIxuCWByZiCB/arcgis/rest/services/"
+                      "LINZ_NZ_Facilities/FeatureServer/0")
+
+
+def fetch_grounds() -> Path:
+    """School grounds from LINZ NZ Facilities; source_facility_id is the MoE school number."""
+    a = aoi()
+    g = arcgis_paged(LINZ_FACILITIES_FS, "use_ = 'School'", "source_facility_id,name,use_type,last_modified",
+                     a.total_bounds)
+    p = out_dir("linz_facilities") / "school_grounds_aoi.parquet"
+    g.to_parquet(p)
+    record("linz_facilities", LINZ_FACILITIES_FS, p, len(g))
+    return p
+
+
+STATS_SA2_FS = ("https://services2.arcgis.com/vKb0s8tBIA3bdocZ/arcgis/rest/services/"
+                "2023_Census_totals_by_topic_for_individuals_by_SA2/FeatureServer/3")  # part 2, not clipped
+# Main means of travel to education, by usual residence address, 2023.
+TRAVEL_FIELDS = {"SA22023_V1_00": "sa2", "VAR_2_173": "walk_or_jog", "VAR_2_169": "study_at_home",
+                 "VAR_2_181": "total_stated"}
+
+
+def fetch_travel() -> Path:
+    a = aoi()
+    g = arcgis_paged(STATS_SA2_FS, "1=1", ",".join(TRAVEL_FIELDS), a.total_bounds)
+    g = g.rename(columns=TRAVEL_FIELDS)
+    p = out_dir("statsnz_census_sa2") / "census2023_sa2_travel_to_education.parquet"
+    g.to_parquet(p)
+    record("statsnz_census_sa2", STATS_SA2_FS, p, len(g))
+    return p
+
+
 def fetch_census() -> Path:
     a = aoi()
     g = arcgis_paged(STATS_CENSUS_FS, "1=1", ",".join(CENSUS_FIELDS), a.total_bounds)
@@ -282,9 +317,27 @@ def fetch_osm() -> Path:
     return p
 
 
+def inputs_table() -> Path:
+    """Publish what the results were built from: the latest fetch of each source and the
+    two manual downloads, with dates and checksums. data/ itself is never committed."""
+    from .paths import MANUAL, OUTPUTS
+
+    m = pd.read_csv(MANIFEST).drop_duplicates("source", keep="last")
+    rows = m[["source", "fetched", "url", "rows", "sha256"]].to_dict("records")
+    for f in sorted(MANUAL.iterdir()):
+        if f.is_file() and not f.name.startswith("."):
+            got = dt.date.fromtimestamp(f.stat().st_mtime).isoformat()
+            rows.append({"source": f"manual: {f.name}", "fetched": got, "url": "downloaded by hand, see docs/data_sources.md",
+                         "rows": None, "sha256": sha256(f)})
+    p = OUTPUTS / "inputs.csv"
+    pd.DataFrame(rows).astype({"rows": "Int64"}).to_csv(p, index=False)
+    print(f"wrote {p} ({len(rows)} inputs)")
+    return p
+
+
 if __name__ == "__main__":
-    jobs = {"schools": fetch_schools, "addresses": fetch_addresses, "census": fetch_census, "osm": fetch_osm,
-            "speed": fetch_speed, "crashes": fetch_crashes, "crossings": fetch_crossings, "at": fetch_at}
+    jobs = {"schools": fetch_schools, "addresses": fetch_addresses, "census": fetch_census, "osm": fetch_osm, "grounds": fetch_grounds, "travel": fetch_travel,
+            "speed": fetch_speed, "crashes": fetch_crashes, "crossings": fetch_crossings, "at": fetch_at, "inputs": inputs_table}
     if len(sys.argv) != 2 or sys.argv[1] not in jobs:
         sys.exit(__doc__)
     jobs[sys.argv[1]]()

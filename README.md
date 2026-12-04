@@ -2,7 +2,9 @@
 
 **Can Auckland children walk, safely, to the school they are guaranteed a place at?**
 
-A home zone gives every child who lives inside it the right to enrol at that school.
+A home zone gives every child who lives inside it the right to enrol at that school
+(Education and Training Act 2020, section 74(1)); a child living outside it gets in only
+by ballot or direction (section 74(2)).
 This project asks what that right means on foot: how far the walk really is along
 streets and paths, whether the guaranteed school is the nearest one, and where the
 route to it is hard to walk.
@@ -13,14 +15,20 @@ home zone, walking only. An interactive map of the results is in `web/` (see Rep
 ## Questions
 
 1. **Distance to the guaranteed school.** For every address in a home zone, the walking
-   network distance to the zoned school, in four bands grounded in New Zealand evidence:
+   network distance to the zoned school, in four bands. The first two cut-offs are from
+   Ikeda et al. (2018), a pooled analysis of New Zealand studies in the *Journal of
+   Transport & Health*, as reported in the
+   [NZ Herald](https://www.nzherald.co.nz/nz/what-makes-kiwi-kids-more-likely-to-walk-to-school/535742TC3IGFDTQPDZTMSSAAEQ/);
+   the third is the Ministry of Education's
+   [distance rule for school transport assistance](https://www.education.govt.nz/parents-and-caregivers/schools-year-0-13/available-assistance/school-transport-assistance):
    - up to 1.3 km: walking or cycling to school is most likely;
    - 1.3 to 2.3 km: the odds fall by about a third;
    - 2.3 to 3.2 km: active travel is close to zero, but the home is under the 3.2 km
      threshold for Ministry of Education school transport assistance (Years 1-8);
    - over 3.2 km.
-2. **Guaranteed school vs nearest school.** Where is the nearest school by walking
+2. **Guaranteed school vs nearest school.** Where is the nearest state school by walking
    distance a different school, which a child could only enter by ballot?
+   (State-integrated and private schools are left out of this comparison.)
 3. **The route**: busy-road crossings without a mapped crossing, speed limits and
    pedestrian and cyclist crashes on the walk to the guaranteed school, and which
    street segments the most children would walk along.
@@ -29,7 +37,11 @@ home zone, walking only. An interactive map of the results is in `web/` (see Rep
 
 286 home zones, about 700,000 current addresses and an estimated 168,000 children aged
 5-12. Zones overlap: 13% of addresses lie in two or more, and there a family's nearest
-guaranteed school counts. One of the 286, Te Pae School, opens on 1 January 2027.
+guaranteed school counts. Two of the 286 are zones for 2027: Te Pae School opens on
+1 January 2027, and Western Heights School's amended zone starts that day (the Ministry's
+file holds only the newest version of a zone, so the one in force today is not in it).
+One, Nga Iwi School, has a zone in the file (in effect since April 2023) but no enrolment
+scheme in the Schools Directory of 3 December 2026; it is kept as a zone.
 
 | Walk to the guaranteed school | Share of children | Children (est.) |
 |---|---|---|
@@ -38,23 +50,30 @@ guaranteed school counts. One of the 286, Te Pae School, opens on 1 January 2027
 | 2.3 to 3.2 km: too far to walk, too close for school transport | 3% | 4,900 |
 | over 3.2 km | 4% | 6,200 |
 
-- For 13% of children the nearest school by walking is a school whose zone does not
+- For 13% of children the nearest state school by walking is a school whose zone does not
   cover their home, reachable only by out-of-zone ballot; for those addresses the
   guaranteed school is a median 268 m further. A further 3% live nearest to a school with
-  no zone; 11 of those 27 schools teach in te reo Māori and have their own entry criteria.
+  no zone; 11 of those 25 schools teach in te reo Māori and have their own entry criteria.
 - The "squeeze band" (2.3-3.2 km) concentrates in a few zones, e.g. Henderson Valley
   (57% of children), Alfriston (45%), Albany and Botany Downs (about 30% each).
 - Within the main urban area, more deprived zones have **more** children within 1.3 km
-  (median 90% in zones averaging NZDep 9-10 vs 64% in NZDep 1-3): denser housing and
+  (median 90% in zones whose average NZDep rounds to 9-10 vs 64% where it rounds to 1-3): denser housing and
   smaller zones. Distance alone does not explain lower walking rates in deprived areas;
   the route (traffic, crossings, footpaths) is the next thing to test.
 - Walking routes are a median 1.47 times the straight-line distance.
+
+![Share of children by walking distance to the guaranteed school](outputs/bands.png)
 
 Caveats: children are spread evenly over each SA1's current addresses, residential or
 not; ages 11-12 are counted in every zone, though a contributing school stops at Year 6;
 SA1s whose counts Stats NZ withholds (about 2%) count as zero; 6% of children live within
 30 m of a zone boundary, where zone membership is uncertain; 6,500 address rows more than
-150 m from a mapped walkable street are left out; distances run to the school's point in
+150 m from a mapped walkable street are left out (about 0.8% of children, mostly
+rural: 17 zones lose 10-22% of their address rows, probably their farthest homes, so
+those zones look nearer than they are; see `addresses_excluded` in `zone_summary.csv`);
+four schools at the edge of the study area whose own zones are not loaded always count
+as "another zone" (under 0.1% of children), and two unzoned schools there sit on
+street fragments the network drops, so they are never the nearest; distances run to the school's point in
 the Schools Directory, not to a gate. Outputs: `outputs/`. In `zone_summary.csv` each
 zone counts every child living in it, so children in overlapping zones appear in both.
 
@@ -74,8 +93,10 @@ patrol or kea crossing sign or a signal-controlled intersection or crossing (wit
 30 m). A crossing mapped with no type, or as unmarked, is not protection.
 
 - About **6.8% of children** (roughly 11,400) cross at least one busy road without such a
-  crossing on the shortest walk to their guaranteed school. 64% walk along or across a
-  busy road at some point.
+  crossing on the shortest walk to their guaranteed school. 64% either do that or walk
+  the full length of at least one busy-road segment; the figure leaves out children
+  whose only contact with a busy road is a protected crossing or the segment their home
+  or school stands on.
 - The share **falls** with deprivation: 8-9% in NZDep 1-4 areas, 4% in NZDep 9-10.
   Like distance, the mapped route does not explain lower walking in deprived areas.
 - By zone the share is highest at Vauxhall, Whangaparaoa and Clayton Park (about half
@@ -93,6 +114,18 @@ The 6.8% is a count under one set of rules, not a measurement. It leaves out cro
 the street-centreline network cannot see: a child who walks along a busy road and has
 to change sides, roundabouts, and the mouth of a busy road that ends.
 
+Changing one rule at a time moves it between 6.1% and 7.7%
+(`outputs/route_sensitivity.json`):
+
+| Rule changed | Share of children |
+|---|---|
+| As published | 6.8% |
+| An OpenStreetMap crossing protects within 30 m, not 20 m | 6.6% |
+| ... within 50 m | 6.1% |
+| A crossing mapped with no type counts as protection | 6.2% |
+| A marked crossing on any nearby road counts, not only on a busy road | 6.3% |
+| Variable school-zone limits count at their permanent value, not the low one | 7.7% |
+
 **Desk check from the air (top 40 hotspots).** Each of the 40 busiest crossing points was
 checked on Auckland Council's 2024-25 urban aerial imagery (about 7 cm), within the same
 30 m radius (`outputs/route_hotspot_aerial_check.csv`):
@@ -104,10 +137,11 @@ checked on Auckland Council's 2024-25 urban aerial imagery (about 7 cm), within 
 | A raised table without zebra stripes | 2 | 160 |
 | A zebra crossing | 1 | 150 |
 
-One of the 40 (Tripoli Road, Tāmaki School) has a zebra about 25 m from the point that
-the map data did not credit, and two have a raised table, one of them beside a school and
-possibly a kea crossing. At three more a zebra or signals lies 33-47 m away, outside the
-radius: on the ground some children may walk the extra distance to use it, which the
+One of the 40 (Tripoli Road, Tāmaki School) has a zebra inside the radius. OpenStreetMap
+has it, as a marked crossing 27 m from where the shortest walk crosses, just beyond the
+20 m within which a crossing counts as protecting a point. Two have a raised table, mapped
+as unmarked crossings; neither has an Auckland Transport school patrol or kea crossing
+sign within 30 m. At three more a zebra or signals lies 33-47 m away, outside the radius: on the ground some children may walk the extra distance to use it, which the
 shortest-walk model does not assume. A refuge lets a child cross one direction of traffic
 at a time but gives no priority over cars, so it is not counted as protection. This is a
 check from above, not a site visit: signals are hard to see in aerial images, and
@@ -119,22 +153,68 @@ hotspot needs a site check. Children are assumed to take the shortest walk, and 
 mid-block crossing that is not on the mapped path network is not seen. Speed limits come
 from the register for 74% of street segments.
 
-Outputs: `route_by_zone.csv`, `route_overview.json`, `route_unprotected_crossings.csv`,
-`route_by_nzdep.json`, `route_flows_urban.png`. An interactive map of the zone results and
+![Children per street segment and the busiest unprotected crossings, main urban area](outputs/route_flows_urban.png)
+
+Outputs: `route_by_zone.csv`, `route_overview.json`, `route_sensitivity.json`,
+`route_unprotected_crossings.csv`, `route_by_nzdep.json`, `route_flows_urban.png`. An interactive map of the zone results and
 crossing hotspots is in `web/` (zone-level data and crossing points only). In
 `route_by_zone.csv` and on the map's crossing layer, a child in overlapping zones counts
 only in the zone of the nearer school.
 
-## What this is not
+## Checks against other records
 
-Not a school-choice or house-hunting tool. It carries no school ratings, equity index
-or house prices. Zone polygons are an approximation of each school's published zone
-description: always confirm with the school.
+Three checks of the inputs and results against records this project does not otherwise
+use (`schoolwalk.checks` with `points`, `zones` or `travel`; results in
+`outputs/input_checks.json`). The
+first two follow checks that TEAM (see Related work) documents for the same Ministry
+files; the third follows its comparison of modelled access with Census travel.
+
+- **Where a school is.** Of the 286 schools' points in the Schools Directory, 275 lie
+  inside the school's grounds in LINZ NZ Facilities and 6 lie up to 37 m outside; 5
+  schools have no grounds on record. TEAM moves a point only when it is more than 100 m
+  outside its grounds, so none is moved here. Inside the grounds the point is a median
+  17 m from the edge (90th percentile 42 m): a walk measured to it can differ from the
+  walk to a gate by about that much.
+- **Zone polygons.** Compared school by school with Eagle Technology's separately
+  maintained copy of the zones (as 1 − intersection/union), the median difference is
+  0.28% and the 90th percentile 0.55%. Five zones differ by more than 1%: Balmoral
+  (we keep its Years 1-6 zone, Eagle's copy joins it with the Years 7-8 one), Western
+  Heights, Point View and Stonefields (amended or redrawn in the Ministry's October 2026
+  release) and Wymondley Road (1.9%). Eagle's layer is under its own terms: it is read,
+  compared and discarded, never saved or published.
+- **Do people walk more where the model says school is near?** Across 577 SA2s, the
+  share of children within 1.3 km of their guaranteed school rises with the share of
+  students who walk to their place of study in the 2023 Census (Spearman's rho 0.55).
+  Where under half of children are within 1.3 km the median walking share is 6%; where
+  90% or more are, 22%. The Census counts students of every age, not only primary
+  pupils, so this shows the pattern is plausible; it is not a calibration.
+
+## What this does not do
+
+- **Ballot places and other schools.** Only the guaranteed place is modelled. Places
+  offered outside a zone by ballot, state-integrated schools, kura and schools with no
+  enrolment scheme (which must take any child who applies, section 33) are not counted
+  as a child's school. State schools without a scheme, kura among them, appear in the
+  nearest-school comparison; state-integrated and private schools do not.
+- **Years 7-8 and secondary.** Primary zones only.
+- **The gate.** Walks end at the school's point in the Schools Directory.
+- **Hills, footpaths, lighting.** Distance along mapped streets and paths only; a road
+  without a mapped footpath is assumed walkable.
+- **Where children actually live and how they travel.** Children are spread evenly over
+  each SA1's addresses and assumed to take the shortest walk.
+- **Site conditions.** Crossings come from maps and one desk check from the air.
+- **School choice or house hunting.** No school ratings, equity index or house prices.
+  Zone polygons approximate each school's published zone description: always confirm
+  with the school.
 
 ## Data
 
 See [docs/data_sources.md](docs/data_sources.md). No raw data is committed; the fetch
-scripts rebuild it from public services that need no API key. Two sources must be
+scripts download it again from public services that need no API key. Those services
+serve current data (addresses weekly, the Schools Directory nightly, OpenStreetMap
+continuously), so a rebuild will give slightly different numbers. The aerial check
+table is made by hand and must be redone if the list of hotspots changes. `outputs/inputs.csv` lists
+what these results were built from, with fetch dates and SHA-256 checksums. Two sources must be
 downloaded by hand (see below).
 
 ## Reproduce
@@ -154,15 +234,32 @@ uv run python -m schoolwalk.fetch crashes
 uv run python -m schoolwalk.fetch crossings
 uv run python -m schoolwalk.fetch at
 uv run python -m schoolwalk.route
+uv run python -m schoolwalk.route sensitivity   # the headline share under other rules
+uv run python -m schoolwalk.fetch grounds && uv run python -m schoolwalk.checks points
+uv run python -m schoolwalk.checks zones        # reads Eagle Technology's layer, keeps none of it
+uv run python -m schoolwalk.fetch travel && uv run python -m schoolwalk.checks travel
+uv run python -m schoolwalk.fetch inputs        # outputs/inputs.csv, from the fetch log
 uv run python -m schoolwalk.sitecheck 40   # aerial clips of the top hotspots, kept in data/
 uv run python -m schoolwalk.webmap   # aggregates only, into web/data/
 python3 -m http.server 8767 --bind 127.0.0.1 --directory web   # then open http://127.0.0.1:8767
 ```
 
+Tests use toy data only and need none of the downloads: `uv run pytest`.
+
 ## Related work
 
 - Better Places Lab, *TEAM: Transport Equity and Access Model* (2026): access to the
-  nearest school by walking, cycling and public transport; home zones not yet included.
+  nearest school by walking, cycling and public transport in twenty New Zealand places, by
+  hexagon of about 0.1 km². From version 0.12.0 (November 2026) it can count only the
+  state schools that must take a child ("In zone"); a hexagon cut by a zone line takes
+  the zones most of its residents live in, and TEAM 0.12.1 (13 November 2026,
+  `docs/schools.md`) reports that 11% of Auckland's children aged 5-10 live outside the
+  zones their hexagon is counted in. This project places each address in its zones
+  directly, for one city and walking only, so it skips that step; it has its own
+  uncertainty at zone boundaries (see the caveats). As of 0.12.1 TEAM's documented
+  limits say it does not cover personal safety on the walk. Three
+  checks here follow TEAM's (see Checks against other records).
+  <https://github.com/squirmen/transport-equity-access-model>
 - Yuan & Chuang (2026), *Examining children's active school travel at the neighbourhood
   scale*, Cities & Health: network distance to the nearest school and active travel by SA2.
 - Tang (c. 2020), University of Auckland: home zones of three Auckland primary schools
@@ -178,5 +275,13 @@ Code: MIT (see `LICENSE`). Results in `outputs/` and `web/data/` combine:
 - data under CC BY 4.0 from the Ministry of Education, Toitū Te Whenua LINZ, Stats NZ,
   NZ Transport Agency Waka Kotahi and Auckland Transport (home zones: CC BY 3.0 NZ);
 - NZDep2023, University of Otago, used under its own terms.
+
+- Auckland Council aerial imagery 2024-25 (published by LINZ, CC BY 4.0): what the
+  `aerial_*` columns of the crossing tables record was read from it.
+
+The result tables and map data are offered under CC BY 4.0, except that anything
+derived from OpenStreetMap (walking distances, street flows, crossing points) is under
+the ODbL and must keep the OpenStreetMap attribution. The NZDep averages by zone are
+derived from NZDep2023; check its user's manual before reusing them.
 
 See [docs/data_sources.md](docs/data_sources.md) for each source.

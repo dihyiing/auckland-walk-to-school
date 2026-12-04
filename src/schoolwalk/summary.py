@@ -23,22 +23,28 @@ import pandas as pd
 from .distances import BAND_LABELS, latest
 from .paths import CRS, INTERIM, MANUAL, OUTPUTS, PROCESSED
 
+CREDIT = ("Zones: Ministry of Education (2 Oct 2026). Addresses: LINZ. Children: Stats NZ 2023 Census. "
+          "Network: © OpenStreetMap contributors.")
 MIN_CHILDREN = 20  # zones with fewer estimated children are not ranked
 
 
-def children_per_address() -> gpd.GeoDataFrame:
-    census = gpd.read_parquet(latest("statsnz_census_sa1/*/census2023_sa1_age.parquet")).to_crs(CRS)
+def spread(census: gpd.GeoDataFrame, addr: gpd.GeoDataFrame) -> gpd.GeoDataFrame:
+    """Share each SA1's primary-age children equally among the addresses inside it."""
+    census = census.copy()
     for c in ["pop_2023", "age_5_9", "age_10_14"]:
         census[c] = pd.to_numeric(census[c], errors="coerce").clip(lower=0).fillna(0)  # confidential cells < 0
     census["kids"] = census.age_5_9 + 0.6 * census.age_10_14
     census["sa1"] = census.sa1.astype(str)
-
-    addr = gpd.read_parquet(latest("linz_addresses/*/addresses_aoi.parquet")).to_crs(CRS)
-    addr = addr[addr.address_lifecycle.eq("Current")]
     j = gpd.sjoin(addr[["address_id", "geometry"]], census[["sa1", "kids", "geometry"]], predicate="within")
     n = j.groupby("sa1").address_id.nunique()
     j["w_kids"] = j.kids / j.sa1.map(n)
     return j[["address_id", "sa1", "w_kids", "geometry"]]
+
+
+def children_per_address() -> gpd.GeoDataFrame:
+    census = gpd.read_parquet(latest("statsnz_census_sa1/*/census2023_sa1_age.parquet")).to_crs(CRS)
+    addr = gpd.read_parquet(latest("linz_addresses/*/addresses_aoi.parquet")).to_crs(CRS)
+    return spread(census, addr[addr.address_lifecycle.eq("Current")])
 
 
 def nzdep() -> pd.Series:
@@ -55,6 +61,7 @@ def run() -> None:
 
     ok = np.isfinite(a.d_zoned) & ~a.far_from_street
     print(f"addresses: {len(a):,}; excluded {(~ok).sum():,} (unreached or >150 m from a walkable street)")
+    excluded = (~ok).groupby(a.SchoolID).sum()
     a = a[ok].copy()
     a["band"] = pd.Categorical(a.band, categories=BAND_LABELS)
 
@@ -63,6 +70,7 @@ def run() -> None:
     g = a.groupby("SchoolID")
     s = pd.DataFrame({
         "addresses": g.size(),
+        "addresses_excluded": excluded.reindex(g.size().index).fillna(0).astype(int),
         "children_est": g.w_kids.sum(),
         "median_walk_m": g.d_zoned.median(),
         "median_detour_ratio": g.apply(lambda x: (x.d_zoned / x.d_straight.clip(lower=50)).median()),
@@ -120,8 +128,7 @@ def figures(zones: gpd.GeoDataFrame, s: pd.DataFrame, a: pd.DataFrame) -> None:
                legend_kwds={"shrink": 0.5, "label": "share of children"})
         ax.set_axis_off()
         ax.set_title(title, fontsize=10)
-        fig.text(0.01, 0.01, "Auckland state primary schools with a home zone. Zones: MoE (2 Oct 2026). "
-                 "Network: © OpenStreetMap contributors. Children: Stats NZ 2023 Census.", fontsize=6)
+        fig.text(0.01, 0.01, "Auckland state primary schools with a home zone. " + CREDIT, fontsize=6)
         fig.savefig(OUTPUTS / fname, dpi=200, bbox_inches="tight")
         # Same map zoomed to the main urban area, where most children live.
         xmin, ymin, xmax, ymax = z[z.urban_rural == "Major urban area"].total_bounds
@@ -137,6 +144,7 @@ def figures(zones: gpd.GeoDataFrame, s: pd.DataFrame, a: pd.DataFrame) -> None:
     ax.set_title("Walking distance to the guaranteed school, Auckland", fontsize=10)
     for i, v in enumerate(shares):
         ax.text(i, v + 0.01, f"{v:.0%}", ha="center", fontsize=9)
+    fig.text(0.01, -0.03, CREDIT, fontsize=5)
     fig.savefig(OUTPUTS / "bands.png", dpi=200, bbox_inches="tight")
     plt.close(fig)
 

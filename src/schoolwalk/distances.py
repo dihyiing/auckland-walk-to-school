@@ -58,6 +58,18 @@ def band(d: np.ndarray) -> pd.Categorical:
     return pd.cut(d, bins=edges, labels=BAND_LABELS, right=True)
 
 
+def nearest_kinds(address_id, zone_id, nearest_id, zoned_ids) -> np.ndarray:
+    """Classify each (address, zone) row by what its nearest school is to that address.
+    Zones overlap, so the nearest school may be another one whose zone covers the address."""
+    address_id, zone_id, nearest_id = (np.asarray(x) for x in (address_id, zone_id, nearest_id))
+    pairs = set(zip(address_id.tolist(), zone_id.tolist()))
+    covered = np.fromiter(((i, s) in pairs for i, s in zip(address_id.tolist(), nearest_id.tolist())), bool,
+                          len(address_id))
+    return np.select(
+        [nearest_id == zone_id, covered, ~np.isin(nearest_id, list(zoned_ids))],
+        ["zoned school", "overlapping zone", "open"], default="other zone")
+
+
 def run() -> None:
     zones = gpd.read_file(INTERIM / "zones.gpkg")
     schools = gpd.read_file(INTERIM / "schools.gpkg")
@@ -115,12 +127,7 @@ def run() -> None:
             print(f"  zoned distances: {k}/{len(zones)} schools")
 
     zoned_ids = set(sid.index[sid.zoned])
-    # Zones overlap: the nearest school may be another one whose zone covers the address.
-    pairs = set(zip(a.address_id, a.SchoolID))
-    covered = np.fromiter(((i, s) in pairs for i, s in zip(a.address_id, a.nearest_id)), bool, len(a))
-    a["nearest_kind"] = np.select(
-        [a.nearest_id == a.SchoolID, covered, ~a.nearest_id.isin(zoned_ids)],
-        ["zoned school", "overlapping zone", "open"], default="other zone")
+    a["nearest_kind"] = nearest_kinds(a.address_id, a.SchoolID, a.nearest_id, zoned_ids)
     a["d_straight"] = a.geometry.distance(gpd.GeoSeries(sid.geometry.reindex(a.SchoolID).to_numpy(), crs=CRS, index=a.index))
     a["band"] = band(a.d_zoned.to_numpy())
     a["far_from_street"] = a.off > OFF_MAX_M

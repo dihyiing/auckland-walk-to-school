@@ -1,0 +1,14 @@
+source,fetched,url,rows,sha256
+moe_schools,2026-12-03,https://catalogue.data.govt.nz/api/3/action/datastore_search?resource_id=4b292323-9fcc-41f8-814b-3c7b19cf14b3,2577,3c8239c88519dcbc6237cb72456c0853bc7c95ab1e0523a94fbcf6494d417158
+statsnz_census_sa1,2026-12-04,https://services2.arcgis.com/vKb0s8tBIA3bdocZ/arcgis/rest/services/2023_Census_totals_by_topic_for_individuals_by_SA1/FeatureServer/0,10489,8e0dcbae7f0deabb5f406d8695fb8276fc165074921d245c958f01208b817d1f
+linz_addresses,2026-12-04,https://services.arcgis.com/xdsHIIxuCWByZiCB/arcgis/rest/services/LINZ_NZ_Addresses/FeatureServer/0,727483,9a2c9f21ade1f781cba432e6f949c52d1d6c0b921e3e64e02f9e448c16e0e906
+nzta_nslr,2026-12-04,https://services.arcgis.com/CXBb7LAjgIIdcsPt/arcgis/rest/services/SpeedLimitZoneFull__View/FeatureServer/0,5045,13fa2da087275788104ea2a4b650f128e942fc1de62f71c88c18781a031397d8
+nzta_cas,2026-12-04,https://services.arcgis.com/CXBb7LAjgIIdcsPt/ArcGIS/rest/services/CAS_Data_Public/FeatureServer/0,7241,d845c022861bf778cad1d3847f9acc03898f792e32a70f0389643f5b2765f6df
+osm_crossings,2026-12-04,"https://overpass-api.de/api/interpreter (node highway=crossing|traffic_signals, crossing=*)",36060,72cec9895490d231862f8740c5d4f5fa7026fcfcc2b1b16f1dd3e972e8fbf7ac
+osm_crossing_ways,2026-12-04,https://overpass-api.de/api/interpreter (way footway|cycleway|highway=crossing),29306,000cfe1c551e1c3a085ea79407244e76d475897df04c8a54e0cac203733aac4c
+at_roading,2026-12-04,https://services2.arcgis.com/JkPEgZJGxhSjYOo0/arcgis/rest/services/RoadingService/FeatureServer (layer 0 where sign_class = 'Kea Crossing' OR sign_type = 'PC 4' OR UPPER(legend_note) LIKE '%SCHOOL PATROL%'; layer 2 controlled = 'Yes'),1624,27328b29e980c70c7639ae436144513758d3a8111c3866d53bcefa4dd4d4b763
+osm,2026-12-04,"https://overpass-api.de (OSMnx network_type=walk, roads with sidewalk=separate kept)",734782,2ad3d8a4d8d3e1542cd5304af75d61cca7c6ca30f70b8013b95b50586f6d641d
+linz_facilities,2026-12-04,https://services.arcgis.com/xdsHIIxuCWByZiCB/arcgis/rest/services/LINZ_NZ_Facilities/FeatureServer/0,555,296fb91fce08c0a8c4d8d38ce1c293d568048f02d1ad1a36fbc7e100a4ce5264
+statsnz_census_sa2,2026-12-04,https://services2.arcgis.com/vKb0s8tBIA3bdocZ/arcgis/rest/services/2023_Census_totals_by_topic_for_individuals_by_SA2/FeatureServer/3,651,fb3a1713a9b15756f65edc79298dd1c66100d4f1b8812f4658ee3f5789e8d96b
+manual: Enrolmentschememaster.zip,2026-12-03,"downloaded by hand, see docs/data_sources.md",,91b6afdef09ce0e6aad64897ac504bc2dc05e6109841d4383acd682b989047a5
+manual: NZDep2023_SA1.xlsx,2026-12-03,"downloaded by hand, see docs/data_sources.md",,67e9a8718517a890d5cf407f6d1108f73a73be7505dd226ebc52ed7c4a84724c
