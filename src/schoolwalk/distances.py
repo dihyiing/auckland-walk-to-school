@@ -9,7 +9,10 @@ For each address inside an MVP home zone:
   d_nearest       network metres to the nearest state school teaching Years 1-6
   nearest_id      that school; nearest_kind is
                     "zoned school"  - the guaranteed school is also the nearest
-                    "open"          - nearest has no zone: enrol without a ballot
+                    "overlapping zone" - nearest is another school whose zone also
+                                      covers this address: also guaranteed
+                    "open"          - nearest has no zone (this includes kura and
+                                      other schools with their own entry criteria)
                     "other zone"    - nearest has a zone that does not cover this
                                       address: only by out-of-zone ballot
   d_straight      straight-line metres to the zoned school, for the detour ratio
@@ -65,8 +68,10 @@ def run() -> None:
     a = gpd.sjoin(addr[["address_id", "geometry"]], zones[["SchoolID", "geometry"]], predicate="within", how="inner")
     a = a.rename(columns={"index_right": "zone_idx"}).reset_index(drop=True)  # unique row ids
     boundaries = zones.set_index("SchoolID").boundary
+    if boundaries.isna().any():  # a GeometryCollection has none, and every distance to it is NaN
+        sys.exit("a zone has no boundary: run schoolwalk.zones again")
     a["near_boundary"] = [p.distance(boundaries[s]) < BOUNDARY_M for p, s in zip(a.geometry, a.SchoolID)]
-    print(f"addresses in MVP zones: {len(a):,} rows, {a.index.nunique():,} addresses")
+    print(f"addresses in MVP zones: {len(a):,} rows, {a.address_id.nunique():,} addresses")
 
     net, _ = network.load(latest("osm/*/walk.graphml"))
     print(f"network: {net.n_real:,} nodes, {len(net.edges):,} edges")
@@ -84,6 +89,15 @@ def run() -> None:
     a["d_nearest"] = a.off.to_numpy() + np.where(pick_u, du, dv)
     o = np.where(pick_u, origin[a.u.to_numpy()], origin[a.v.to_numpy()])
     a["nearest_id"] = np.where(o >= 0, schools.School_Id.to_numpy()[np.clip(o - net.n_real, 0, None)], -1)
+    # A school on the address's own edge is reached along that edge, not round by a node.
+    se = pd.DataFrame({"edge": s_att.edge.to_numpy(), "s_off": s_att.off.to_numpy(), "s_t": s_att.t.to_numpy(),
+                       "sid": schools.School_Id.to_numpy()})
+    m = a[["edge", "off", "t"]].reset_index(names="row").merge(se, on="edge")
+    m["direct"] = m.off + m.s_off + (m.t - m.s_t).abs()
+    m = m.sort_values("direct").drop_duplicates("row").set_index("row")
+    m = m[m.direct < a.d_nearest.loc[m.index]]
+    a.loc[m.index, "d_nearest"] = m.direct
+    a.loc[m.index, "nearest_id"] = m.sid
 
     # Zoned school: one bounded search per school.
     a["d_zoned"] = np.nan
@@ -101,9 +115,12 @@ def run() -> None:
             print(f"  zoned distances: {k}/{len(zones)} schools")
 
     zoned_ids = set(sid.index[sid.zoned])
+    # Zones overlap: the nearest school may be another one whose zone covers the address.
+    pairs = set(zip(a.address_id, a.SchoolID))
+    covered = np.fromiter(((i, s) in pairs for i, s in zip(a.address_id, a.nearest_id)), bool, len(a))
     a["nearest_kind"] = np.select(
-        [a.nearest_id == a.SchoolID, ~a.nearest_id.isin(zoned_ids)],
-        ["zoned school", "open"], default="other zone")
+        [a.nearest_id == a.SchoolID, covered, ~a.nearest_id.isin(zoned_ids)],
+        ["zoned school", "overlapping zone", "open"], default="other zone")
     a["d_straight"] = a.geometry.distance(gpd.GeoSeries(sid.geometry.reindex(a.SchoolID).to_numpy(), crs=CRS, index=a.index))
     a["band"] = band(a.d_zoned.to_numpy())
     a["far_from_street"] = a.off > OFF_MAX_M

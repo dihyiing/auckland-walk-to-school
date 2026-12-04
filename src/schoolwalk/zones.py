@@ -29,6 +29,7 @@ import zipfile
 import geopandas as gpd
 import pandas as pd
 import pyogrio
+import shapely
 
 from .paths import CRS, INTERIM, MANUAL, RAW
 
@@ -72,6 +73,13 @@ def directory() -> pd.DataFrame:
     return pd.read_csv(p[-1])
 
 
+def polygonal(g):
+    """Polygon parts only: make_valid can leave stray lines in a GeometryCollection,
+    and a collection has no boundary to measure distance to."""
+    parts = [q for p in getattr(g, "geoms", [g]) for q in getattr(p, "geoms", [p]) if q.geom_type == "Polygon"]
+    return shapely.union_all(parts) if parts else None
+
+
 def one_zone_per_school(z: gpd.GeoDataFrame) -> gpd.GeoDataFrame:
     """Reduce schools with several polygons to the zone for Years 1-6.
 
@@ -99,7 +107,8 @@ def one_zone_per_school(z: gpd.GeoDataFrame) -> gpd.GeoDataFrame:
 def prepare(today: str | None = None) -> None:
     today = today or dt.date.today().isoformat()
     z = gpd.read_file(tab_path()).set_crs(CRS, allow_override=True)
-    z["geometry"] = z.geometry.make_valid()
+    z["geometry"] = z.geometry.make_valid().map(polygonal)
+    z = z[z.geometry.notna() & ~z.geometry.is_empty]
     d = directory()
 
     z = z.merge(d, left_on="SchoolID", right_on="School_Id", how="left", validate="many_to_one")

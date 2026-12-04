@@ -1,8 +1,8 @@
 {
   "schools": 286,
-  "addresses": 700813,
-  "addresses_in_two_or_more_zones": 89896,
-  "children_est": 168331,
+  "addresses": 700888,
+  "addresses_in_two_or_more_zones": 89898,
+  "children_est": 168352,
   "children_share_by_band": {
     "<=1.3 km": 0.72,
     "1.3-2.3 km": 0.213,
@@ -10,16 +10,16 @@
     ">3.2 km": 0.037
   },
   "children_est_by_band": {
-    "<=1.3 km": 121276,
-    "1.3-2.3 km": 35792,
-    "2.3-3.2 km": 5039,
-    ">3.2 km": 6225
+    "<=1.3 km": 121206,
+    "1.3-2.3 km": 35829,
+    "2.3-3.2 km": 5078,
+    ">3.2 km": 6239
   },
   "children_share_nearest": {
     "zoned school": 0.842,
     "open": 0.029,
     "other zone": 0.129
   },
-  "children_share_near_boundary": 0.053,
+  "children_share_near_boundary": 0.057,
   "extra_walk_m_when_nearest_is_other_zone_median": 275
 }

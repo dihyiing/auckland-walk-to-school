@@ -14,7 +14,7 @@ Two sources sit behind a browser check that scripts cannot pass, and we do not
 disguise this script as a browser. Download them by hand into data/raw/manual/:
   - MoE enrolment zones: Enrolmentschememaster.zip from
     https://www.educationcounts.govt.nz/data-services/school-enrolment-zones
-  - NZDep2023 by SA1 (CSV) from the University of Otago NZDep page.
+  - NZDep2023 by SA1 (NZDep2023_SA1.xlsx) from the University of Otago NZDep page.
 """
 
 from __future__ import annotations
@@ -116,6 +116,11 @@ def arcgis_paged(url: str, where: str, fields: str, bounds=None, page: int = 200
         xmin, ymin, xmax, ymax = bounds
         base |= {"geometry": f"{xmin},{ymin},{xmax},{ymax}", "geometryType": "esriGeometryEnvelope",
                  "inSR": 2193, "spatialRel": "esriSpatialRelIntersects"}
+    # Ask for the total first: a page that comes back empty by mistake would otherwise
+    # end the loop early and leave a short file that looks complete.
+    r = session.get(f"{url}/query", params=base | {"returnCountOnly": "true", "f": "json"}, timeout=300)
+    r.raise_for_status()
+    expected = r.json().get("count")
     parts, offset = [], 0
     while True:
         r = session.get(f"{url}/query", params=base | {"resultOffset": offset}, timeout=300)
@@ -131,6 +136,10 @@ def arcgis_paged(url: str, where: str, fields: str, bounds=None, page: int = 200
         offset += len(g)
         if offset % 50000 < page:
             print(f"  {offset:,} features")
+    if expected is not None and offset != expected:
+        raise RuntimeError(f"{url}: got {offset:,} features, the service counts {expected:,}; fetch again")
+    if not parts:
+        raise RuntimeError(f"{url}: no features match")
     out = pd.concat(parts, ignore_index=True)
     return gpd.GeoDataFrame(out, geometry="geometry", crs=CRS)
 
@@ -208,9 +217,13 @@ def overpass(q: str) -> list[dict]:
         try:
             r = session.post(OVERPASS, data={"data": q}, timeout=400)
             if r.status_code == 200:
-                return r.json()["elements"]
-            print(f"  Overpass {r.status_code}; retrying")
-        except requests.ConnectionError as err:
+                js = r.json()
+                if "remark" not in js:  # a timeout or memory error arrives as 200 with a remark
+                    return js["elements"]
+                print(f"  Overpass gave up ({js['remark'][:80]}); retrying")
+            else:
+                print(f"  Overpass {r.status_code}; retrying")
+        except (requests.ConnectionError, requests.Timeout) as err:
             print(f"  Overpass unreachable ({type(err).__name__}); retrying")
         time.sleep(60 * (attempt + 1))
     sys.exit("Overpass did not answer after 5 tries")

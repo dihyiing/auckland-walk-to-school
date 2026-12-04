@@ -1,287 +1,287 @@
-SchoolID,Org_Name,Org_Type,flag_written_only,flag_future_zone,addresses,children_est,median_walk_m,median_detour_ratio,share_near_boundary,nzdep_mean,kids_share_<=1.3 km,kids_share_1.3-2.3 km,kids_share_2.3-3.2 km,kids_share_>3.2 km,kids_share_nearest_zoned school,kids_share_nearest_open,kids_share_nearest_other zone,urban_rural,ranked
-565,Stonefields School,Full Primary,False,False,4022,854.02,1155.679,1.348,0.072,3.287,0.553,0.408,0.039,0.0,0.629,0.0,0.371,Major urban area,True
-570,Mission Heights Primary School,Contributing,False,False,2284,928.533,803.949,1.501,0.073,3.539,0.86,0.044,0.011,0.086,0.869,0.0,0.131,Major urban area,True
-588,Hingaia Peninsula School,Full Primary,False,False,2296,649.774,1573.244,1.598,0.019,2.625,0.546,0.307,0.147,0.0,0.904,0.0,0.096,Major urban area,True
-593,Te Uho O Te Nikau Primary School,Contributing,False,False,2451,688.246,1322.156,1.449,0.072,4.128,0.549,0.419,0.033,0.0,0.58,0.0,0.42,Major urban area,True
-594,Te Kura Rau Iti,Contributing,False,False,1544,148.046,1651.64,1.837,0.072,3.771,0.623,0.24,0.008,0.13,0.868,0.0,0.132,Major urban area,True
-595,Kauri Flats School,Full Primary,False,False,2213,666.001,834.658,1.48,0.055,4.961,0.567,0.393,0.04,0.0,0.483,0.0,0.517,Major urban area,True
-625,Tamaoho School,Contributing,False,False,1817,655.921,934.465,1.751,0.068,5.867,0.792,0.203,0.002,0.004,0.685,0.0,0.315,Medium urban area,True
-688,Ormiston Primary School,Contributing,False,False,2265,1100.16,1110.604,1.559,0.06,4.644,0.619,0.37,0.01,0.0,0.495,0.0,0.505,Major urban area,True
-723,Te Pae School (Proposed opening date: 2027-01-01),Full Primary,False,True,2241,214.273,1972.108,2.166,0.0,5.349,0.221,0.565,0.116,0.097,0.659,0.0,0.341,Major urban area,True
-725,Scott Point School,Full Primary,False,False,2957,550.79,971.479,1.708,0.0,2.326,0.752,0.248,0.0,0.0,0.922,0.0,0.078,Major urban area,True
-748,Ngākōroa School,Full Primary,False,False,2113,155.313,1068.589,1.471,0.008,5.905,0.636,0.119,0.073,0.172,0.956,0.0,0.044,Major urban area,True
-764,Ahutoetoe School,Contributing,False,False,2334,314.106,784.584,1.317,0.011,1.411,0.971,0.014,0.006,0.008,0.993,0.0,0.007,Large urban area,True
-767,Nukumea Primary School - Te Kura Tuatahi O Nukumea,Contributing,False,False,1185,215.541,863.125,1.435,0.037,1.842,0.507,0.474,0.02,0.0,0.523,0.0,0.477,Large urban area,True
-774,Matua Ngaru School,Full Primary,False,False,2509,771.14,1680.737,1.555,0.053,2.491,0.434,0.258,0.066,0.241,0.497,0.0,0.503,Small urban area,True
-1107,Tauhoa School,Full Primary,False,False,270,74.828,8391.604,1.265,0.007,7.137,0.093,0.06,0.048,0.798,0.989,0.0,0.011,Rural other,True
-1126,Wellsford School,Full Primary,False,False,1895,481.918,2503.916,1.314,0.011,6.978,0.182,0.226,0.144,0.448,0.946,0.045,0.009,Small urban area,True
-1164,Everglade School,Contributing,False,False,2238,671.808,990.324,1.617,0.034,6.206,0.774,0.226,0.0,0.0,0.906,0.0,0.094,Major urban area,True
-1194,Red Beach School,Contributing,False,False,3942,921.997,1235.626,1.482,0.031,3.351,0.528,0.245,0.219,0.009,0.723,0.0,0.277,Large urban area,True
-1202,Albany School,Contributing,False,False,7730,1342.003,2522.57,1.423,0.005,4.187,0.247,0.229,0.325,0.199,0.632,0.028,0.34,Major urban area,True
-1203,Alfriston School,Full Primary,False,False,1076,332.749,2711.038,1.459,0.176,4.708,0.06,0.251,0.444,0.245,0.207,0.0,0.793,Rural other,True
-1204,Anchorage Park School,Contributing,False,False,1079,274.137,879.853,2.022,0.138,7.412,0.57,0.244,0.185,0.0,0.587,0.0,0.413,Major urban area,True
-1206,Arahoe School,Contributing,False,False,2151,577.017,795.566,1.545,0.135,5.881,0.916,0.084,0.0,0.0,0.735,0.0,0.265,Major urban area,True
-1208,Ardmore School,Full Primary,False,False,848,284.806,4321.209,1.415,0.041,4.15,0.039,0.047,0.055,0.859,0.199,0.0,0.801,Rural other,True
-1213,Avondale Primary School (Auckland),Contributing,False,False,5153,949.141,944.666,1.419,0.084,6.945,0.773,0.224,0.003,0.0,0.86,0.0,0.14,Major urban area,True
-1216,Bailey Road School,Full Primary,False,False,2736,704.096,880.774,1.397,0.095,7.666,0.901,0.099,0.0,0.0,0.641,0.0,0.359,Major urban area,True
-1218,Bairds Mainfreight Primary School,Contributing,False,False,885,395.306,561.78,1.428,0.097,9.877,0.998,0.002,0.0,0.0,0.975,0.025,0.0,Major urban area,True
-1219,Balmoral School (Auckland),Full Primary,False,False,3743,838.966,985.468,1.592,0.127,3.981,0.743,0.257,0.001,0.0,0.564,0.0,0.436,Major urban area,True
-1220,Bayfield School,Contributing,False,False,1478,317.114,551.969,1.427,0.108,3.007,1.0,0.0,0.0,0.0,0.902,0.0,0.098,Major urban area,True
-1221,Bayswater School,Contributing,False,False,2313,548.291,1008.548,1.509,0.103,3.642,0.602,0.396,0.001,0.0,0.933,0.0,0.067,Major urban area,True
-1222,Bayview School,Contributing,False,False,2398,642.824,1125.186,1.582,0.047,4.429,0.623,0.287,0.09,0.0,0.654,0.0,0.346,Major urban area,True
-1223,Beach Haven School,Contributing,False,False,3060,875.806,829.258,1.458,0.05,5.721,0.848,0.152,0.0,0.0,0.89,0.0,0.11,Major urban area,True
-1224,Beachlands School,Full Primary,False,False,3160,1020.902,1174.675,1.528,0.003,2.004,0.583,0.408,0.008,0.001,1.0,0.0,0.0,Small urban area,True
-1226,Belmont School (Auckland),Contributing,False,False,3319,842.729,1128.148,1.518,0.084,3.722,0.625,0.374,0.0,0.0,0.289,0.0,0.711,Major urban area,True
-1227,Birdwood School,Full Primary,False,False,1809,579.75,959.884,1.425,0.097,8.197,0.819,0.152,0.014,0.015,0.707,0.0,0.293,Major urban area,True
-1229,Birkdale North School,Contributing,False,False,1873,547.053,789.321,1.5,0.077,6.392,0.85,0.15,0.0,0.0,0.541,0.0,0.459,Major urban area,True
-1230,Birkdale Primary School,Contributing,False,False,1640,433.412,622.003,1.393,0.082,5.168,0.997,0.003,0.0,0.0,0.807,0.0,0.193,Major urban area,True
-1231,Birkenhead School,Contributing,False,False,3517,658.786,869.296,1.458,0.057,2.768,0.744,0.256,0.0,0.0,0.889,0.0,0.111,Major urban area,True
-1233,Blockhouse Bay School,Contributing,False,False,2716,649.869,893.492,1.351,0.113,4.809,0.827,0.172,0.002,0.0,0.837,0.0,0.163,Major urban area,True
-1234,Bombay School,Full Primary,False,False,741,213.953,2583.496,1.317,0.018,2.894,0.313,0.129,0.128,0.43,0.956,0.0,0.044,Rural settlement,True
-1235,Botany Downs School,Contributing,False,False,6016,1501.937,2149.298,1.614,0.095,3.995,0.264,0.322,0.304,0.11,0.394,0.0,0.606,Major urban area,True
-1236,Brookby School,Full Primary,False,False,362,69.33,3687.399,1.235,0.039,2.329,0.129,0.139,0.147,0.585,0.896,0.0,0.104,Rural other,True
-1237,Browns Bay School,Contributing,False,False,4467,968.488,1189.095,1.609,0.075,3.529,0.676,0.324,0.0,0.0,0.784,0.0,0.216,Major urban area,True
-1239,Buckland School,Full Primary,False,False,1597,369.34,3226.683,1.29,0.07,4.563,0.209,0.058,0.215,0.518,0.317,0.0,0.683,Medium urban area,True
-1241,Bucklands Beach Primary School,Contributing,False,False,2721,637.557,1011.226,1.376,0.07,3.572,0.751,0.206,0.044,0.0,0.877,0.0,0.123,Major urban area,True
-1242,Campbells Bay School,Contributing,False,False,5984,1518.984,1584.11,1.518,0.07,3.094,0.325,0.664,0.012,0.0,0.501,0.0,0.499,Major urban area,True
-1243,Chaucer School,Contributing,False,False,2292,581.325,1026.105,1.668,0.132,6.428,0.849,0.15,0.001,0.0,0.812,0.0,0.188,Major urban area,True
-1244,Chelsea School,Contributing,False,False,1563,425.741,1009.924,1.537,0.091,2.471,0.688,0.312,0.0,0.0,0.691,0.0,0.309,Major urban area,True
-1246,Churchill Park School,Full Primary,False,False,1830,537.588,1116.006,1.572,0.042,1.43,0.737,0.263,0.0,0.0,0.633,0.0,0.367,Major urban area,True
-1247,Clayton Park School,Full Primary,False,False,1271,475.449,715.817,1.354,0.0,7.85,0.987,0.012,0.001,0.0,0.86,0.0,0.14,Major urban area,True
-1248,Clendon Park School,Contributing,False,False,1672,960.6,762.008,1.468,0.153,9.925,0.981,0.019,0.0,0.0,0.44,0.178,0.382,Major urban area,True
-1249,Clevedon School,Full Primary,False,False,1708,242.718,3598.389,1.306,0.005,3.522,0.174,0.102,0.086,0.638,0.922,0.0,0.078,Rural settlement,True
-1251,Sir Edmund Hillary Collegiate Junior School,Contributing,False,False,752,408.703,824.891,1.416,0.13,10.0,0.87,0.13,0.0,0.0,0.361,0.389,0.251,Major urban area,True
-1252,Coatesville School,Contributing,False,False,923,245.916,3828.441,1.713,0.018,2.408,0.082,0.17,0.139,0.609,0.75,0.135,0.115,Rural other,True
-1253,Cockle Bay School,Contributing,False,False,2814,816.459,1223.881,1.451,0.064,2.477,0.635,0.365,0.0,0.0,0.56,0.0,0.44,Major urban area,True
-1254,Colwill School Massey,Full Primary,False,False,2019,545.806,1053.724,1.786,0.058,7.188,0.806,0.194,0.0,0.0,0.823,0.0,0.177,Major urban area,True
-1255,Conifer Grove School,Full Primary,False,False,2632,615.6,1367.152,1.697,0.026,5.388,0.525,0.473,0.002,0.0,0.756,0.0,0.244,Major urban area,True
-1256,Cornwall Park District School,Contributing,False,False,2833,553.607,978.907,1.398,0.078,4.13,0.837,0.163,0.0,0.0,0.729,0.0,0.271,Major urban area,True
-1257,Cosgrove School,Contributing,False,False,4596,1568.377,1065.714,1.371,0.092,7.47,0.744,0.256,0.0,0.0,0.818,0.0,0.182,Major urban area,True
-1258,Dairy Flat School,Contributing,False,False,2514,585.909,7746.125,1.605,0.018,4.074,0.033,0.049,0.084,0.834,0.489,0.0,0.511,Rural other,True
-1259,Dawson School,Contributing,False,False,1516,814.639,745.36,1.642,0.125,9.66,0.962,0.038,0.0,0.0,0.35,0.343,0.307,Major urban area,True
-1260,Devonport Primary School,Contributing,False,False,2757,545.552,1197.416,1.585,0.051,2.118,0.537,0.463,0.0,0.0,0.483,0.0,0.517,Major urban area,True
-1261,Dominion Road School,Contributing,False,False,3088,636.54,1258.419,1.803,0.131,7.363,0.534,0.466,0.0,0.0,0.602,0.0,0.398,Major urban area,True
-1262,Don Buck School,Full Primary,False,False,1429,466.458,662.017,1.446,0.082,8.328,0.889,0.11,0.001,0.0,0.894,0.0,0.106,Major urban area,True
-1263,Drury School,Full Primary,False,False,1540,303.393,1668.039,1.327,0.028,5.86,0.336,0.438,0.101,0.125,0.661,0.297,0.043,Major urban area,True
-1265,Edendale School (Auckland),Contributing,False,False,4800,1089.996,910.986,1.403,0.115,5.809,0.823,0.177,0.0,0.0,0.57,0.243,0.187,Major urban area,True
-1266,Edmonton School,Contributing,False,False,2199,480.951,924.083,1.51,0.093,7.83,0.722,0.278,0.0,0.0,0.599,0.0,0.401,Major urban area,True
-1267,Edmund Hillary School,Full Primary,False,False,891,294.603,883.038,1.644,0.083,9.84,0.948,0.045,0.0,0.007,0.905,0.0,0.095,Major urban area,True
-1268,Ellerslie School,Full Primary,False,False,5906,1071.12,1201.847,1.376,0.099,3.775,0.507,0.38,0.113,0.0,0.69,0.0,0.31,Major urban area,True
-1269,Elm Park School,Contributing,False,False,2204,617.884,880.069,1.627,0.108,6.543,0.791,0.209,0.0,0.0,0.933,0.0,0.067,Major urban area,True
-1270,Epsom Normal School,Contributing,False,False,2864,616.9,881.901,1.383,0.144,4.948,0.847,0.151,0.002,0.0,0.786,0.0,0.214,Major urban area,True
-1271,Fairburn School,Contributing,False,False,3718,969.177,1269.725,1.684,0.085,9.039,0.495,0.358,0.145,0.002,0.56,0.0,0.44,Major urban area,True
-1273,Favona School,Contributing,False,False,1661,859.844,865.368,1.585,0.117,9.157,0.928,0.072,0.0,0.0,0.68,0.0,0.32,Major urban area,True
-1275,Finlayson Park School,Contributing,False,False,2114,1160.817,798.901,1.452,0.153,9.638,0.966,0.034,0.0,0.0,0.614,0.0,0.386,Major urban area,True
-1276,Flanshaw Road School,Contributing,False,False,1832,442.266,718.136,1.58,0.125,6.865,0.932,0.068,0.0,0.0,0.966,0.0,0.034,Major urban area,True
-1277,Flat Bush School,Contributing,False,False,984,624.343,521.042,1.449,0.129,9.915,1.0,0.0,0.0,0.0,0.844,0.031,0.124,Major urban area,True
-1278,Forrest Hill School,Contributing,False,False,4033,1002.178,1000.468,1.351,0.083,4.743,0.701,0.292,0.0,0.007,0.813,0.0,0.187,Major urban area,True
-1279,Freemans Bay School,Contributing,False,False,29397,749.997,1657.266,1.487,0.038,6.82,0.569,0.383,0.048,0.0,0.791,0.0,0.209,Major urban area,True
-1280,Freyberg Community School,Contributing,False,False,2609,585.114,1114.639,1.944,0.084,7.054,0.686,0.308,0.006,0.0,0.633,0.0,0.367,Major urban area,True
-1281,Fruitvale Road School,Contributing,False,False,2701,639.383,822.019,1.575,0.151,6.843,0.913,0.087,0.0,0.0,0.89,0.0,0.11,Major urban area,True
-1282,Gladstone School (Auckland),Contributing,False,False,4607,1243.556,1073.592,1.426,0.048,5.012,0.737,0.263,0.0,0.0,0.755,0.0,0.245,Major urban area,True
-1283,Glamorgan School,Contributing,False,False,2478,705.341,886.437,1.497,0.108,3.892,0.909,0.091,0.0,0.0,0.899,0.0,0.101,Major urban area,True
-1285,Glen Eden School,Contributing,False,False,3006,623.191,877.145,1.381,0.102,7.6,0.897,0.103,0.0,0.0,0.901,0.0,0.099,Major urban area,True
-1287,Glen Innes School,Full Primary,False,False,1963,507.772,729.49,1.417,0.089,8.595,0.992,0.008,0.0,0.0,0.643,0.259,0.098,Major urban area,True
-1289,Glen Taylor School,Full Primary,False,False,1531,415.21,564.661,1.317,0.0,7.011,0.989,0.011,0.0,0.0,0.509,0.263,0.228,Major urban area,True
-1290,Glenavon School,Full Primary,False,False,2629,715.024,1109.839,1.765,0.128,7.488,0.691,0.25,0.059,0.0,0.646,0.0,0.354,Major urban area,True
-1291,Glenbrae Primary School,Full Primary,False,False,1331,480.882,567.888,1.471,0.081,7.642,0.992,0.008,0.0,0.0,0.95,0.0,0.05,Major urban area,True
-1292,Glenbrook School,Full Primary,False,False,1021,238.041,7639.083,1.331,0.012,4.016,0.063,0.066,0.073,0.798,0.973,0.0,0.027,Rural other,True
-1293,Glendene School,Contributing,False,False,2816,808.437,1318.109,1.576,0.053,7.543,0.512,0.485,0.004,0.0,0.552,0.0,0.448,Major urban area,True
-1294,Glendowie School,Full Primary,False,False,1896,643.32,1076.992,1.427,0.136,2.52,0.629,0.354,0.017,0.0,0.633,0.0,0.367,Major urban area,True
-1296,Glenfield Primary School,Contributing,False,False,3266,604.189,974.956,1.394,0.071,5.839,0.808,0.192,0.0,0.0,0.668,0.0,0.332,Major urban area,True
-1298,Green Bay Primary School,Full Primary,False,False,2462,731.038,983.227,1.433,0.063,4.44,0.785,0.206,0.01,0.0,0.852,0.0,0.148,Major urban area,True
-1299,Greenhithe School,Contributing,False,False,2567,820.223,1322.372,1.423,0.013,1.678,0.464,0.414,0.101,0.021,0.785,0.0,0.215,Major urban area,True
-1301,Grey Lynn School,Contributing,False,False,2560,466.061,758.089,1.47,0.095,4.68,0.988,0.012,0.0,0.0,0.817,0.0,0.183,Major urban area,True
-1302,Halsey Drive School,Contributing,False,False,2500,493.425,1105.774,1.465,0.043,4.633,0.792,0.197,0.011,0.0,0.814,0.0,0.186,Major urban area,True
-1304,Hauraki School,Contributing,False,False,3549,832.08,1163.748,1.447,0.068,3.482,0.625,0.374,0.0,0.0,0.695,0.0,0.305,Major urban area,True
-1305,Hay Park School,Contributing,False,False,2023,559.04,842.85,1.69,0.0,7.116,0.876,0.124,0.0,0.0,0.789,0.0,0.211,Major urban area,True
-1306,Helensville School,Full Primary,False,False,2057,507.538,972.806,1.438,0.003,4.845,0.645,0.17,0.05,0.136,0.922,0.0,0.078,Small urban area,True
-1308,Henderson North School,Contributing,False,False,2898,635.434,1049.63,1.574,0.064,8.578,0.794,0.206,0.0,0.0,0.686,0.0,0.314,Major urban area,True
-1309,Te Kura o Te Kōpua Henderson Primary School,Contributing,False,False,3285,586.668,1099.849,1.658,0.096,8.063,0.701,0.299,0.0,0.0,0.669,0.0,0.331,Major urban area,True
-1310,Henderson South School,Contributing,False,False,2389,519.608,1190.776,1.604,0.057,8.779,0.613,0.387,0.0,0.0,0.926,0.072,0.002,Major urban area,True
-1311,Henderson Valley School,Contributing,False,False,1734,581.401,2757.548,1.178,0.057,7.256,0.043,0.153,0.573,0.231,0.296,0.297,0.407,Rural other,True
-1312,Hillpark School,Contributing,False,False,2314,811.984,983.512,1.415,0.131,5.908,0.642,0.326,0.032,0.0,0.666,0.0,0.334,Major urban area,True
-1313,Hillsborough School,Contributing,False,False,2114,564.119,952.371,1.653,0.079,4.359,0.826,0.107,0.062,0.005,0.889,0.0,0.111,Major urban area,True
-1314,Hobsonville School,Full Primary,False,False,2711,592.419,1011.727,1.355,0.09,3.63,0.71,0.217,0.073,0.0,0.675,0.0,0.325,Major urban area,True
-1317,Homai School,Contributing,False,False,2259,613.344,1082.345,1.42,0.0,9.151,0.763,0.235,0.002,0.0,0.697,0.021,0.282,Major urban area,True
-1319,Howick Primary School,Contributing,False,False,3400,845.968,1169.872,1.553,0.109,5.504,0.577,0.368,0.055,0.0,0.872,0.0,0.128,Major urban area,True
-1320,Huapai District School,Full Primary,False,False,1631,341.717,989.268,1.456,0.039,3.178,0.653,0.048,0.074,0.225,0.931,0.0,0.069,Small urban area,True
-1322,Jean Batten School,Contributing,False,False,1257,560.56,631.51,1.352,0.091,9.105,0.91,0.076,0.014,0.0,0.855,0.116,0.028,Major urban area,True
-1324,Kaipara Flats School,Contributing,False,False,430,102.835,5098.653,1.457,0.0,3.116,0.173,0.064,0.067,0.696,0.768,0.056,0.176,Rural settlement,True
-1325,Karaka School,Full Primary,False,False,844,140.635,4271.439,1.14,0.011,3.684,0.178,0.133,0.169,0.519,0.649,0.0,0.351,Rural other,True
-1326,Kaukapakapa School,Full Primary,False,False,1201,378.443,4187.039,1.342,0.004,3.388,0.129,0.236,0.084,0.551,0.958,0.0,0.042,Rural settlement,True
-1327,Kauri Park School,Contributing,False,False,2190,644.984,1144.186,1.905,0.076,4.006,0.649,0.351,0.0,0.0,0.613,0.0,0.387,Major urban area,True
-1328,Kaurilands School,Contributing,False,False,1802,588.5,876.244,1.382,0.105,3.607,0.854,0.146,0.0,0.0,0.794,0.0,0.206,Major urban area,True
-1331,Kelston School,Contributing,False,False,2413,554.117,1364.566,1.898,0.0,8.068,0.509,0.491,0.0,0.0,0.752,0.0,0.248,Major urban area,True
-1332,Kelvin Road School,Contributing,False,False,3656,1513.826,1128.678,1.555,0.069,9.056,0.59,0.323,0.083,0.004,0.442,0.0,0.558,Major urban area,True
-1333,Moanaroa School,Contributing,False,False,1643,738.0,717.468,1.428,0.133,9.207,0.948,0.052,0.0,0.0,0.734,0.0,0.266,Major urban area,True
-1334,Kohimarama School,Full Primary,False,False,4162,748.39,1038.803,1.488,0.134,2.186,0.654,0.338,0.008,0.0,0.729,0.0,0.271,Major urban area,True
-1335,Konini School (Auckland),Contributing,False,False,1799,598.662,990.777,1.552,0.107,4.667,0.85,0.15,0.0,0.0,0.762,0.0,0.238,Major urban area,True
-1336,Koru School,Full Primary,False,False,1775,808.489,928.378,1.598,0.146,9.594,0.886,0.114,0.0,0.0,0.765,0.185,0.049,Major urban area,True
-1339,Leabank School,Contributing,False,False,1872,908.959,867.335,1.468,0.109,9.807,0.899,0.097,0.004,0.0,0.73,0.0,0.27,Major urban area,True
-1341,Lincoln Heights School,Full Primary,False,False,2572,818.777,1009.774,1.664,0.06,7.881,0.741,0.259,0.0,0.0,0.69,0.0,0.31,Major urban area,True
-1342,Long Bay School,Contributing,False,False,4042,997.906,1518.073,1.379,0.052,3.008,0.461,0.385,0.042,0.112,0.746,0.0,0.254,Major urban area,True
-1343,Mairangi Bay School,Contributing,False,False,3909,902.594,1307.092,1.617,0.092,3.62,0.558,0.383,0.059,0.0,0.644,0.06,0.296,Major urban area,True
-1346,Maangere Bridge School,Contributing,False,False,3569,1005.701,1295.727,1.38,0.041,6.243,0.46,0.503,0.037,0.0,0.4,0.0,0.6,Major urban area,True
-1347,Mangere Central School,Full Primary,False,False,2867,1038.292,1256.956,1.374,0.054,9.233,0.695,0.253,0.012,0.04,0.754,0.173,0.073,Major urban area,True
-1348,Māngere East School,Full Primary,False,False,2031,873.612,927.722,1.678,0.153,9.685,0.815,0.185,0.0,0.0,0.463,0.032,0.506,Major urban area,True
-1350,Manuka Primary School,Contributing,False,False,2569,585.217,807.734,1.394,0.1,5.175,0.848,0.152,0.0,0.0,0.833,0.0,0.167,Major urban area,True
-1352,Manurewa East School,Contributing,False,False,2170,787.405,923.478,1.475,0.0,9.4,0.746,0.254,0.0,0.0,0.665,0.0,0.335,Major urban area,True
-1354,Manurewa Central School,Contributing,False,False,865,194.29,581.418,1.495,0.12,8.295,1.0,0.0,0.0,0.0,0.898,0.0,0.102,Major urban area,True
-1355,Manurewa South School,Contributing,False,False,2256,877.077,977.882,1.724,0.1,9.645,0.818,0.182,0.0,0.0,0.705,0.0,0.295,Major urban area,True
-1356,Manurewa West School,Contributing,False,False,2198,797.046,1026.248,1.658,0.113,9.457,0.777,0.223,0.0,0.0,0.556,0.0,0.444,Major urban area,True
-1357,Maraetai Beach School,Full Primary,False,False,1422,373.834,1003.582,1.279,0.049,2.006,0.604,0.12,0.007,0.269,0.73,0.0,0.27,Small urban area,True
-1361,Marlborough School,Contributing,False,False,2223,518.963,807.645,1.576,0.0,6.017,0.974,0.026,0.0,0.0,0.773,0.0,0.227,Major urban area,True
-1362,Marshall Laing School,Contributing,False,False,2964,726.412,931.278,1.562,0.163,6.468,0.905,0.089,0.006,0.0,0.742,0.0,0.258,Major urban area,True
-1363,Massey Primary School,Full Primary,False,False,2249,570.045,1179.816,1.528,0.125,7.934,0.609,0.373,0.015,0.003,0.708,0.0,0.292,Major urban area,True
-1364,Matakana School,Contributing,False,False,3293,313.852,7437.53,1.34,0.009,2.817,0.198,0.052,0.042,0.709,0.971,0.0,0.029,Rural settlement,True
-1365,Matipo Road School,Contributing,False,False,2452,686.136,923.019,1.431,0.124,6.289,0.909,0.091,0.0,0.0,0.655,0.0,0.345,Major urban area,True
-1366,Mauku School,Contributing,False,False,364,97.084,3093.433,1.343,0.148,3.086,0.139,0.185,0.207,0.469,0.644,0.0,0.356,Rural other,True
-1367,Maungawhau School,Contributing,False,False,2648,639.445,868.335,1.506,0.11,3.215,0.905,0.095,0.0,0.0,0.902,0.0,0.098,Major urban area,True
-1368,May Road School,Contributing,False,False,2806,770.951,662.488,1.326,0.0,7.976,0.879,0.121,0.0,0.0,0.927,0.0,0.073,Major urban area,True
-1370,Meadowbank School,Contributing,False,False,4770,1272.665,1338.809,1.714,0.067,2.664,0.484,0.469,0.046,0.0,0.925,0.0,0.075,Major urban area,True
-1371,Mellons Bay School,Contributing,False,False,1909,552.646,1069.028,1.569,0.068,2.167,0.755,0.245,0.0,0.0,0.834,0.0,0.166,Major urban area,True
-1375,Milford School (Auckland),Contributing,False,False,3938,551.353,1009.312,1.36,0.085,3.843,0.864,0.136,0.0,0.0,0.816,0.0,0.184,Major urban area,True
-1378,Mt Eden Normal School,Contributing,False,False,5126,772.149,991.017,1.506,0.071,4.336,0.893,0.107,0.0,0.0,0.809,0.0,0.191,Major urban area,True
-1380,Mountain View School,Contributing,False,False,2564,730.452,1010.378,1.416,0.052,9.226,0.776,0.224,0.0,0.0,0.576,0.266,0.157,Major urban area,True
-1381,Mt Albert School,Contributing,False,False,5875,911.2,1089.639,1.454,0.065,5.147,0.69,0.31,0.0,0.0,0.753,0.008,0.239,Major urban area,True
-1384,Mt Roskill Primary School,Contributing,False,False,1895,433.631,1018.277,1.431,0.119,7.76,0.672,0.328,0.0,0.0,0.505,0.0,0.495,Major urban area,True
-1387,Murrays Bay School,Contributing,False,False,4795,1112.315,1307.114,1.679,0.056,3.303,0.601,0.391,0.008,0.0,0.757,0.054,0.189,Major urban area,True
-1388,Macleans Primary School,Contributing,False,False,3240,1067.118,980.802,1.565,0.171,5.633,0.81,0.123,0.065,0.002,0.765,0.0,0.235,Major urban area,True
-1389,New Lynn School,Contributing,False,False,3623,586.186,849.468,1.392,0.065,7.675,0.902,0.098,0.0,0.0,0.97,0.0,0.03,Major urban area,True
-1390,New Windsor School,Contributing,False,False,2987,868.381,980.753,1.588,0.075,6.98,0.823,0.177,0.0,0.0,0.748,0.0,0.252,Major urban area,True
-1391,Newmarket School,Contributing,False,False,8165,666.731,1228.858,1.572,0.035,5.658,0.673,0.313,0.014,0.0,0.774,0.0,0.226,Major urban area,True
-1392,Te Uru Karaka Newton Central School,Contributing,False,False,8271,495.662,1238.227,1.514,0.09,4.829,0.612,0.386,0.001,0.0,0.708,0.0,0.292,Major urban area,True
-1393,Nga Iwi School,Contributing,False,False,1135,511.017,763.102,1.475,0.164,9.888,0.871,0.129,0.0,0.0,0.64,0.069,0.292,Major urban area,True
-1395,Northcote School (Auckland),Contributing,False,False,3855,791.115,1205.206,1.548,0.056,2.863,0.534,0.447,0.019,0.0,0.661,0.0,0.339,Major urban area,True
-1399,Onehunga Primary School,Contributing,False,False,6378,861.969,900.387,1.39,0.028,5.915,0.868,0.132,0.0,0.0,0.779,0.0,0.221,Major urban area,True
-1400,Onepoto School,Contributing,False,False,2186,265.839,694.983,1.925,0.087,6.869,0.906,0.094,0.0,0.0,0.917,0.0,0.083,Major urban area,True
-1401,Opaheke School,Full Primary,False,False,2354,576.307,910.158,1.485,0.028,7.112,0.816,0.043,0.007,0.135,0.898,0.076,0.027,Major urban area,True
-1402,Orakei School,Full Primary,False,False,2734,471.486,1135.368,1.726,0.025,5.77,0.605,0.386,0.009,0.0,0.916,0.0,0.084,Major urban area,True
-1403,Oranga School,Contributing,False,False,5238,1053.042,1116.219,1.485,0.121,6.177,0.676,0.324,0.0,0.0,0.569,0.0,0.431,Major urban area,True
-1404,Oratia School,Contributing,False,False,3381,652.967,4362.864,1.366,0.047,3.915,0.178,0.128,0.107,0.587,0.617,0.181,0.202,Rural other,True
-1406,Orewa Beach School,Contributing,False,False,4916,522.659,1223.787,1.352,0.044,4.883,0.414,0.433,0.017,0.136,0.983,0.0,0.017,Large urban area,True
-1407,Orewa Primary School,Contributing,False,False,2855,603.534,1286.661,1.587,0.055,2.251,0.63,0.337,0.029,0.004,0.954,0.0,0.046,Large urban area,True
-1409,Otahuhu School,Contributing,False,False,4098,956.273,1010.01,1.375,0.0,9.7,0.73,0.265,0.006,0.0,0.902,0.0,0.098,Major urban area,True
-1412,Owairaka District School,Contributing,False,False,3911,752.323,868.302,1.46,0.122,5.774,0.855,0.144,0.0,0.0,0.806,0.028,0.166,Major urban area,True
-1413,Owairoa Primary School,Contributing,False,False,6780,1623.597,1225.843,1.451,0.076,4.489,0.499,0.221,0.237,0.042,0.414,0.0,0.586,Major urban area,True
-1414,Paerata School,Full Primary,False,False,978,183.481,928.554,1.595,0.014,4.3,0.609,0.031,0.105,0.255,0.743,0.0,0.257,Rural settlement,True
-1416,Pakuranga Heights School,Contributing,False,False,2527,625.649,755.224,1.465,0.09,6.854,0.974,0.026,0.0,0.0,0.785,0.0,0.215,Major urban area,True
-1418,Panama Road School,Full Primary,False,False,3082,723.603,997.491,1.429,0.051,8.998,0.712,0.274,0.014,0.0,0.862,0.0,0.138,Major urban area,True
-1419,Panmure Bridge School,Full Primary,False,False,1798,302.263,943.47,1.491,0.0,8.54,0.897,0.103,0.0,0.0,0.67,0.0,0.33,Major urban area,True
-1420,Panmure District School,Full Primary,False,False,2912,405.212,953.821,1.68,0.0,7.473,0.855,0.143,0.001,0.0,0.793,0.0,0.207,Major urban area,True
-1421,Papakura Central School,Contributing,False,False,3044,643.244,968.77,1.64,0.065,7.016,0.794,0.2,0.0,0.006,0.68,0.266,0.053,Major urban area,True
-1423,Papakura Normal School,Full Primary,False,False,3575,1029.47,1360.286,1.651,0.0,7.442,0.521,0.469,0.011,0.0,0.896,0.0,0.104,Major urban area,True
-1426,Papatoetoe Central School,Contributing,False,False,4515,1159.383,968.784,1.279,0.097,7.949,0.703,0.291,0.005,0.001,0.912,0.0,0.088,Major urban area,True
-1427,Papatoetoe East School,Contributing,False,False,2536,805.083,932.852,1.501,0.057,8.878,0.849,0.151,0.0,0.0,0.545,0.0,0.455,Major urban area,True
-1429,Papatoetoe North School,Contributing,False,False,2546,1059.867,849.013,1.521,0.085,8.86,0.89,0.11,0.0,0.0,0.859,0.0,0.141,Major urban area,True
-1430,Papatoetoe South School,Contributing,False,False,3079,1029.205,1179.404,1.671,0.05,8.847,0.629,0.37,0.002,0.0,0.583,0.0,0.417,Major urban area,True
-1431,Papatoetoe West School,Contributing,False,False,4071,1288.831,1143.995,1.472,0.111,8.619,0.582,0.412,0.003,0.002,0.799,0.0,0.201,Major urban area,True
-1432,Parakai School,Full Primary,False,False,662,201.918,997.516,1.581,0.002,7.598,0.626,0.066,0.03,0.278,1.0,0.0,0.0,Small urban area,True
-1434,Mangapikopiko School,Contributing,False,False,2073,479.439,1168.056,1.565,0.0,8.176,0.187,0.757,0.056,0.0,0.083,0.906,0.011,Major urban area,True
-1436,Parnell School,Full Primary,False,False,7486,592.814,1332.272,1.492,0.023,4.433,0.655,0.263,0.082,0.0,0.898,0.0,0.102,Major urban area,True
-1438,Patumāhoe Primary School,Contributing,False,False,1043,322.239,1200.004,1.387,0.006,3.365,0.574,0.13,0.053,0.243,0.854,0.0,0.146,Small urban area,True
-1439,Pigeon Mountain School,Contributing,False,False,3060,919.089,1186.412,1.661,0.044,4.414,0.673,0.323,0.004,0.0,0.613,0.0,0.387,Major urban area,True
-1440,Point Chevalier School Rangi-mata-rau,Contributing,False,False,3805,872.524,1089.297,1.489,0.023,3.692,0.648,0.342,0.01,0.0,0.94,0.0,0.06,Major urban area,True
-1441,Pt England School,Full Primary,False,False,1668,558.774,747.54,1.354,0.058,9.791,0.998,0.002,0.0,0.0,0.669,0.131,0.2,Major urban area,True
-1444,Pomaria Road School,Contributing,False,False,3785,959.046,999.436,1.504,0.07,9.013,0.684,0.316,0.0,0.0,0.813,0.0,0.187,Major urban area,True
-1446,Ponsonby Primary School,Contributing,False,False,2654,279.635,949.737,1.602,0.131,2.814,0.941,0.059,0.0,0.0,0.62,0.0,0.38,Major urban area,True
-1447,Te Kura ki Hikurangi (Auckland),Contributing,False,False,3598,1109.767,1167.965,1.543,0.106,7.643,0.655,0.343,0.001,0.0,0.597,0.319,0.085,Major urban area,True
-1448,Puhinui School,Contributing,False,False,4279,975.801,1043.515,1.443,0.04,8.038,0.868,0.13,0.003,0.0,0.725,0.0,0.275,Major urban area,True
-1450,Pukekohe East School,Contributing,False,False,583,148.056,3608.157,1.321,0.022,3.634,0.139,0.14,0.132,0.59,0.646,0.0,0.354,Medium urban area,True
-1451,Pukekohe Hill School,Contributing,False,False,3747,714.242,1297.0,1.457,0.0,5.693,0.558,0.425,0.017,0.001,0.894,0.0,0.106,Medium urban area,True
-1453,Pukekohe North School,Full Primary,False,False,3020,958.938,879.189,1.442,0.058,8.893,0.918,0.046,0.011,0.025,0.979,0.0,0.021,Medium urban area,True
-1455,Puni School,Contributing,False,False,804,224.435,4533.478,1.292,0.076,4.551,0.079,0.102,0.14,0.68,0.442,0.072,0.485,Rural other,True
-1456,Ramarama School,Full Primary,False,False,1002,143.124,2267.457,2.268,0.015,3.265,0.121,0.438,0.124,0.316,0.885,0.0,0.115,Rural other,True
-1458,Rānui Primary School,Contributing,False,False,2388,761.516,794.318,1.601,0.134,8.973,0.892,0.108,0.0,0.0,0.778,0.041,0.181,Major urban area,True
-1459,Redhill School,Full Primary,False,False,1258,395.826,888.36,1.62,0.077,8.504,0.907,0.086,0.005,0.002,0.999,0.0,0.001,Major urban area,True
-1460,Redoubt North School,Full Primary,False,False,1735,694.122,761.545,1.565,0.092,8.275,0.859,0.141,0.0,0.0,0.574,0.281,0.145,Major urban area,True
-1462,Remuera School,Contributing,False,False,5541,1093.421,1419.208,1.396,0.084,3.093,0.445,0.403,0.149,0.002,0.681,0.0,0.319,Major urban area,True
-1463,Richmond Road School,Contributing,True,False,2428,340.77,607.683,1.333,0.123,3.134,1.0,0.0,0.0,0.0,0.862,0.0,0.138,Major urban area,True
-1464,Riverhead School,Full Primary,False,False,1887,609.615,1547.434,1.298,0.021,2.534,0.362,0.49,0.063,0.084,0.996,0.0,0.004,Small urban area,True
-1465,Riverhills School,Contributing,False,False,2015,548.318,1106.933,1.997,0.0,6.687,0.646,0.158,0.195,0.0,0.738,0.0,0.262,Major urban area,True
-1466,Riverina School,Contributing,False,False,1206,210.284,908.819,1.583,0.075,5.883,0.862,0.138,0.0,0.0,0.969,0.0,0.031,Major urban area,True
-1467,Robertson Road School,Full Primary,False,False,1052,545.751,648.128,1.414,0.118,9.643,0.995,0.005,0.0,0.0,0.684,0.035,0.281,Major urban area,True
-1468,Rongomai School,Contributing,False,False,803,441.662,603.519,1.585,0.116,9.935,1.0,0.0,0.0,0.0,0.612,0.167,0.221,Major urban area,True
-1470,Roscommon School,Contributing,False,False,1284,698.299,719.158,1.506,0.076,9.888,0.978,0.022,0.0,0.0,0.418,0.565,0.016,Major urban area,True
-1471,Te Kura o Pātiki Rosebank School,Contributing,False,False,4282,1073.361,1077.208,1.414,0.052,8.104,0.717,0.283,0.0,0.0,0.886,0.0,0.114,Major urban area,True
-1474,Rowandale School,Contributing,False,False,1383,802.547,595.311,1.505,0.14,9.866,0.984,0.016,0.0,0.0,0.902,0.0,0.098,Major urban area,True
-1475,Royal Oak School,Contributing,False,False,4427,774.556,987.768,1.5,0.114,4.806,0.763,0.237,0.0,0.0,0.777,0.0,0.223,Major urban area,True
-1476,Royal Road School,Full Primary,False,False,2864,691.65,1025.142,1.445,0.082,7.527,0.856,0.144,0.0,0.0,0.924,0.0,0.076,Major urban area,True
-1477,Ruapotaka School,Full Primary,False,False,1801,460.547,741.982,1.656,0.0,9.536,1.0,0.0,0.0,0.0,0.61,0.0,0.39,Major urban area,True
-1478,Rutherford School,Contributing,False,False,1882,437.179,1295.805,1.613,0.05,6.162,0.662,0.319,0.019,0.0,0.762,0.0,0.238,Major urban area,True
-1479,Sandspit Road School,Full Primary,False,False,1451,394.491,953.179,1.5,0.045,6.035,0.643,0.153,0.1,0.104,0.727,0.189,0.085,Small urban area,True
-1480,Shelly Park School,Contributing,False,False,2786,759.777,1551.179,1.428,0.051,2.391,0.444,0.338,0.07,0.148,0.593,0.0,0.407,Major urban area,True
-1481,Sherwood School (Auckland),Contributing,False,False,2531,688.024,954.609,1.599,0.126,4.299,0.78,0.22,0.0,0.0,0.774,0.0,0.226,Major urban area,True
-1482,Silverdale School,Contributing,False,False,4631,1611.329,1564.661,1.402,0.026,2.334,0.365,0.542,0.057,0.036,0.89,0.0,0.11,Large urban area,True
-1489,St Heliers School,Full Primary,False,False,3178,671.459,834.065,1.43,0.14,2.097,0.939,0.061,0.0,0.0,0.906,0.0,0.094,Major urban area,True
-1499,St Leonards Road School,Contributing,False,False,2789,865.737,1027.689,1.506,0.072,8.499,0.814,0.175,0.011,0.0,0.719,0.0,0.281,Major urban area,True
-1510,St Thomas School (Auckland),Full Primary,False,False,4584,1037.382,1512.957,1.604,0.158,2.775,0.411,0.281,0.299,0.008,0.592,0.0,0.408,Major urban area,True
-1511,Stanhope Road School,Full Primary,False,False,5827,1026.704,1141.664,1.618,0.078,4.955,0.584,0.416,0.0,0.0,0.764,0.0,0.236,Major urban area,True
-1512,Stanley Bay School,Contributing,False,False,1657,401.042,1114.942,1.377,0.059,1.946,0.855,0.145,0.0,0.0,0.792,0.0,0.208,Major urban area,True
-1513,Stanmore Bay School,Contributing,False,False,3836,1004.832,1465.09,1.523,0.018,3.887,0.468,0.459,0.053,0.02,0.922,0.0,0.078,Large urban area,True
-1515,Sunnyhills School,Contributing,False,False,2676,712.878,1095.704,1.595,0.071,3.841,0.781,0.212,0.007,0.0,0.563,0.0,0.437,Major urban area,True
-1516,Sunnybrae Normal School,Contributing,False,False,2769,525.194,984.753,1.392,0.119,5.521,0.73,0.27,0.0,0.0,0.584,0.0,0.416,Major urban area,True
-1518,Sunnynook School,Contributing,False,False,4054,1063.137,1144.131,1.606,0.0,5.157,0.611,0.35,0.032,0.006,0.76,0.0,0.24,Major urban area,True
-1519,Sunnyvale School,Contributing,False,False,2964,859.589,1205.578,1.753,0.0,7.174,0.51,0.445,0.045,0.0,0.736,0.238,0.026,Major urban area,True
-1520,Sutton Park School,Full Primary,False,False,1295,707.731,726.104,1.325,0.128,9.793,0.955,0.044,0.001,0.0,0.805,0.14,0.055,Major urban area,True
-1521,Swanson School,Full Primary,False,False,3978,1196.522,1766.102,1.324,0.043,5.45,0.175,0.551,0.138,0.136,0.457,0.366,0.178,Major urban area,True
-1522,Sylvia Park School,Full Primary,False,False,2951,562.732,853.356,1.49,0.091,7.317,0.775,0.202,0.023,0.0,0.761,0.0,0.239,Major urban area,True
-1523,Takanini School,Full Primary,False,False,3388,1063.046,932.011,1.481,0.033,7.15,0.776,0.219,0.003,0.001,0.798,0.0,0.202,Major urban area,True
-1525,Takapuna School,Contributing,False,False,5325,573.994,976.866,1.348,0.029,4.443,0.662,0.327,0.011,0.0,0.864,0.0,0.136,Major urban area,True
-1526,Tāmaki School,Full Primary,False,False,1411,446.82,840.424,1.553,0.172,9.443,0.934,0.066,0.0,0.0,0.536,0.0,0.464,Major urban area,True
-1528,Target Road School,Contributing,False,False,5512,1120.37,1354.934,1.369,0.026,5.062,0.437,0.384,0.166,0.013,0.883,0.0,0.117,Major urban area,True
-1529,Taupaki School,Full Primary,False,False,847,202.893,3809.168,1.341,0.032,5.409,0.105,0.131,0.157,0.608,0.629,0.0,0.371,Rural other,True
-1531,Peninsula Primary School,Contributing,False,False,2570,785.145,937.301,1.662,0.068,6.285,0.839,0.161,0.0,0.0,0.972,0.0,0.028,Major urban area,True
-1532,Te Hihi School,Full Primary,False,False,860,165.397,4381.836,1.19,0.001,4.848,0.071,0.076,0.106,0.747,0.833,0.0,0.167,Rural other,True
-1534,Te Papapa School,Contributing,False,False,5157,804.967,1062.525,1.456,0.056,7.127,0.88,0.118,0.002,0.0,0.733,0.0,0.267,Major urban area,True
-1535,Three Kings School,Contributing,False,False,3894,690.578,1041.908,1.392,0.079,4.876,0.7,0.279,0.021,0.0,0.624,0.0,0.376,Major urban area,True
-1536,Tirimoana School,Contributing,False,False,2525,604.137,942.68,1.526,0.112,6.451,0.752,0.248,0.0,0.0,0.626,0.0,0.374,Major urban area,True
-1537,Titirangi School,Contributing,False,False,2361,584.299,1947.454,1.479,0.043,2.298,0.235,0.476,0.233,0.056,0.607,0.0,0.393,Major urban area,True
-1538,Torbay School,Contributing,False,False,5136,1252.103,1404.858,1.545,0.0,3.511,0.479,0.495,0.026,0.0,0.643,0.0,0.357,Major urban area,True
-1540,Valley School,Contributing,False,False,2896,765.838,1529.579,1.58,0.026,3.45,0.427,0.553,0.02,0.0,0.868,0.0,0.132,Medium urban area,True
-1541,Vauxhall School,Contributing,False,False,1599,402.352,1108.734,1.504,0.124,2.372,0.729,0.271,0.0,0.0,0.678,0.0,0.322,Major urban area,True
-1543,Verran Primary School,Contributing,False,False,2120,512.077,1151.932,1.771,0.109,3.645,0.607,0.393,0.0,0.0,0.693,0.0,0.307,Major urban area,True
-1544,Victoria Avenue School,Contributing,False,False,2279,621.244,1126.396,1.55,0.063,2.888,0.639,0.361,0.0,0.0,0.86,0.0,0.14,Major urban area,True
-1546,Viscount School,Full Primary,False,False,2173,933.445,1239.369,1.453,0.083,9.914,0.651,0.349,0.0,0.001,0.457,0.343,0.2,Major urban area,True
-1547,Waiau Pa School,Full Primary,False,False,1470,304.891,4537.022,1.232,0.005,3.536,0.157,0.103,0.084,0.657,0.993,0.0,0.007,Rural settlement,True
-1549,Waikowhai Primary School,Contributing,False,False,1881,453.645,888.581,1.426,0.106,6.045,0.83,0.164,0.005,0.0,0.713,0.0,0.287,Major urban area,True
-1550,Waimauku School,Full Primary,False,False,2203,639.307,5298.532,1.225,0.011,2.794,0.233,0.054,0.052,0.66,0.922,0.0,0.078,Small urban area,True
-1552,Wainui School,Full Primary,False,False,802,203.885,6943.113,1.546,0.0,2.614,0.052,0.083,0.095,0.77,0.85,0.0,0.15,Rural other,True
-1557,Waitakere School,Full Primary,False,False,1329,354.776,4163.927,1.281,0.006,3.729,0.206,0.2,0.09,0.504,0.838,0.0,0.162,Rural settlement,True
-1558,Waitoki School,Full Primary,False,False,375,124.842,3028.508,1.326,0.008,2.112,0.236,0.146,0.151,0.467,0.938,0.0,0.062,Rural other,True
-1559,Waiuku Primary School,Full Primary,False,False,1805,547.715,1018.459,1.41,0.041,5.46,0.667,0.269,0.041,0.024,0.911,0.076,0.013,Small urban area,True
-1560,Wakaaranga School,Contributing,False,False,4350,1187.912,1032.746,1.363,0.056,4.651,0.682,0.317,0.001,0.0,0.708,0.0,0.292,Major urban area,True
-1561,Warkworth School,Contributing,False,False,4246,779.292,1964.607,1.44,0.002,4.975,0.282,0.334,0.237,0.147,0.97,0.014,0.016,Small urban area,True
-1562,Waterlea Public School,Contributing,False,False,1720,561.214,762.928,1.446,0.052,5.4,0.93,0.07,0.0,0.0,0.939,0.0,0.061,Major urban area,True
-1563,Waterview School,Contributing,False,False,2116,414.992,812.733,1.775,0.039,7.782,0.919,0.055,0.0,0.026,0.974,0.0,0.026,Major urban area,True
-1565,Wesley Primary School,Contributing,False,False,1647,497.47,763.241,1.466,0.123,9.58,0.976,0.024,0.0,0.0,0.943,0.0,0.057,Major urban area,True
-1566,West Harbour School,Full Primary,False,False,2148,609.041,787.766,1.487,0.084,8.236,0.975,0.025,0.0,0.0,0.982,0.0,0.018,Major urban area,True
-1567,Western Heights School (Auckland),Contributing,False,True,3036,939.512,1117.221,1.366,0.123,4.813,0.591,0.403,0.005,0.001,0.883,0.051,0.066,Major urban area,True
-1568,Westmere School (Auckland),Contributing,False,False,2132,539.55,781.008,1.5,0.096,2.972,0.771,0.212,0.01,0.007,0.808,0.0,0.192,Major urban area,True
-1570,Weymouth School,Contributing,False,False,2471,1043.746,928.836,1.596,0.058,8.864,0.743,0.252,0.005,0.0,0.681,0.0,0.319,Major urban area,True
-1571,Whangaparaoa School (Auckland),Contributing,False,False,5267,1188.312,1535.11,1.407,0.032,3.833,0.408,0.406,0.116,0.071,0.924,0.0,0.076,Large urban area,True
-1572,Whenuapai School,Full Primary,False,False,4526,721.965,4314.373,1.43,0.058,3.513,0.426,0.037,0.047,0.491,0.6,0.0,0.4,Major urban area,True
-1573,Willow Park School,Contributing,False,False,3841,875.743,1025.008,1.647,0.108,3.93,0.755,0.245,0.0,0.0,0.707,0.0,0.293,Major urban area,True
-1575,Windy Ridge School,Contributing,False,False,2533,538.045,945.708,1.524,0.077,4.866,0.752,0.248,0.0,0.0,0.836,0.0,0.164,Major urban area,True
-1576,Wiri Central School,Full Primary,False,False,2165,534.358,1262.782,1.838,0.062,9.431,0.706,0.285,0.005,0.004,0.887,0.003,0.11,Major urban area,True
-1578,Woodlands Park School,Contributing,False,False,1326,486.697,1508.154,1.705,0.029,2.056,0.376,0.402,0.123,0.099,0.752,0.025,0.223,Major urban area,True
-1579,Wymondley Road School,Contributing,False,False,331,220.691,579.198,1.264,0.106,10.0,0.993,0.007,0.0,0.0,0.99,0.0,0.01,Major urban area,True
-1581,Chapel Downs School,Contributing,False,False,3805,1485.529,1203.832,1.347,0.086,6.409,0.616,0.383,0.001,0.0,0.774,0.06,0.167,Major urban area,True
-1592,Marina View School,Full Primary,False,False,1773,542.909,925.851,1.427,0.116,3.942,0.892,0.108,0.0,0.0,0.73,0.0,0.27,Major urban area,True
-6741,Te Matauranga,Contributing,False,False,941,472.979,551.435,1.603,0.12,9.214,1.0,0.0,0.0,0.0,0.892,0.0,0.108,Major urban area,True
-6759,Snells Beach Primary School,Contributing,False,False,3362,515.252,2261.393,1.356,0.009,4.83,0.321,0.382,0.189,0.109,1.0,0.0,0.0,Small urban area,True
-6788,Hobsonville Point Primary School,Full Primary,False,False,3985,878.912,803.291,1.598,0.031,1.871,0.986,0.014,0.0,0.0,0.953,0.0,0.047,Major urban area,True
-6920,Gulf Harbour School,Contributing,False,False,3450,875.365,1702.748,1.785,0.053,2.815,0.392,0.473,0.13,0.006,1.0,0.0,0.0,Large urban area,True
-6921,Point View School,Contributing,False,False,2980,835.945,1085.668,1.482,0.065,2.978,0.645,0.331,0.024,0.0,0.869,0.0,0.131,Major urban area,True
-6922,Waiheke Primary School,Full Primary,False,False,3556,320.375,3698.568,1.588,0.04,5.268,0.197,0.217,0.125,0.461,1.0,0.0,0.0,Small urban area,True
-6932,Pinehill School (Browns Bay),Contributing,False,False,4455,1150.888,1281.371,1.372,0.061,4.6,0.526,0.452,0.022,0.0,0.767,0.042,0.19,Major urban area,True
-6937,Summerland Primary,Contributing,False,False,2454,880.63,888.771,1.399,0.131,5.35,0.839,0.149,0.012,0.0,0.454,0.18,0.366,Major urban area,True
-6939,Kohia Terrace School,Full Primary,False,False,940,181.521,645.118,1.562,0.087,4.991,0.999,0.001,0.0,0.0,0.92,0.0,0.08,Major urban area,True
-6944,Randwick Park School,Full Primary,False,False,1608,681.021,741.354,1.368,0.165,8.859,0.954,0.046,0.0,0.0,0.98,0.0,0.02,Major urban area,True
-6946,Oteha Valley School,Contributing,False,False,3082,996.497,1039.159,1.463,0.052,4.195,0.698,0.267,0.029,0.006,0.895,0.0,0.105,Major urban area,True
-6947,The Gardens School,Full Primary,False,False,1486,539.014,819.406,1.547,0.129,3.786,0.739,0.26,0.001,0.0,0.847,0.0,0.153,Major urban area,True
-6955,Upper Harbour Primary School,Contributing,False,False,2151,790.839,2007.538,1.847,0.063,2.649,0.397,0.202,0.237,0.163,0.824,0.0,0.176,Major urban area,True
-6959,Willowbank School (Howick),Contributing,False,False,3455,1031.16,1229.261,1.393,0.071,4.43,0.621,0.369,0.01,0.0,0.957,0.001,0.042,Major urban area,True
-6960,Baverstock Oaks School,Contributing,False,False,2341,853.579,918.55,1.426,0.071,4.573,0.763,0.237,0.0,0.0,0.652,0.0,0.348,Major urban area,True
-6978,Reremoana School,Full Primary,False,False,1145,438.198,994.496,1.813,0.028,4.149,0.789,0.211,0.0,0.0,0.919,0.0,0.081,Major urban area,True
+SchoolID,Org_Name,Org_Type,flag_written_only,flag_future_zone,addresses,children_est,median_walk_m,median_detour_ratio,share_near_boundary,nzdep_mean,kids_share_<=1.3 km,kids_share_1.3-2.3 km,kids_share_2.3-3.2 km,kids_share_>3.2 km,kids_share_nearest_zoned school,kids_share_nearest_overlapping zone,kids_share_nearest_open,kids_share_nearest_other zone,urban_rural,ranked
+565,Stonefields School,Full Primary,False,False,4022,854.02,1156.667,1.348,0.072,3.287,0.553,0.408,0.039,0.0,0.629,0.043,0.0,0.328,Major urban area,True
+570,Mission Heights Primary School,Contributing,False,False,2284,928.533,800.158,1.501,0.073,3.539,0.86,0.043,0.011,0.086,0.869,0.017,0.0,0.113,Major urban area,True
+588,Hingaia Peninsula School,Full Primary,False,False,2296,649.774,1576.682,1.598,0.019,2.625,0.546,0.31,0.144,0.0,0.904,0.021,0.0,0.075,Major urban area,True
+593,Te Uho O Te Nikau Primary School,Contributing,False,False,2451,688.246,1322.156,1.449,0.072,4.128,0.549,0.419,0.033,0.0,0.58,0.023,0.0,0.397,Major urban area,True
+594,Te Kura Rau Iti,Contributing,False,False,1544,148.046,1651.64,1.837,0.072,3.771,0.623,0.24,0.008,0.13,0.868,0.0,0.0,0.132,Major urban area,True
+595,Kauri Flats School,Full Primary,False,False,2213,666.001,834.658,1.48,0.055,4.961,0.567,0.393,0.04,0.0,0.483,0.23,0.0,0.287,Major urban area,True
+625,Tamaoho School,Contributing,False,False,1817,655.921,933.2,1.75,0.068,5.867,0.791,0.203,0.002,0.004,0.687,0.0,0.0,0.313,Medium urban area,True
+688,Ormiston Primary School,Contributing,False,False,2265,1100.16,1110.604,1.559,0.06,4.644,0.619,0.37,0.01,0.0,0.495,0.0,0.0,0.505,Major urban area,True
+723,Te Pae School (Proposed opening date: 2027-01-01),Full Primary,False,True,2243,214.364,1974.751,2.163,0.065,5.35,0.221,0.564,0.117,0.097,0.659,0.138,0.0,0.203,Major urban area,True
+725,Scott Point School,Full Primary,False,False,2957,550.79,971.479,1.708,0.064,2.326,0.752,0.248,0.0,0.0,0.922,0.0,0.0,0.078,Major urban area,True
+748,Ngākōroa School,Full Primary,False,False,2113,155.313,1068.589,1.471,0.008,5.905,0.636,0.119,0.073,0.172,0.956,0.0,0.0,0.044,Major urban area,True
+764,Ahutoetoe School,Contributing,False,False,2334,314.106,784.584,1.317,0.011,1.411,0.971,0.014,0.006,0.008,0.993,0.007,0.0,0.0,Large urban area,True
+767,Nukumea Primary School - Te Kura Tuatahi O Nukumea,Contributing,False,False,1185,215.541,862.21,1.436,0.037,1.842,0.505,0.48,0.015,0.0,0.521,0.151,0.0,0.328,Large urban area,True
+774,Matua Ngaru School,Full Primary,False,False,2509,771.14,1680.737,1.555,0.053,2.491,0.434,0.258,0.066,0.241,0.497,0.029,0.0,0.474,Small urban area,True
+1107,Tauhoa School,Full Primary,False,False,270,74.828,8391.604,1.265,0.007,7.137,0.093,0.06,0.048,0.798,0.989,0.003,0.0,0.008,Rural other,True
+1126,Wellsford School,Full Primary,False,False,1895,481.918,2503.916,1.313,0.011,6.978,0.182,0.226,0.144,0.448,0.946,0.0,0.045,0.009,Small urban area,True
+1164,Everglade School,Contributing,False,False,2238,671.808,988.32,1.617,0.034,6.206,0.775,0.225,0.0,0.0,0.906,0.0,0.0,0.094,Major urban area,True
+1194,Red Beach School,Contributing,False,False,3942,921.997,1235.807,1.482,0.031,3.351,0.528,0.246,0.218,0.009,0.723,0.269,0.0,0.008,Large urban area,True
+1202,Albany School,Contributing,False,False,7732,1342.715,2525.345,1.427,0.005,4.187,0.247,0.229,0.325,0.199,0.633,0.134,0.028,0.205,Major urban area,True
+1203,Alfriston School,Full Primary,False,False,1076,332.749,2711.038,1.459,0.176,4.708,0.06,0.25,0.447,0.243,0.207,0.064,0.0,0.728,Rural other,True
+1204,Anchorage Park School,Contributing,False,False,1079,274.137,879.853,2.022,0.138,7.412,0.57,0.239,0.191,0.0,0.587,0.158,0.0,0.255,Major urban area,True
+1206,Arahoe School,Contributing,False,False,2151,577.017,792.517,1.545,0.135,5.881,0.916,0.084,0.0,0.0,0.735,0.0,0.0,0.265,Major urban area,True
+1208,Ardmore School,Full Primary,False,False,848,284.806,4321.209,1.415,0.041,4.15,0.039,0.047,0.055,0.859,0.199,0.616,0.0,0.185,Rural other,True
+1213,Avondale Primary School (Auckland),Contributing,False,False,5153,949.141,944.701,1.418,0.084,6.945,0.773,0.223,0.003,0.0,0.861,0.08,0.0,0.059,Major urban area,True
+1216,Bailey Road School,Full Primary,False,False,2736,704.096,881.234,1.398,0.095,7.666,0.901,0.099,0.0,0.0,0.641,0.349,0.0,0.01,Major urban area,True
+1218,Bairds Mainfreight Primary School,Contributing,False,False,885,395.306,561.78,1.428,0.097,9.877,0.998,0.002,0.0,0.0,0.975,0.0,0.025,0.0,Major urban area,True
+1219,Balmoral School (Auckland),Full Primary,False,False,3743,838.966,985.67,1.592,0.127,3.981,0.743,0.257,0.001,0.0,0.564,0.255,0.0,0.181,Major urban area,True
+1220,Bayfield School,Contributing,False,False,1478,317.114,548.918,1.424,0.108,3.007,1.0,0.0,0.0,0.0,0.902,0.013,0.0,0.086,Major urban area,True
+1221,Bayswater School,Contributing,False,False,2313,548.291,1008.371,1.514,0.103,3.642,0.602,0.396,0.001,0.0,0.931,0.066,0.0,0.003,Major urban area,True
+1222,Bayview School,Contributing,False,False,2398,642.824,1125.186,1.582,0.047,4.429,0.623,0.287,0.09,0.0,0.654,0.141,0.0,0.205,Major urban area,True
+1223,Beach Haven School,Contributing,False,False,3060,875.806,829.258,1.458,0.05,5.721,0.848,0.152,0.0,0.0,0.89,0.11,0.0,0.0,Major urban area,True
+1224,Beachlands School,Full Primary,False,False,3160,1020.902,1176.789,1.537,0.003,2.004,0.582,0.409,0.008,0.001,1.0,0.0,0.0,0.0,Small urban area,True
+1226,Belmont School (Auckland),Contributing,False,False,3319,842.729,1131.874,1.518,0.084,3.722,0.624,0.375,0.0,0.0,0.295,0.445,0.0,0.26,Major urban area,True
+1227,Birdwood School,Full Primary,False,False,1809,579.75,959.884,1.425,0.097,8.197,0.819,0.152,0.014,0.015,0.707,0.261,0.0,0.031,Major urban area,True
+1229,Birkdale North School,Contributing,False,False,1873,547.053,785.038,1.5,0.077,6.392,0.85,0.15,0.0,0.0,0.541,0.456,0.0,0.004,Major urban area,True
+1230,Birkdale Primary School,Contributing,False,False,1640,433.412,622.003,1.393,0.082,5.168,0.996,0.004,0.0,0.0,0.807,0.138,0.0,0.055,Major urban area,True
+1231,Birkenhead School,Contributing,False,False,3517,658.786,862.182,1.455,0.057,2.768,0.747,0.253,0.0,0.0,0.889,0.086,0.0,0.024,Major urban area,True
+1233,Blockhouse Bay School,Contributing,False,False,2716,649.869,893.492,1.351,0.113,4.809,0.827,0.172,0.002,0.0,0.837,0.057,0.0,0.106,Major urban area,True
+1234,Bombay School,Full Primary,False,False,741,213.953,2583.496,1.317,0.018,2.894,0.313,0.129,0.128,0.43,0.956,0.001,0.0,0.043,Rural settlement,True
+1235,Botany Downs School,Contributing,False,False,6016,1501.937,2151.017,1.615,0.095,3.995,0.264,0.322,0.305,0.109,0.394,0.139,0.0,0.468,Major urban area,True
+1236,Brookby School,Full Primary,False,False,362,69.33,3687.399,1.235,0.039,2.329,0.129,0.139,0.147,0.585,0.896,0.005,0.0,0.099,Rural other,True
+1237,Browns Bay School,Contributing,False,False,4467,968.488,1189.464,1.606,0.075,3.529,0.676,0.324,0.0,0.0,0.784,0.091,0.0,0.125,Major urban area,True
+1239,Buckland School,Full Primary,False,False,1597,369.34,3226.683,1.29,0.07,4.563,0.209,0.058,0.215,0.518,0.317,0.583,0.0,0.101,Medium urban area,True
+1241,Bucklands Beach Primary School,Contributing,False,False,2721,637.557,1011.926,1.378,0.07,3.572,0.751,0.206,0.044,0.0,0.875,0.075,0.0,0.051,Major urban area,True
+1242,Campbells Bay School,Contributing,False,False,5984,1518.984,1583.381,1.519,0.07,3.094,0.325,0.664,0.012,0.0,0.501,0.379,0.0,0.12,Major urban area,True
+1243,Chaucer School,Contributing,False,False,2292,581.325,1019.638,1.646,0.132,6.428,0.865,0.134,0.001,0.0,0.83,0.044,0.0,0.126,Major urban area,True
+1244,Chelsea School,Contributing,False,False,1563,425.741,1009.999,1.532,0.091,2.471,0.687,0.313,0.0,0.0,0.691,0.141,0.0,0.168,Major urban area,True
+1246,Churchill Park School,Full Primary,False,False,1830,537.588,1116.006,1.58,0.042,1.43,0.731,0.269,0.0,0.0,0.633,0.211,0.0,0.156,Major urban area,True
+1247,Clayton Park School,Full Primary,False,False,1271,475.449,715.817,1.352,0.057,7.85,0.987,0.012,0.001,0.0,0.86,0.121,0.0,0.019,Major urban area,True
+1248,Clendon Park School,Contributing,False,False,1672,960.6,762.008,1.468,0.153,9.925,0.981,0.019,0.0,0.0,0.44,0.168,0.177,0.215,Major urban area,True
+1249,Clevedon School,Full Primary,False,False,1708,242.718,3598.389,1.306,0.005,3.522,0.174,0.102,0.086,0.638,0.922,0.023,0.0,0.055,Rural settlement,True
+1251,Sir Edmund Hillary Collegiate Junior School,Contributing,False,False,752,408.703,824.891,1.416,0.13,10.0,0.87,0.13,0.0,0.0,0.361,0.214,0.389,0.036,Major urban area,True
+1252,Coatesville School,Contributing,False,False,925,246.552,3828.441,1.715,0.018,2.405,0.082,0.171,0.14,0.607,0.751,0.0,0.135,0.115,Rural other,True
+1253,Cockle Bay School,Contributing,False,False,2814,816.459,1223.881,1.451,0.064,2.477,0.635,0.365,0.0,0.0,0.56,0.163,0.0,0.278,Major urban area,True
+1254,Colwill School Massey,Full Primary,False,False,2019,545.806,1053.724,1.786,0.058,7.188,0.806,0.194,0.0,0.0,0.823,0.0,0.0,0.177,Major urban area,True
+1255,Conifer Grove School,Full Primary,False,False,2632,615.6,1365.686,1.699,0.026,5.388,0.526,0.471,0.002,0.0,0.758,0.0,0.0,0.242,Major urban area,True
+1256,Cornwall Park District School,Contributing,False,False,2833,553.607,978.907,1.398,0.078,4.13,0.837,0.163,0.0,0.0,0.729,0.022,0.0,0.25,Major urban area,True
+1257,Cosgrove School,Contributing,False,False,4596,1568.377,1065.714,1.371,0.092,7.47,0.743,0.257,0.0,0.0,0.818,0.159,0.0,0.023,Major urban area,True
+1258,Dairy Flat School,Contributing,False,False,2515,586.052,7745.474,1.605,0.018,4.074,0.033,0.049,0.084,0.834,0.49,0.012,0.0,0.498,Rural other,True
+1259,Dawson School,Contributing,False,False,1516,814.639,750.991,1.646,0.125,9.66,0.96,0.04,0.0,0.0,0.349,0.18,0.345,0.126,Major urban area,True
+1260,Devonport Primary School,Contributing,False,False,2757,545.552,1191.408,1.577,0.051,2.118,0.538,0.461,0.0,0.0,0.483,0.472,0.0,0.046,Major urban area,True
+1261,Dominion Road School,Contributing,False,False,3088,636.54,1258.419,1.806,0.131,7.363,0.534,0.466,0.0,0.0,0.602,0.13,0.0,0.268,Major urban area,True
+1262,Don Buck School,Full Primary,False,False,1429,466.458,662.017,1.446,0.082,8.328,0.889,0.11,0.001,0.0,0.894,0.001,0.0,0.104,Major urban area,True
+1263,Drury School,Full Primary,False,False,1541,303.443,1676.315,1.335,0.029,5.86,0.331,0.444,0.101,0.125,0.661,0.0,0.297,0.043,Major urban area,True
+1265,Edendale School (Auckland),Contributing,False,False,4800,1089.996,912.506,1.403,0.115,5.809,0.818,0.182,0.0,0.0,0.569,0.092,0.244,0.095,Major urban area,True
+1266,Edmonton School,Contributing,False,False,2199,480.951,924.083,1.51,0.093,7.83,0.705,0.295,0.0,0.0,0.599,0.314,0.0,0.087,Major urban area,True
+1267,Edmund Hillary School,Full Primary,False,False,891,294.603,867.25,1.639,0.083,9.84,0.949,0.044,0.0,0.007,0.906,0.02,0.0,0.074,Major urban area,True
+1268,Ellerslie School,Full Primary,False,False,5906,1071.12,1201.847,1.376,0.099,3.775,0.507,0.38,0.113,0.0,0.69,0.169,0.0,0.141,Major urban area,True
+1269,Elm Park School,Contributing,False,False,2204,617.884,880.069,1.628,0.108,6.543,0.791,0.209,0.0,0.0,0.933,0.057,0.0,0.01,Major urban area,True
+1270,Epsom Normal School,Contributing,False,False,2864,616.9,881.901,1.384,0.144,4.948,0.847,0.151,0.002,0.0,0.786,0.006,0.0,0.208,Major urban area,True
+1271,Fairburn School,Contributing,False,False,3718,969.177,1269.725,1.685,0.085,9.039,0.495,0.355,0.148,0.002,0.56,0.219,0.0,0.221,Major urban area,True
+1273,Favona School,Contributing,False,False,1661,859.844,865.368,1.585,0.117,9.157,0.928,0.072,0.0,0.0,0.682,0.161,0.0,0.156,Major urban area,True
+1275,Finlayson Park School,Contributing,False,False,2114,1160.817,798.086,1.453,0.153,9.638,0.966,0.034,0.0,0.0,0.615,0.178,0.0,0.207,Major urban area,True
+1276,Flanshaw Road School,Contributing,False,False,1832,442.266,718.694,1.578,0.125,6.865,0.935,0.065,0.0,0.0,0.966,0.0,0.0,0.034,Major urban area,True
+1277,Flat Bush School,Contributing,False,False,984,624.343,522.807,1.449,0.129,9.915,1.0,0.0,0.0,0.0,0.846,0.123,0.031,0.0,Major urban area,True
+1278,Forrest Hill School,Contributing,False,False,4033,1002.178,1000.274,1.351,0.083,4.743,0.701,0.292,0.0,0.007,0.813,0.146,0.0,0.041,Major urban area,True
+1279,Freemans Bay School,Contributing,False,False,29397,749.997,1661.905,1.487,0.038,6.82,0.57,0.382,0.048,0.0,0.792,0.0,0.0,0.208,Major urban area,True
+1280,Freyberg Community School,Contributing,False,False,2609,585.114,1108.434,1.936,0.084,7.054,0.683,0.314,0.003,0.0,0.632,0.232,0.0,0.136,Major urban area,True
+1281,Fruitvale Road School,Contributing,False,False,2701,639.383,815.92,1.574,0.151,6.843,0.913,0.087,0.0,0.0,0.89,0.0,0.0,0.11,Major urban area,True
+1282,Gladstone School (Auckland),Contributing,False,False,4607,1243.556,1082.173,1.427,0.048,5.012,0.732,0.268,0.0,0.0,0.754,0.177,0.0,0.069,Major urban area,True
+1283,Glamorgan School,Contributing,False,False,2478,705.341,886.437,1.497,0.108,3.892,0.909,0.091,0.0,0.0,0.899,0.05,0.0,0.051,Major urban area,True
+1285,Glen Eden School,Contributing,False,False,3006,623.191,877.145,1.377,0.102,7.6,0.897,0.103,0.0,0.0,0.889,0.013,0.0,0.098,Major urban area,True
+1287,Glen Innes School,Full Primary,False,False,1963,507.772,742.963,1.417,0.089,8.595,0.992,0.008,0.0,0.0,0.643,0.044,0.259,0.054,Major urban area,True
+1289,Glen Taylor School,Full Primary,False,False,1531,415.21,564.661,1.322,0.229,7.011,0.96,0.04,0.0,0.0,0.509,0.1,0.263,0.128,Major urban area,True
+1290,Glenavon School,Full Primary,False,False,2629,715.024,1117.73,1.771,0.128,7.488,0.685,0.247,0.068,0.0,0.646,0.205,0.0,0.149,Major urban area,True
+1291,Glenbrae Primary School,Full Primary,False,False,1331,480.882,567.888,1.471,0.081,7.642,0.992,0.008,0.0,0.0,0.95,0.029,0.0,0.021,Major urban area,True
+1292,Glenbrook School,Full Primary,False,False,1021,238.041,7639.083,1.331,0.012,4.016,0.063,0.066,0.073,0.798,0.973,0.006,0.0,0.021,Rural other,True
+1293,Glendene School,Contributing,False,False,2816,808.437,1318.588,1.575,0.053,7.543,0.51,0.486,0.004,0.0,0.551,0.328,0.0,0.121,Major urban area,True
+1294,Glendowie School,Full Primary,False,False,1896,643.32,1076.992,1.427,0.136,2.52,0.629,0.354,0.017,0.0,0.632,0.042,0.0,0.325,Major urban area,True
+1296,Glenfield Primary School,Contributing,False,False,3266,604.189,974.956,1.394,0.071,5.839,0.808,0.192,0.0,0.0,0.668,0.145,0.0,0.187,Major urban area,True
+1298,Green Bay Primary School,Full Primary,False,False,2462,731.038,987.867,1.433,0.063,4.44,0.785,0.206,0.01,0.0,0.852,0.011,0.0,0.137,Major urban area,True
+1299,Greenhithe School,Contributing,False,False,2567,820.223,1322.372,1.423,0.013,1.678,0.464,0.414,0.101,0.021,0.785,0.207,0.0,0.008,Major urban area,True
+1301,Grey Lynn School,Contributing,False,False,2560,466.061,764.507,1.488,0.095,4.68,0.987,0.013,0.0,0.0,0.812,0.108,0.0,0.08,Major urban area,True
+1302,Halsey Drive School,Contributing,False,False,2500,493.425,1118.999,1.486,0.043,4.633,0.783,0.205,0.012,0.0,0.809,0.123,0.0,0.068,Major urban area,True
+1304,Hauraki School,Contributing,False,False,3549,832.08,1174.147,1.458,0.068,3.482,0.619,0.381,0.0,0.0,0.686,0.236,0.0,0.077,Major urban area,True
+1305,Hay Park School,Contributing,False,False,2023,559.04,826.424,1.638,0.179,7.116,0.881,0.119,0.0,0.0,0.794,0.058,0.0,0.148,Major urban area,True
+1306,Helensville School,Full Primary,False,False,2059,508.108,974.178,1.439,0.003,4.841,0.644,0.17,0.051,0.135,0.922,0.0,0.0,0.078,Small urban area,True
+1308,Henderson North School,Contributing,False,False,2898,635.434,1049.63,1.579,0.064,8.578,0.792,0.208,0.0,0.0,0.686,0.241,0.0,0.073,Major urban area,True
+1309,Te Kura o Te Kōpua Henderson Primary School,Contributing,False,False,3285,586.668,1099.849,1.658,0.096,8.063,0.701,0.299,0.0,0.0,0.669,0.215,0.0,0.116,Major urban area,True
+1310,Henderson South School,Contributing,False,False,2389,519.608,1190.776,1.604,0.057,8.779,0.612,0.388,0.0,0.0,0.926,0.0,0.072,0.002,Major urban area,True
+1311,Henderson Valley School,Contributing,False,False,1734,581.401,2757.548,1.178,0.057,7.256,0.043,0.153,0.573,0.231,0.296,0.103,0.297,0.303,Rural other,True
+1312,Hillpark School,Contributing,False,False,2314,811.984,983.512,1.414,0.131,5.908,0.647,0.321,0.032,0.0,0.67,0.259,0.0,0.071,Major urban area,True
+1313,Hillsborough School,Contributing,False,False,2114,564.119,951.159,1.645,0.079,4.359,0.829,0.105,0.062,0.005,0.881,0.003,0.0,0.116,Major urban area,True
+1314,Hobsonville School,Full Primary,False,False,2712,592.74,1008.428,1.35,0.09,3.629,0.712,0.215,0.073,0.0,0.678,0.2,0.0,0.122,Major urban area,True
+1317,Homai School,Contributing,False,False,2260,613.429,1083.744,1.421,0.091,9.151,0.76,0.239,0.002,0.0,0.696,0.007,0.021,0.276,Major urban area,True
+1319,Howick Primary School,Contributing,False,False,3400,845.968,1169.167,1.553,0.109,5.504,0.575,0.37,0.055,0.0,0.872,0.036,0.0,0.092,Major urban area,True
+1320,Huapai District School,Full Primary,False,False,1631,341.717,992.136,1.456,0.039,3.178,0.653,0.048,0.074,0.225,0.931,0.054,0.0,0.016,Small urban area,True
+1322,Jean Batten School,Contributing,False,False,1257,560.56,631.305,1.348,0.091,9.105,0.91,0.076,0.014,0.0,0.858,0.087,0.045,0.01,Major urban area,True
+1324,Kaipara Flats School,Contributing,False,False,432,103.165,5101.986,1.454,0.0,3.116,0.172,0.064,0.067,0.697,0.769,0.156,0.056,0.019,Rural settlement,True
+1325,Karaka School,Full Primary,False,False,845,140.851,4272.068,1.14,0.011,3.683,0.178,0.133,0.169,0.52,0.648,0.061,0.0,0.292,Rural other,True
+1326,Kaukapakapa School,Full Primary,False,False,1202,378.757,4187.354,1.342,0.004,3.389,0.129,0.236,0.084,0.551,0.958,0.034,0.0,0.008,Rural settlement,True
+1327,Kauri Park School,Contributing,False,False,2190,644.984,1145.12,1.904,0.076,4.006,0.649,0.351,0.0,0.0,0.613,0.213,0.0,0.174,Major urban area,True
+1328,Kaurilands School,Contributing,False,False,1802,588.5,879.06,1.384,0.105,3.607,0.858,0.142,0.0,0.0,0.802,0.123,0.0,0.075,Major urban area,True
+1331,Kelston School,Contributing,False,False,2413,554.117,1364.566,1.898,0.112,8.068,0.509,0.491,0.0,0.0,0.752,0.001,0.0,0.247,Major urban area,True
+1332,Kelvin Road School,Contributing,False,False,3656,1513.826,1128.959,1.555,0.069,9.056,0.59,0.323,0.083,0.004,0.442,0.23,0.0,0.328,Major urban area,True
+1333,Moanaroa School,Contributing,False,False,1643,738.0,717.468,1.428,0.133,9.207,0.948,0.052,0.0,0.0,0.734,0.158,0.0,0.108,Major urban area,True
+1334,Kohimarama School,Full Primary,False,False,4162,748.39,1038.803,1.484,0.134,2.186,0.654,0.338,0.008,0.0,0.729,0.001,0.0,0.27,Major urban area,True
+1335,Konini School (Auckland),Contributing,False,False,1799,598.662,983.946,1.552,0.107,4.667,0.85,0.15,0.0,0.0,0.762,0.027,0.0,0.212,Major urban area,True
+1336,Koru School,Full Primary,False,False,1775,808.489,923.083,1.598,0.146,9.594,0.885,0.115,0.0,0.0,0.765,0.04,0.188,0.006,Major urban area,True
+1339,Leabank School,Contributing,False,False,1872,908.959,866.349,1.468,0.109,9.807,0.899,0.097,0.004,0.0,0.73,0.025,0.0,0.245,Major urban area,True
+1341,Lincoln Heights School,Full Primary,False,False,2572,818.777,1009.774,1.66,0.06,7.881,0.741,0.259,0.0,0.0,0.69,0.162,0.0,0.148,Major urban area,True
+1342,Long Bay School,Contributing,False,False,4042,997.906,1518.224,1.379,0.052,3.008,0.461,0.385,0.042,0.112,0.746,0.087,0.0,0.167,Major urban area,True
+1343,Mairangi Bay School,Contributing,False,False,3909,902.594,1307.092,1.617,0.092,3.62,0.558,0.383,0.059,0.0,0.644,0.285,0.06,0.012,Major urban area,True
+1346,Maangere Bridge School,Contributing,False,False,3569,1005.701,1295.322,1.381,0.041,6.243,0.461,0.503,0.037,0.0,0.399,0.518,0.0,0.083,Major urban area,True
+1347,Mangere Central School,Full Primary,False,False,2867,1038.292,1257.059,1.374,0.054,9.233,0.695,0.253,0.012,0.04,0.754,0.028,0.145,0.073,Major urban area,True
+1348,Māngere East School,Full Primary,False,False,2031,873.612,940.271,1.68,0.153,9.685,0.815,0.185,0.0,0.0,0.451,0.134,0.033,0.381,Major urban area,True
+1350,Manuka Primary School,Contributing,False,False,2569,585.217,807.734,1.392,0.1,5.175,0.848,0.152,0.0,0.0,0.833,0.025,0.0,0.142,Major urban area,True
+1352,Manurewa East School,Contributing,False,False,2170,787.405,930.902,1.476,0.148,9.4,0.746,0.254,0.0,0.0,0.663,0.147,0.0,0.19,Major urban area,True
+1354,Manurewa Central School,Contributing,False,False,865,194.29,581.418,1.495,0.12,8.295,1.0,0.0,0.0,0.0,0.898,0.022,0.0,0.08,Major urban area,True
+1355,Manurewa South School,Contributing,False,False,2256,877.077,977.882,1.724,0.1,9.645,0.818,0.182,0.0,0.0,0.705,0.026,0.0,0.269,Major urban area,True
+1356,Manurewa West School,Contributing,False,False,2198,797.046,1025.738,1.658,0.113,9.457,0.779,0.221,0.0,0.0,0.557,0.036,0.0,0.408,Major urban area,True
+1357,Maraetai Beach School,Full Primary,False,False,1422,373.834,1003.582,1.279,0.049,2.006,0.604,0.12,0.007,0.269,0.73,0.251,0.0,0.019,Small urban area,True
+1361,Marlborough School,Contributing,False,False,2223,518.963,807.645,1.576,0.142,6.017,0.974,0.026,0.0,0.0,0.773,0.124,0.0,0.103,Major urban area,True
+1362,Marshall Laing School,Contributing,False,False,2964,726.412,930.945,1.561,0.163,6.468,0.906,0.088,0.006,0.0,0.742,0.191,0.0,0.067,Major urban area,True
+1363,Massey Primary School,Full Primary,False,False,2249,570.045,1181.356,1.528,0.125,7.934,0.608,0.374,0.015,0.003,0.705,0.105,0.0,0.189,Major urban area,True
+1364,Matakana School,Contributing,False,False,3294,313.931,7442.163,1.34,0.009,2.817,0.198,0.052,0.042,0.709,0.971,0.023,0.0,0.006,Rural settlement,True
+1365,Matipo Road School,Contributing,False,False,2452,686.136,913.645,1.431,0.124,6.289,0.911,0.089,0.0,0.0,0.655,0.153,0.0,0.192,Major urban area,True
+1366,Mauku School,Contributing,False,False,364,97.084,3093.433,1.343,0.148,3.086,0.139,0.185,0.207,0.469,0.644,0.324,0.0,0.032,Rural other,True
+1367,Maungawhau School,Contributing,False,False,2648,639.445,867.961,1.503,0.11,3.215,0.907,0.093,0.0,0.0,0.903,0.022,0.0,0.074,Major urban area,True
+1368,May Road School,Contributing,False,False,2806,770.951,662.552,1.326,0.092,7.976,0.882,0.118,0.0,0.0,0.927,0.07,0.0,0.003,Major urban area,True
+1370,Meadowbank School,Contributing,False,False,4770,1272.665,1336.338,1.712,0.067,2.664,0.487,0.468,0.045,0.0,0.925,0.005,0.0,0.069,Major urban area,True
+1371,Mellons Bay School,Contributing,False,False,1909,552.646,1069.028,1.572,0.068,2.167,0.755,0.245,0.0,0.0,0.834,0.013,0.0,0.153,Major urban area,True
+1375,Milford School (Auckland),Contributing,False,False,3938,551.353,990.555,1.346,0.085,3.843,0.865,0.135,0.0,0.0,0.816,0.104,0.0,0.08,Major urban area,True
+1378,Mt Eden Normal School,Contributing,False,False,5126,772.149,991.017,1.506,0.071,4.336,0.893,0.107,0.0,0.0,0.812,0.136,0.0,0.053,Major urban area,True
+1380,Mountain View School,Contributing,False,False,2564,730.452,1010.378,1.415,0.052,9.226,0.775,0.225,0.0,0.0,0.569,0.144,0.273,0.014,Major urban area,True
+1381,Mt Albert School,Contributing,False,False,5875,911.2,1089.639,1.464,0.065,5.147,0.69,0.31,0.0,0.0,0.753,0.142,0.008,0.097,Major urban area,True
+1384,Mt Roskill Primary School,Contributing,False,False,1895,433.631,1018.277,1.43,0.119,7.76,0.672,0.328,0.0,0.0,0.502,0.07,0.0,0.428,Major urban area,True
+1387,Murrays Bay School,Contributing,False,False,4795,1112.315,1307.114,1.679,0.056,3.303,0.601,0.39,0.008,0.0,0.757,0.151,0.053,0.039,Major urban area,True
+1388,Macleans Primary School,Contributing,False,False,3240,1067.118,980.802,1.566,0.171,5.633,0.81,0.123,0.065,0.002,0.765,0.204,0.0,0.031,Major urban area,True
+1389,New Lynn School,Contributing,False,False,3623,586.186,849.468,1.391,0.065,7.675,0.902,0.098,0.0,0.0,0.97,0.004,0.0,0.026,Major urban area,True
+1390,New Windsor School,Contributing,False,False,2987,868.381,985.993,1.589,0.075,6.98,0.823,0.177,0.0,0.0,0.748,0.205,0.0,0.047,Major urban area,True
+1391,Newmarket School,Contributing,False,False,8165,666.731,1231.092,1.572,0.035,5.658,0.671,0.315,0.014,0.0,0.788,0.018,0.0,0.194,Major urban area,True
+1392,Te Uru Karaka Newton Central School,Contributing,False,False,8271,495.662,1238.227,1.52,0.09,4.829,0.612,0.386,0.001,0.0,0.711,0.212,0.0,0.077,Major urban area,True
+1393,Nga Iwi School,Contributing,False,False,1135,511.017,760.311,1.477,0.164,9.888,0.871,0.129,0.0,0.0,0.639,0.181,0.069,0.111,Major urban area,True
+1395,Northcote School (Auckland),Contributing,False,False,3855,791.115,1205.206,1.548,0.056,2.863,0.534,0.447,0.019,0.0,0.663,0.186,0.0,0.151,Major urban area,True
+1399,Onehunga Primary School,Contributing,False,False,6378,861.969,901.602,1.39,0.028,5.915,0.868,0.132,0.0,0.0,0.779,0.099,0.0,0.121,Major urban area,True
+1400,Onepoto School,Contributing,False,False,2186,265.839,701.104,1.937,0.087,6.869,0.904,0.096,0.0,0.0,0.915,0.062,0.0,0.022,Major urban area,True
+1401,Opaheke School,Full Primary,False,False,2354,576.307,910.158,1.487,0.028,7.112,0.816,0.043,0.007,0.135,0.898,0.001,0.076,0.026,Major urban area,True
+1402,Orakei School,Full Primary,False,False,2734,471.486,1143.669,1.73,0.025,5.77,0.604,0.387,0.009,0.0,0.918,0.0,0.0,0.082,Major urban area,True
+1403,Oranga School,Contributing,False,False,5238,1053.042,1116.219,1.485,0.121,6.177,0.676,0.324,0.0,0.0,0.569,0.327,0.0,0.104,Major urban area,True
+1404,Oratia School,Contributing,False,False,3381,652.967,4446.893,1.398,0.047,3.915,0.147,0.155,0.101,0.597,0.6,0.002,0.198,0.2,Rural other,True
+1406,Orewa Beach School,Contributing,False,False,4916,522.659,1223.787,1.352,0.044,4.883,0.414,0.433,0.017,0.136,0.983,0.0,0.0,0.017,Large urban area,True
+1407,Orewa Primary School,Contributing,False,False,2855,603.534,1282.539,1.588,0.055,2.251,0.632,0.335,0.029,0.004,0.955,0.009,0.0,0.037,Large urban area,True
+1409,Otahuhu School,Contributing,False,False,4098,956.273,1013.873,1.381,0.049,9.7,0.725,0.269,0.006,0.0,0.902,0.049,0.0,0.049,Major urban area,True
+1412,Owairaka District School,Contributing,False,False,3911,752.323,868.302,1.46,0.122,5.774,0.855,0.144,0.0,0.0,0.806,0.122,0.028,0.044,Major urban area,True
+1413,Owairoa Primary School,Contributing,False,False,6780,1623.597,1225.843,1.451,0.076,4.489,0.499,0.221,0.237,0.042,0.414,0.46,0.0,0.126,Major urban area,True
+1414,Paerata School,Full Primary,False,False,978,183.481,938.284,1.6,0.014,4.3,0.609,0.031,0.105,0.255,0.743,0.097,0.0,0.16,Rural settlement,True
+1416,Pakuranga Heights School,Contributing,False,False,2527,625.649,755.58,1.465,0.09,6.854,0.976,0.024,0.0,0.0,0.788,0.171,0.0,0.041,Major urban area,True
+1418,Panama Road School,Full Primary,False,False,3082,723.603,997.491,1.429,0.051,8.998,0.712,0.274,0.014,0.0,0.862,0.057,0.0,0.081,Major urban area,True
+1419,Panmure Bridge School,Full Primary,False,False,1798,302.263,943.877,1.491,0.083,8.54,0.897,0.103,0.0,0.0,0.67,0.213,0.0,0.117,Major urban area,True
+1420,Panmure District School,Full Primary,False,False,2912,405.212,953.821,1.684,0.087,7.473,0.854,0.145,0.001,0.0,0.793,0.172,0.0,0.035,Major urban area,True
+1421,Papakura Central School,Contributing,False,False,3044,643.244,965.81,1.638,0.065,7.016,0.796,0.199,0.0,0.005,0.683,0.012,0.264,0.041,Major urban area,True
+1423,Papakura Normal School,Full Primary,False,False,3575,1029.47,1362.489,1.651,0.052,7.442,0.521,0.469,0.011,0.0,0.896,0.057,0.0,0.047,Major urban area,True
+1426,Papatoetoe Central School,Contributing,False,False,4515,1159.383,969.031,1.279,0.097,7.949,0.703,0.291,0.005,0.001,0.912,0.01,0.0,0.078,Major urban area,True
+1427,Papatoetoe East School,Contributing,False,False,2536,805.083,932.852,1.501,0.057,8.878,0.849,0.151,0.0,0.0,0.545,0.08,0.0,0.375,Major urban area,True
+1429,Papatoetoe North School,Contributing,False,False,2546,1059.867,849.165,1.521,0.085,8.86,0.89,0.11,0.0,0.0,0.859,0.078,0.0,0.063,Major urban area,True
+1430,Papatoetoe South School,Contributing,False,False,3079,1029.205,1179.676,1.67,0.05,8.847,0.626,0.372,0.002,0.0,0.583,0.032,0.0,0.385,Major urban area,True
+1431,Papatoetoe West School,Contributing,False,False,4071,1288.831,1143.995,1.471,0.111,8.619,0.582,0.412,0.003,0.002,0.799,0.024,0.0,0.177,Major urban area,True
+1432,Parakai School,Full Primary,False,False,662,201.918,998.067,1.579,0.002,7.598,0.626,0.066,0.03,0.278,1.0,0.0,0.0,0.0,Small urban area,True
+1434,Mangapikopiko School,Contributing,False,False,2073,479.439,1168.056,1.565,0.074,8.176,0.187,0.757,0.056,0.0,0.083,0.0,0.906,0.011,Major urban area,True
+1436,Parnell School,Full Primary,False,False,7486,592.814,1332.093,1.492,0.023,4.433,0.655,0.263,0.082,0.0,0.898,0.087,0.0,0.014,Major urban area,True
+1438,Patumāhoe Primary School,Contributing,False,False,1044,322.575,1200.014,1.389,0.006,3.363,0.574,0.13,0.053,0.243,0.855,0.017,0.0,0.128,Small urban area,True
+1439,Pigeon Mountain School,Contributing,False,False,3060,919.089,1186.412,1.661,0.044,4.414,0.673,0.323,0.004,0.0,0.614,0.294,0.0,0.092,Major urban area,True
+1440,Point Chevalier School Rangi-mata-rau,Contributing,False,False,3805,872.524,1085.227,1.489,0.023,3.692,0.648,0.342,0.01,0.0,0.94,0.011,0.0,0.049,Major urban area,True
+1441,Pt England School,Full Primary,False,False,1668,558.774,747.54,1.354,0.058,9.791,0.998,0.002,0.0,0.0,0.669,0.187,0.131,0.013,Major urban area,True
+1444,Pomaria Road School,Contributing,False,False,3785,959.046,999.436,1.504,0.07,9.013,0.684,0.316,0.0,0.0,0.813,0.085,0.0,0.102,Major urban area,True
+1446,Ponsonby Primary School,Contributing,False,False,2654,279.635,949.737,1.603,0.131,2.814,0.935,0.065,0.0,0.0,0.62,0.002,0.0,0.378,Major urban area,True
+1447,Te Kura ki Hikurangi (Auckland),Contributing,False,False,3599,1109.879,1170.518,1.548,0.106,7.643,0.654,0.345,0.001,0.0,0.597,0.0,0.319,0.084,Major urban area,True
+1448,Puhinui School,Contributing,False,False,4279,975.801,1041.731,1.443,0.04,8.038,0.865,0.132,0.003,0.0,0.723,0.08,0.0,0.197,Major urban area,True
+1450,Pukekohe East School,Contributing,False,False,584,148.336,3603.438,1.315,0.022,3.635,0.139,0.142,0.128,0.59,0.648,0.136,0.0,0.215,Medium urban area,True
+1451,Pukekohe Hill School,Contributing,False,False,3747,714.242,1296.501,1.456,0.036,5.693,0.558,0.425,0.017,0.0,0.894,0.024,0.0,0.082,Medium urban area,True
+1453,Pukekohe North School,Full Primary,False,False,3020,958.938,879.37,1.444,0.058,8.893,0.918,0.046,0.011,0.025,0.979,0.008,0.0,0.013,Medium urban area,True
+1455,Puni School,Contributing,False,False,804,224.435,4533.478,1.292,0.076,4.551,0.079,0.102,0.14,0.68,0.442,0.351,0.072,0.134,Rural other,True
+1456,Ramarama School,Full Primary,False,False,1002,143.124,2267.457,2.268,0.015,3.265,0.121,0.438,0.124,0.316,0.883,0.071,0.0,0.046,Rural other,True
+1458,Rānui Primary School,Contributing,False,False,2388,761.516,795.291,1.601,0.134,8.973,0.892,0.108,0.0,0.0,0.778,0.133,0.041,0.048,Major urban area,True
+1459,Redhill School,Full Primary,False,False,1258,395.826,886.949,1.621,0.077,8.504,0.906,0.087,0.005,0.002,0.999,0.001,0.0,0.0,Major urban area,True
+1460,Redoubt North School,Full Primary,False,False,1735,694.122,760.971,1.565,0.092,8.275,0.859,0.141,0.0,0.0,0.575,0.101,0.281,0.043,Major urban area,True
+1462,Remuera School,Contributing,False,False,5541,1093.421,1419.994,1.396,0.084,3.093,0.445,0.404,0.149,0.002,0.681,0.054,0.0,0.265,Major urban area,True
+1463,Richmond Road School,Contributing,True,False,2428,340.77,606.238,1.334,0.123,3.134,1.0,0.0,0.0,0.0,0.86,0.065,0.0,0.075,Major urban area,True
+1464,Riverhead School,Full Primary,False,False,1889,610.644,1547.468,1.298,0.021,2.542,0.362,0.489,0.065,0.084,0.996,0.0,0.0,0.004,Small urban area,True
+1465,Riverhills School,Contributing,False,False,2015,548.318,1106.933,1.997,0.083,6.687,0.646,0.158,0.196,0.0,0.736,0.121,0.0,0.143,Major urban area,True
+1466,Riverina School,Contributing,False,False,1206,210.284,902.044,1.574,0.075,5.883,0.866,0.134,0.0,0.0,0.971,0.0,0.0,0.029,Major urban area,True
+1467,Robertson Road School,Full Primary,False,False,1052,545.751,648.128,1.414,0.118,9.643,0.995,0.005,0.0,0.0,0.684,0.0,0.035,0.281,Major urban area,True
+1468,Rongomai School,Contributing,False,False,803,441.662,606.744,1.593,0.116,9.935,1.0,0.0,0.0,0.0,0.742,0.223,0.035,0.0,Major urban area,True
+1470,Roscommon School,Contributing,False,False,1284,698.299,719.158,1.506,0.076,9.888,0.978,0.022,0.0,0.0,0.418,0.0,0.566,0.016,Major urban area,True
+1471,Te Kura o Pātiki Rosebank School,Contributing,False,False,4288,1076.171,1075.622,1.413,0.053,8.096,0.717,0.283,0.0,0.0,0.889,0.097,0.0,0.014,Major urban area,True
+1474,Rowandale School,Contributing,False,False,1383,802.547,595.311,1.505,0.14,9.866,0.984,0.016,0.0,0.0,0.902,0.051,0.0,0.048,Major urban area,True
+1475,Royal Oak School,Contributing,False,False,4427,774.556,987.768,1.5,0.114,4.806,0.763,0.237,0.0,0.0,0.777,0.033,0.0,0.19,Major urban area,True
+1476,Royal Road School,Full Primary,False,False,2864,691.65,1025.142,1.447,0.082,7.527,0.856,0.144,0.0,0.0,0.924,0.029,0.0,0.047,Major urban area,True
+1477,Ruapotaka School,Full Primary,False,False,1801,460.547,746.799,1.656,0.113,9.536,1.0,0.0,0.0,0.0,0.61,0.366,0.0,0.024,Major urban area,True
+1478,Rutherford School,Contributing,False,False,1882,437.179,1295.805,1.615,0.05,6.162,0.662,0.319,0.019,0.0,0.759,0.037,0.0,0.203,Major urban area,True
+1479,Sandspit Road School,Full Primary,False,False,1452,394.608,953.225,1.5,0.045,6.035,0.643,0.152,0.102,0.104,0.728,0.042,0.192,0.038,Small urban area,True
+1480,Shelly Park School,Contributing,False,False,2786,759.777,1540.411,1.427,0.051,2.391,0.444,0.338,0.07,0.148,0.593,0.068,0.0,0.339,Major urban area,True
+1481,Sherwood School (Auckland),Contributing,False,False,2531,688.024,956.329,1.596,0.126,4.299,0.781,0.219,0.0,0.0,0.776,0.186,0.0,0.038,Major urban area,True
+1482,Silverdale School,Contributing,False,False,4631,1611.329,1565.079,1.401,0.026,2.334,0.365,0.542,0.057,0.036,0.89,0.0,0.0,0.11,Large urban area,True
+1489,St Heliers School,Full Primary,False,False,3178,671.459,836.29,1.43,0.14,2.097,0.943,0.057,0.0,0.0,0.906,0.002,0.0,0.092,Major urban area,True
+1499,St Leonards Road School,Contributing,False,False,2789,865.737,1027.751,1.509,0.072,8.499,0.814,0.175,0.011,0.0,0.718,0.158,0.0,0.124,Major urban area,True
+1510,St Thomas School (Auckland),Full Primary,False,False,4584,1037.382,1512.957,1.6,0.158,2.775,0.411,0.281,0.299,0.008,0.592,0.048,0.0,0.36,Major urban area,True
+1511,Stanhope Road School,Full Primary,False,False,5827,1026.704,1141.664,1.619,0.078,4.955,0.583,0.417,0.0,0.0,0.763,0.123,0.0,0.114,Major urban area,True
+1512,Stanley Bay School,Contributing,False,False,1657,401.042,1114.942,1.377,0.059,1.946,0.855,0.145,0.0,0.0,0.792,0.208,0.0,0.0,Major urban area,True
+1513,Stanmore Bay School,Contributing,False,False,3836,1004.832,1465.09,1.524,0.018,3.887,0.468,0.457,0.056,0.02,0.935,0.04,0.0,0.025,Large urban area,True
+1515,Sunnyhills School,Contributing,False,False,2676,712.878,1095.704,1.595,0.071,3.841,0.781,0.212,0.007,0.0,0.563,0.381,0.0,0.056,Major urban area,True
+1516,Sunnybrae Normal School,Contributing,False,False,2769,525.194,987.992,1.393,0.119,5.521,0.73,0.27,0.0,0.0,0.585,0.34,0.0,0.075,Major urban area,True
+1518,Sunnynook School,Contributing,False,False,4054,1063.137,1144.131,1.606,0.046,5.157,0.612,0.349,0.033,0.006,0.761,0.188,0.0,0.052,Major urban area,True
+1519,Sunnyvale School,Contributing,False,False,2964,859.589,1205.578,1.753,0.055,7.174,0.51,0.445,0.045,0.0,0.736,0.0,0.238,0.026,Major urban area,True
+1520,Sutton Park School,Full Primary,False,False,1295,707.731,726.104,1.325,0.128,9.793,0.955,0.044,0.001,0.0,0.804,0.024,0.14,0.031,Major urban area,True
+1521,Swanson School,Full Primary,False,False,3978,1196.522,1765.326,1.324,0.043,5.45,0.175,0.551,0.138,0.136,0.457,0.106,0.366,0.071,Major urban area,True
+1522,Sylvia Park School,Full Primary,False,False,2951,562.732,853.356,1.489,0.091,7.317,0.776,0.201,0.023,0.0,0.761,0.204,0.0,0.036,Major urban area,True
+1523,Takanini School,Full Primary,False,False,3388,1063.046,938.827,1.483,0.033,7.15,0.776,0.219,0.003,0.001,0.798,0.006,0.0,0.196,Major urban area,True
+1525,Takapuna School,Contributing,False,False,5325,573.994,976.866,1.347,0.029,4.443,0.662,0.334,0.004,0.0,0.867,0.127,0.0,0.006,Major urban area,True
+1526,Tāmaki School,Full Primary,False,False,1411,446.82,838.325,1.553,0.172,9.443,0.935,0.065,0.0,0.0,0.536,0.266,0.0,0.199,Major urban area,True
+1528,Target Road School,Contributing,False,False,5512,1120.37,1357.257,1.37,0.026,5.062,0.435,0.386,0.166,0.013,0.883,0.0,0.0,0.117,Major urban area,True
+1529,Taupaki School,Full Primary,False,False,847,202.893,3801.316,1.333,0.032,5.409,0.105,0.131,0.156,0.608,0.629,0.261,0.0,0.11,Rural other,True
+1531,Peninsula Primary School,Contributing,False,False,2570,785.145,944.517,1.667,0.068,6.285,0.839,0.161,0.0,0.0,0.972,0.028,0.0,0.0,Major urban area,True
+1532,Te Hihi School,Full Primary,False,False,861,165.626,4381.054,1.19,0.001,4.85,0.071,0.076,0.106,0.747,0.833,0.062,0.0,0.105,Rural other,True
+1534,Te Papapa School,Contributing,False,False,5157,804.967,1062.253,1.456,0.056,7.127,0.88,0.118,0.002,0.0,0.733,0.243,0.0,0.024,Major urban area,True
+1535,Three Kings School,Contributing,False,False,3894,690.578,1041.908,1.393,0.079,4.876,0.7,0.279,0.021,0.0,0.624,0.094,0.0,0.281,Major urban area,True
+1536,Tirimoana School,Contributing,False,False,2525,604.137,942.68,1.526,0.112,6.451,0.752,0.248,0.0,0.0,0.626,0.276,0.0,0.097,Major urban area,True
+1537,Titirangi School,Contributing,False,False,2361,584.299,1947.454,1.483,0.043,2.298,0.235,0.476,0.237,0.052,0.607,0.228,0.0,0.165,Major urban area,True
+1538,Torbay School,Contributing,False,False,5136,1252.103,1404.858,1.545,0.058,3.511,0.479,0.495,0.026,0.0,0.644,0.204,0.0,0.152,Major urban area,True
+1540,Valley School,Contributing,False,False,2897,766.116,1530.249,1.581,0.026,3.449,0.426,0.553,0.021,0.0,0.868,0.0,0.0,0.132,Medium urban area,True
+1541,Vauxhall School,Contributing,False,False,1599,402.352,1108.734,1.506,0.124,2.372,0.729,0.271,0.0,0.0,0.678,0.153,0.0,0.169,Major urban area,True
+1543,Verran Primary School,Contributing,False,False,2120,512.077,1151.57,1.772,0.109,3.645,0.607,0.393,0.0,0.0,0.693,0.035,0.0,0.271,Major urban area,True
+1544,Victoria Avenue School,Contributing,False,False,2292,624.644,1121.306,1.552,0.063,2.89,0.642,0.358,0.0,0.0,0.861,0.002,0.0,0.138,Major urban area,True
+1546,Viscount School,Full Primary,False,False,2173,933.445,1239.586,1.454,0.083,9.914,0.651,0.349,0.0,0.001,0.458,0.17,0.348,0.024,Major urban area,True
+1547,Waiau Pa School,Full Primary,False,False,1470,304.891,4563.09,1.239,0.005,3.536,0.157,0.101,0.085,0.657,0.993,0.0,0.0,0.007,Rural settlement,True
+1549,Waikowhai Primary School,Contributing,False,False,1881,453.645,888.581,1.426,0.106,6.045,0.83,0.164,0.005,0.0,0.711,0.212,0.0,0.077,Major urban area,True
+1550,Waimauku School,Full Primary,False,False,2221,644.079,5169.389,1.227,0.011,2.816,0.233,0.052,0.052,0.663,0.922,0.041,0.0,0.037,Small urban area,True
+1552,Wainui School,Full Primary,False,False,803,204.241,6950.73,1.548,0.005,2.613,0.053,0.084,0.095,0.769,0.85,0.002,0.0,0.148,Rural other,True
+1557,Waitakere School,Full Primary,False,False,1329,354.776,4163.927,1.281,0.006,3.729,0.206,0.2,0.09,0.504,0.838,0.141,0.0,0.021,Rural settlement,True
+1558,Waitoki School,Full Primary,False,False,375,124.842,3071.315,1.389,0.008,2.112,0.229,0.148,0.148,0.476,0.935,0.028,0.0,0.037,Rural other,True
+1559,Waiuku Primary School,Full Primary,False,False,1805,547.715,1017.97,1.41,0.041,5.46,0.667,0.268,0.041,0.024,0.908,0.0,0.079,0.013,Small urban area,True
+1560,Wakaaranga School,Contributing,False,False,4350,1187.912,1032.599,1.363,0.056,4.651,0.682,0.317,0.001,0.0,0.708,0.257,0.0,0.035,Major urban area,True
+1561,Warkworth School,Contributing,False,False,4247,779.475,1964.588,1.44,0.002,4.976,0.281,0.335,0.237,0.147,0.97,0.009,0.014,0.007,Small urban area,True
+1562,Waterlea Public School,Contributing,False,False,1720,561.214,762.928,1.447,0.052,5.4,0.929,0.071,0.0,0.0,0.941,0.059,0.0,0.001,Major urban area,True
+1563,Waterview School,Contributing,False,False,2116,414.992,811.679,1.778,0.039,7.782,0.918,0.056,0.0,0.026,0.974,0.0,0.0,0.026,Major urban area,True
+1565,Wesley Primary School,Contributing,False,False,1647,497.47,763.241,1.466,0.123,9.58,0.976,0.024,0.0,0.0,0.943,0.0,0.0,0.057,Major urban area,True
+1566,West Harbour School,Full Primary,False,False,2148,609.041,783.948,1.479,0.084,8.236,0.975,0.025,0.0,0.0,0.983,0.0,0.0,0.016,Major urban area,True
+1567,Western Heights School (Auckland),Contributing,False,True,3036,939.512,1117.776,1.366,0.123,4.813,0.591,0.403,0.005,0.001,0.883,0.042,0.051,0.024,Major urban area,True
+1568,Westmere School (Auckland),Contributing,False,False,2132,539.55,786.23,1.508,0.096,2.972,0.773,0.211,0.01,0.007,0.808,0.0,0.0,0.192,Major urban area,True
+1570,Weymouth School,Contributing,False,False,2471,1043.746,930.277,1.597,0.058,8.864,0.743,0.252,0.005,0.0,0.681,0.084,0.0,0.235,Major urban area,True
+1571,Whangaparaoa School (Auckland),Contributing,False,False,5267,1188.312,1618.778,1.487,0.032,3.833,0.371,0.413,0.144,0.073,0.92,0.014,0.0,0.066,Large urban area,True
+1572,Whenuapai School,Full Primary,False,False,4531,722.323,4310.694,1.43,0.058,3.516,0.426,0.037,0.047,0.491,0.6,0.235,0.0,0.165,Major urban area,True
+1573,Willow Park School,Contributing,False,False,3841,875.743,1025.008,1.647,0.108,3.93,0.755,0.245,0.0,0.0,0.707,0.175,0.0,0.117,Major urban area,True
+1575,Windy Ridge School,Contributing,False,False,2534,538.265,940.331,1.527,0.077,4.865,0.75,0.25,0.0,0.0,0.84,0.0,0.0,0.16,Major urban area,True
+1576,Wiri Central School,Full Primary,False,False,2172,537.04,1261.211,1.838,0.062,9.419,0.708,0.283,0.005,0.004,0.888,0.001,0.003,0.108,Major urban area,True
+1578,Woodlands Park School,Contributing,False,False,1326,486.697,1508.154,1.705,0.029,2.056,0.376,0.402,0.123,0.099,0.752,0.112,0.025,0.11,Major urban area,True
+1579,Wymondley Road School,Contributing,False,False,331,220.691,579.198,1.264,0.106,10.0,0.993,0.007,0.0,0.0,0.99,0.0,0.0,0.01,Major urban area,True
+1581,Chapel Downs School,Contributing,False,False,3805,1485.529,1203.832,1.348,0.086,6.409,0.616,0.383,0.001,0.0,0.774,0.0,0.064,0.162,Major urban area,True
+1592,Marina View School,Full Primary,False,False,1773,542.909,925.7,1.427,0.116,3.942,0.892,0.108,0.0,0.0,0.73,0.206,0.0,0.063,Major urban area,True
+6741,Te Matauranga,Contributing,False,False,941,472.979,551.435,1.603,0.12,9.214,1.0,0.0,0.0,0.0,0.892,0.002,0.0,0.106,Major urban area,True
+6759,Snells Beach Primary School,Contributing,False,False,3362,515.252,2261.369,1.357,0.009,4.83,0.321,0.383,0.188,0.109,1.0,0.0,0.0,0.0,Small urban area,True
+6788,Hobsonville Point Primary School,Full Primary,False,False,3985,878.912,802.619,1.598,0.031,1.871,0.986,0.014,0.0,0.0,0.953,0.0,0.0,0.047,Major urban area,True
+6920,Gulf Harbour School,Contributing,False,False,3450,875.365,1703.647,1.785,0.053,2.815,0.392,0.474,0.129,0.006,1.0,0.0,0.0,0.0,Large urban area,True
+6921,Point View School,Contributing,False,False,2980,835.945,1124.681,1.482,0.065,2.978,0.644,0.332,0.024,0.0,0.868,0.0,0.0,0.132,Major urban area,True
+6922,Waiheke Primary School,Full Primary,False,False,3556,320.375,3698.568,1.588,0.04,5.268,0.197,0.217,0.125,0.461,1.0,0.0,0.0,0.0,Small urban area,True
+6932,Pinehill School (Browns Bay),Contributing,False,False,4455,1150.888,1281.371,1.376,0.061,4.6,0.526,0.452,0.022,0.0,0.768,0.13,0.042,0.061,Major urban area,True
+6937,Summerland Primary,Contributing,False,False,2454,880.63,888.277,1.401,0.131,5.35,0.84,0.148,0.012,0.0,0.451,0.192,0.184,0.173,Major urban area,True
+6939,Kohia Terrace School,Full Primary,False,False,940,181.521,645.765,1.562,0.087,4.991,0.999,0.001,0.0,0.0,0.92,0.003,0.0,0.077,Major urban area,True
+6944,Randwick Park School,Full Primary,False,False,1608,681.021,739.699,1.368,0.165,8.859,0.954,0.046,0.0,0.0,0.98,0.0,0.0,0.02,Major urban area,True
+6946,Oteha Valley School,Contributing,False,False,3082,996.497,1040.007,1.464,0.052,4.195,0.697,0.268,0.029,0.006,0.896,0.059,0.0,0.045,Major urban area,True
+6947,The Gardens School,Full Primary,False,False,1486,539.014,819.054,1.545,0.129,3.786,0.74,0.259,0.001,0.0,0.848,0.134,0.0,0.018,Major urban area,True
+6955,Upper Harbour Primary School,Contributing,False,False,2151,790.839,2016.578,1.869,0.063,2.649,0.397,0.196,0.243,0.163,0.822,0.059,0.0,0.12,Major urban area,True
+6959,Willowbank School (Howick),Contributing,False,False,3455,1031.16,1229.29,1.392,0.071,4.43,0.621,0.369,0.01,0.0,0.957,0.003,0.0,0.039,Major urban area,True
+6960,Baverstock Oaks School,Contributing,False,False,2341,853.579,936.589,1.428,0.071,4.573,0.763,0.237,0.0,0.0,0.651,0.001,0.0,0.348,Major urban area,True
+6978,Reremoana School,Full Primary,False,False,1145,438.198,995.745,1.813,0.028,4.149,0.789,0.211,0.0,0.0,0.919,0.0,0.0,0.081,Major urban area,True

@@ -23,7 +23,7 @@ const METRICS = {
   },
   cross: {
     label: "Route crosses a busy road unprotected",
-    note: "Children whose shortest walk crosses a busy road at least once where no marked crossing, signals or school patrol is mapped (OpenStreetMap, Auckland Transport).",
+    note: "Children whose shortest walk crosses a busy road at least once where no marked crossing, signals or school patrol is mapped (OpenStreetMap, Auckland Transport). Where zones overlap, each child counts in the zone of the nearer school.",
     breaks: [0.02, 0.1, 0.25, 0.5], colors: ORANGES,
   },
 };
@@ -74,7 +74,7 @@ function crossingHtml(p) {
     <tr><td>School zone(s)</td><td>${esc(p.schools)}</td></tr>
     <tr><td>Children whose walk crosses here</td><td>${num(p.kids)}</td></tr>
     <tr><td>Pedestrian/cyclist crashes within 30 m</td><td>${num(p.crashes)}</td></tr>
-    <tr><td>On the map</td><td>${p.evidence === "unmarked crossing mapped" ? "an unmarked crossing (no zebra, signals or patrol)" : "no crossing mapped"}</td></tr>
+    <tr><td>On the map</td><td>${p.evidence === "unmarked crossing mapped" ? "an unmarked crossing (no zebra, signals or patrol)" : p.evidence === "crossing of unknown type mapped" ? "a crossing of unknown type" : "no crossing mapped"}</td></tr>
   </table><p class="caveat">From OpenStreetMap and Auckland Transport records; a crossing may still exist on the street.</p></div>`;
 }
 
@@ -95,7 +95,7 @@ map.on("load", () => {
 
   map.addSource("zones", {
     type: "geojson", data: "data/zones.geojson",
-    attribution: "Zones: Ministry of Education; analysis: LINZ, Stats NZ, NZTA, Otago NZDep",
+    attribution: "Zones: Ministry of Education; analysis: LINZ, Stats NZ, NZTA, Auckland Transport, Otago NZDep, © OpenStreetMap contributors",
   });
   map.addSource("crossings", { type: "geojson", data: "data/crossings.geojson" });
 

@@ -27,55 +27,73 @@ home zone, walking only. An interactive map of the results is in `web/` (see Rep
 
 ## Preliminary results (4 December 2026)
 
-286 home zones, about 700,000 current addresses and an estimated 168,000 primary-age
-children (5-12). Where zones overlap, a family's nearest guaranteed school counts.
+286 home zones, about 700,000 current addresses and an estimated 168,000 children aged
+5-12. Zones overlap: 13% of addresses lie in two or more, and there a family's nearest
+guaranteed school counts. One of the 286, Te Pae School, opens on 1 January 2027.
 
 | Walk to the guaranteed school | Share of children | Children (est.) |
 |---|---|---|
 | up to 1.3 km | 72% | 121,000 |
 | 1.3 to 2.3 km | 21% | 36,000 |
-| 2.3 to 3.2 km: too far to walk, too close for school transport | 3% | 5,000 |
+| 2.3 to 3.2 km: too far to walk, too close for school transport | 3% | 5,100 |
 | over 3.2 km | 4% | 6,200 |
 
-- For 13% of children the nearest school by walking is another school's zone, reachable
-  only by out-of-zone ballot; for them the guaranteed school is a median 275 m further.
-  A further 3% live nearest to a school with no zone.
+- For 13% of children the nearest school by walking is a school whose zone does not
+  cover their home, reachable only by out-of-zone ballot; for those addresses the
+  guaranteed school is a median 275 m further. A further 3% live nearest to a school with
+  no zone; 11 of those 27 schools teach in te reo Māori and have their own entry criteria.
 - The "squeeze band" (2.3-3.2 km) concentrates in a few zones, e.g. Henderson Valley
-  (57% of children), Alfriston (44%), Albany (32%) and Botany Downs (30%).
+  (57% of children), Alfriston (45%), Albany and Botany Downs (about 30% each).
 - Within the main urban area, more deprived zones have **more** children within 1.3 km
   (median 89% in zones averaging NZDep 9-10 vs 64% in NZDep 1-3): denser housing and
   smaller zones. Distance alone does not explain lower walking rates in deprived areas;
   the route (traffic, crossings, footpaths) is the next thing to test.
 - Walking routes are a median 1.48 times the straight-line distance.
 
-Caveats: children are spread evenly over each SA1's addresses; 5% of children live within
-30 m of a zone boundary, where zone membership is uncertain; 7,100 address rows more
-than 150 m from a mapped walkable street are left out. Outputs: `outputs/`.
+Caveats: children are spread evenly over each SA1's current addresses, residential or
+not; ages 11-12 are counted in every zone, though a contributing school stops at Year 6;
+SA1s whose counts Stats NZ withholds (about 2%) count as zero; 6% of children live within
+30 m of a zone boundary, where zone membership is uncertain; 7,000 address rows more than
+150 m from a mapped walkable street are left out; distances run to the school's point in
+the Schools Directory, not to a gate. Outputs: `outputs/`. In `zone_summary.csv` each
+zone counts every child living in it, so children in overlapping zones appear in both.
 
 ## Route safety (preliminary, 4 December 2026)
 
 Each child's shortest walk to the guaranteed school, traced street by street. A **busy
 road** is an arterial (OSM trunk to tertiary) with a school-time speed limit of 50 km/h or
-more, or any road at 70 km/h or more (speeds: NZTA National Speed Limit Register, lowest
-current value, so variable school-zone limits count at their low setting; OSM elsewhere).
-A crossing of a busy road is **unprotected** unless one of these is mapped close by:
-a marked crossing or traffic signals in OpenStreetMap (as a node or a crossing way,
-within 20 m), or, from Auckland Transport's road asset register, a school patrol or kea
-crossing sign or a signal-controlled intersection or crossing (within 30 m).
+more, or any other public road at 70 km/h or more (speeds: NZTA National Speed Limit
+Register, lowest current value, so variable school-zone limits count at their low
+setting; OSM elsewhere). A walk **crosses** a busy road where it passes through a
+junction on quiet streets or paths with the busy road running through between them.
+Passing the end of a busy road, or joining a road where its limit changes, is not a
+crossing. The crossing is **unprotected** unless one of these is mapped close by: a
+marked crossing or traffic signals on a busy road in OpenStreetMap (as a node or a
+crossing way, within 20 m), or, from Auckland Transport's road asset register, a school
+patrol or kea crossing sign or a signal-controlled intersection or crossing (within
+30 m). A crossing mapped with no type, or as unmarked, is not protection.
 
-- About **9.1% of children** (roughly 15,000) cross at least one busy road without such a
-  crossing on the shortest walk to their guaranteed school.
-- The share **falls** with deprivation: 11-12% in NZDep 1-4 areas, 6% in NZDep 9-10.
+- About **6.5% of children** (roughly 10,900) cross at least one busy road without such a
+  crossing on the shortest walk to their guaranteed school. 58% walk along or across a
+  busy road at some point.
+- The share **falls** with deprivation: 8% in NZDep 1-4 areas, 4.5% in NZDep 9-10.
   Like distance, the mapped route does not explain lower walking in deprived areas.
-- In some semi-rural and fringe zones almost every child's route crosses or follows a
-  busy road (Bombay, Ardmore, Coatesville, Henderson Valley); in town, Fairburn and
-  Mt Albert stand out (about 70% of children).
-- 250 unprotected crossing points lie on the shortest walk of 20 or more children; the
-  top 200 are in `outputs/route_unprotected_crossings.csv` (e.g. Church Street at
-  Fairburn School, Sainsbury Road at Mt Albert School, Burundi Avenue at Roscommon
-  School). At 96 of the 200, OpenStreetMap mappers recorded an **unmarked** crossing
-  (column `osm_evidence`); at the other 104 nothing is mapped. 26 had a pedestrian or
-  cyclist crash within 30 m since 2016 (Brighton Road at Parnell School: 6).
+- By zone the share is highest at Target Road and Clayton Park (about half of the
+  children), then Tāmaki, Marina View and Huapai District (about 45%).
+- 154 unprotected crossing points lie on the shortest walk of 20 or more children
+  (`outputs/route_overview.json`); the 200 busiest are in
+  `outputs/route_unprotected_crossings.csv` (e.g. Dairy Flat Highway at Albany School,
+  Sunnyside Road at Sunnyvale School, Captain Springs Road at Te Papapa School). At 158
+  of the 200, OpenStreetMap mappers recorded an **unmarked** crossing (column
+  `osm_evidence`), at 25 a crossing of no stated type, and at 17 nothing. 52 had a
+  pedestrian or cyclist crash within 30 m since 2016 (Brighton Road at Parnell School: 6).
+
+The 6.5% is a count under one set of rules, not a measurement. It leaves out crossings
+the street-centreline network cannot see (a child who walks along a busy road and has
+to change sides, roundabouts, the mouth of a busy road that ends) and crossings of roads
+whose footpaths are mapped separately, which the OSMnx walking network omits. An earlier
+version of the rule, which counted any junction touching a busy road, gave 9.1%; most of
+the difference was places where no busy road is crossed.
 
 **Desk check from the air (top 40 hotspots).** Each of the 40 busiest crossing points was
 checked on Auckland Council's 2024-25 urban aerial imagery (about 7 cm), within the same
@@ -83,14 +101,16 @@ checked on Auckland Council's 2024-25 urban aerial imagery (about 7 cm), within 
 
 | What the imagery shows | Points | Children (est.) |
 |---|---|---|
-| No crossing provision at all | 30 | 5,600 |
-| A pedestrian refuge or splitter island only | 6 | |
-| Kerb build-outs only | 2 | |
-| Cannot tell (tree shadow; one possible set of signals) | 2 | |
+| No crossing provision on the busy road | 25 | 3,300 |
+| A pedestrian refuge or splitter island only | 11 | 1,600 |
+| A raised table without zebra stripes | 2 | 160 |
+| A zebra crossing | 1 | 150 |
+| Cannot tell (possible signals) | 1 | 100 |
 
-None of the 40 has a zebra or confirmed signals inside the radius, so the map data did not
-hide a protected crossing at any of them. In three cases a zebra or signals lies 40-45 m
-away: on the ground some children may walk the extra distance to use it, which the
+One of the 40 (Tripoli Road, Tāmaki School) has a zebra about 25 m from the point that
+the map data did not credit, and two have a raised table, one of them beside a school and
+possibly a kea crossing. At three more a zebra or signals lies 33-47 m away, outside the
+radius: on the ground some children may walk the extra distance to use it, which the
 shortest-walk model does not assume. A refuge lets a child cross one direction of traffic
 at a time but gives no priority over cars, so it is not counted as protection. This is a
 check from above, not a site visit: signals are hard to see in aerial images, and
@@ -99,13 +119,14 @@ anything built since the imagery was flown is missed.
 Caveats: a crossing missing from both OpenStreetMap and Auckland Transport's register may
 still exist on the street, and pedestrian refuges are not counted as protection, so each
 hotspot needs a site check. Children are assumed to take the shortest walk, and a
-mid-block crossing that is not on the mapped path network is not seen. Crossings where
-the school itself sits on the busy road are not counted. Speed limits come from the
-register for 74% of street segments.
+mid-block crossing that is not on the mapped path network is not seen. Speed limits come
+from the register for 74% of street segments.
 
-Outputs: `route_by_zone.csv`, `route_unprotected_crossings.csv`, `route_by_nzdep.json`,
-`route_flows_urban.png`. An interactive map of the zone results and crossing hotspots is in
-`web/` (zone-level data and crossing points only).
+Outputs: `route_by_zone.csv`, `route_overview.json`, `route_unprotected_crossings.csv`,
+`route_by_nzdep.json`, `route_flows_urban.png`. An interactive map of the zone results and
+crossing hotspots is in `web/` (zone-level data and crossing points only). In
+`route_by_zone.csv` and on the map's crossing layer, a child in overlapping zones counts
+only in the zone of the nearer school.
 
 ## What this is not
 

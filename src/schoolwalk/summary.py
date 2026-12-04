@@ -71,7 +71,7 @@ def run() -> None:
     })
     for lab in BAND_LABELS:
         s[f"kids_share_{lab}"] = g.apply(lambda x, lab=lab: x.w_kids[x.band == lab].sum() / max(x.w_kids.sum(), 1e-9))
-    for kind in ["zoned school", "open", "other zone"]:
+    for kind in ["zoned school", "overlapping zone", "open", "other zone"]:
         s[f"kids_share_nearest_{kind}"] = g.apply(
             lambda x, k=kind: x.w_kids[x.nearest_kind == k].sum() / max(x.w_kids.sum(), 1e-9))
     s = zones.set_index("SchoolID")[["Org_Name", "Org_Type", "flag_written_only", "flag_future_zone"]].join(s)
