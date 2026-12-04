@@ -9,8 +9,10 @@ This project asks what that right means on foot: how far the walk really is alon
 streets and paths, whether the guaranteed school is the nearest one, and where the
 route to it is hard to walk.
 
+**[Open the interactive map](https://dihyiing.github.io/auckland-walk-to-school/)**
+
 Status: preliminary results (December 2026). Scope: Auckland state primary schools with a
-home zone, walking only. An interactive map of the results is in `web/` (see Reproduce).
+home zone, walking only. The map's source is in `web/`.
 
 ## Questions
 

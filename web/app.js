@@ -78,6 +78,16 @@ function crossingHtml(p) {
   </table><p class="caveat">From OpenStreetMap and Auckland Transport records; a crossing may still exist on the street.</p></div>`;
 }
 
+// If a popup opens under the panel, slide the map just far enough to show it:
+// sideways when the panel sits on the left, upwards when it is docked at the bottom.
+function clearOfPanel(popup) {
+  const p = popup.getElement().getBoundingClientRect();
+  const q = document.getElementById("panel").getBoundingClientRect();
+  if (p.right <= q.left || p.left >= q.right || p.bottom <= q.top || p.top >= q.bottom) return;
+  const docked = q.left <= 0 && q.right >= window.innerWidth;
+  map.panBy(docked ? [0, p.bottom - q.top + 8] : [p.left - q.right - 8, 0], { duration: 300 });
+}
+
 const map = new maplibregl.Map({
   container: "map",
   style: "https://tiles.openfreemap.org/styles/positron",
@@ -144,7 +154,8 @@ map.on("load", () => {
       html = zs.map((f) => zoneHtml(f.properties)).join("");
       if (zs.length > 1) html = `<p class="caveat" style="margin:0 0 6px">This spot is in ${zs.length} overlapping zones.</p>` + html;
     }
-    new maplibregl.Popup({ maxWidth: "320px" }).setLngLat(e.lngLat).setHTML(html).addTo(map);
+    const popup = new maplibregl.Popup({ maxWidth: "320px" }).setLngLat(e.lngLat).setHTML(html).addTo(map);
+    clearOfPanel(popup);
   });
 
   for (const id of ["zone-fill", "crossing-dot"]) {
