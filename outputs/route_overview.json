@@ -1,15 +1,15 @@
 {
-  "children_est": 168352,
-  "children_share_unprotected_busy_crossing": 0.065,
-  "children_est_unprotected_busy_crossing": 10893,
-  "children_share_any_busy_road": 0.577,
-  "unprotected_crossing_points": 608,
-  "unprotected_crossing_points_20_or_more_children": 154,
+  "children_est": 168475,
+  "children_share_unprotected_busy_crossing": 0.068,
+  "children_est_unprotected_busy_crossing": 11382,
+  "children_share_any_busy_road": 0.638,
+  "unprotected_crossing_points": 697,
+  "unprotected_crossing_points_20_or_more_children": 159,
   "share_by_nzdep_decile_group": {
-    "1-2": 0.077,
-    "3-4": 0.079,
-    "5-6": 0.066,
-    "7-8": 0.063,
-    "9-10": 0.045
+    "1-2": 0.084,
+    "3-4": 0.088,
+    "5-6": 0.067,
+    "7-8": 0.064,
+    "9-10": 0.043
   }
 }

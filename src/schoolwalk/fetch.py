@@ -258,16 +258,25 @@ def fetch_crossings() -> Path:
     return p
 
 
+# OSMnx's own "walk" filter (2.2) without its last four clauses, which drop every road
+# tagged sidewalk=separate. Those are mostly arterials whose footpaths are mapped as
+# their own ways; without the road itself, no walk can be seen to cross it.
+WALK_FILTER = ('["highway"]["area"!~"yes"]["access"!~"private"]'
+               '["highway"!~"abandoned|bus_guideway|construction|cycleway|motor|no|planned|platform|proposed|'
+               'raceway|razed|rest_area|services"]["foot"!~"no"]["service"!~"private"]')
+
+
 def fetch_osm() -> Path:
     import osmnx as ox
 
     ox.settings.useragent = USER_AGENT
     ox.settings.cache_folder = str(RAW / "osm" / "overpass_cache")
     a = aoi().to_crs(4326)
-    G = ox.graph_from_polygon(a.union_all(), network_type="walk", simplify=True, retain_all=True)
+    G = ox.graph_from_polygon(a.union_all(), network_type="walk", custom_filter=WALK_FILTER, simplify=True,
+                              retain_all=True)
     p = out_dir("osm") / "walk.graphml"
     ox.save_graphml(G, p)
-    record("osm", "https://overpass-api.de (OSMnx network_type=walk)", p, G.number_of_edges())
+    record("osm", "https://overpass-api.de (OSMnx network_type=walk, roads with sidewalk=separate kept)", p, G.number_of_edges())
     meta = {"fetched": TODAY, "nodes": G.number_of_nodes(), "edges": G.number_of_edges(), "osmnx": ox.__version__}
     (p.parent / "walk_meta.json").write_text(json.dumps(meta, indent=2))
     return p

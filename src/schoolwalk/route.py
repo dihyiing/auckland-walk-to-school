@@ -27,9 +27,8 @@ covers a road, OSM maxspeed, then 50 km/h, is assumed.
 
 Limits: shortest paths only (real routes vary); the network is street centrelines,
 so a child who walks along a busy road and has to change sides is not seen, nor is a
-crossing at a roundabout or at the mouth of a busy road that ends; roads whose
-footpaths are mapped separately (sidewalk=separate) are missing from the OSMnx walk
-network, so crossings of them are not assessed; OSM crossing tagging is incomplete,
+crossing at a roundabout or at the mouth of a busy road that ends; OSM crossing
+tagging is incomplete,
 so "unprotected" means "no marked crossing mapped" and needs checking on the ground.
 """
 
@@ -70,8 +69,11 @@ def kmh(x) -> float:
 
 
 def edge_speeds(e: gpd.GeoDataFrame) -> np.ndarray:
-    z = gpd.read_parquet(latest("nzta_nslr/*/speed_zones_aoi.parquet")).to_crs(CRS)
-    now = pd.Timestamp.now(tz="UTC")
+    src = latest("nzta_nslr/*/speed_zones_aoi.parquet")
+    z = gpd.read_parquet(src).to_crs(CRS)
+    # Limits in force at the end of the day the register was fetched, so that a later
+    # run on the same files gives the same answer.
+    now = pd.Timestamp(src.parent.name, tz="UTC") + pd.Timedelta(days=1)
     eff = pd.to_datetime(z.whenEffective, unit="ms", utc=True)
     ineff = pd.to_datetime(z.whenIneffective, unit="ms", utc=True)
     z = z[(eff <= now) & (ineff.isna() | (ineff > now))].reset_index(drop=True)

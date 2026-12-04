@@ -33,27 +33,27 @@ guaranteed school counts. One of the 286, Te Pae School, opens on 1 January 2027
 
 | Walk to the guaranteed school | Share of children | Children (est.) |
 |---|---|---|
-| up to 1.3 km | 72% | 121,000 |
-| 1.3 to 2.3 km | 21% | 36,000 |
-| 2.3 to 3.2 km: too far to walk, too close for school transport | 3% | 5,100 |
+| up to 1.3 km | 73% | 122,000 |
+| 1.3 to 2.3 km | 21% | 35,000 |
+| 2.3 to 3.2 km: too far to walk, too close for school transport | 3% | 4,900 |
 | over 3.2 km | 4% | 6,200 |
 
 - For 13% of children the nearest school by walking is a school whose zone does not
   cover their home, reachable only by out-of-zone ballot; for those addresses the
-  guaranteed school is a median 275 m further. A further 3% live nearest to a school with
+  guaranteed school is a median 268 m further. A further 3% live nearest to a school with
   no zone; 11 of those 27 schools teach in te reo Māori and have their own entry criteria.
 - The "squeeze band" (2.3-3.2 km) concentrates in a few zones, e.g. Henderson Valley
   (57% of children), Alfriston (45%), Albany and Botany Downs (about 30% each).
 - Within the main urban area, more deprived zones have **more** children within 1.3 km
-  (median 89% in zones averaging NZDep 9-10 vs 64% in NZDep 1-3): denser housing and
+  (median 90% in zones averaging NZDep 9-10 vs 64% in NZDep 1-3): denser housing and
   smaller zones. Distance alone does not explain lower walking rates in deprived areas;
   the route (traffic, crossings, footpaths) is the next thing to test.
-- Walking routes are a median 1.48 times the straight-line distance.
+- Walking routes are a median 1.47 times the straight-line distance.
 
 Caveats: children are spread evenly over each SA1's current addresses, residential or
 not; ages 11-12 are counted in every zone, though a contributing school stops at Year 6;
 SA1s whose counts Stats NZ withholds (about 2%) count as zero; 6% of children live within
-30 m of a zone boundary, where zone membership is uncertain; 7,000 address rows more than
+30 m of a zone boundary, where zone membership is uncertain; 6,500 address rows more than
 150 m from a mapped walkable street are left out; distances run to the school's point in
 the Schools Directory, not to a gate. Outputs: `outputs/`. In `zone_summary.csv` each
 zone counts every child living in it, so children in overlapping zones appear in both.
@@ -73,27 +73,25 @@ crossing way, within 20 m), or, from Auckland Transport's road asset register, a
 patrol or kea crossing sign or a signal-controlled intersection or crossing (within
 30 m). A crossing mapped with no type, or as unmarked, is not protection.
 
-- About **6.5% of children** (roughly 10,900) cross at least one busy road without such a
-  crossing on the shortest walk to their guaranteed school. 58% walk along or across a
+- About **6.8% of children** (roughly 11,400) cross at least one busy road without such a
+  crossing on the shortest walk to their guaranteed school. 64% walk along or across a
   busy road at some point.
-- The share **falls** with deprivation: 8% in NZDep 1-4 areas, 4.5% in NZDep 9-10.
+- The share **falls** with deprivation: 8-9% in NZDep 1-4 areas, 4% in NZDep 9-10.
   Like distance, the mapped route does not explain lower walking in deprived areas.
-- By zone the share is highest at Target Road and Clayton Park (about half of the
-  children), then Tāmaki, Marina View and Huapai District (about 45%).
-- 154 unprotected crossing points lie on the shortest walk of 20 or more children
+- By zone the share is highest at Vauxhall, Whangaparaoa and Clayton Park (about half
+  of the children), then Tāmaki and Huapai District (about 45%).
+- 159 unprotected crossing points lie on the shortest walk of 20 or more children
   (`outputs/route_overview.json`); the 200 busiest are in
   `outputs/route_unprotected_crossings.csv` (e.g. Dairy Flat Highway at Albany School,
-  Sunnyside Road at Sunnyvale School, Captain Springs Road at Te Papapa School). At 158
+  Sunnyside Road at Sunnyvale School, Captain Springs Road at Te Papapa School). At 161
   of the 200, OpenStreetMap mappers recorded an **unmarked** crossing (column
-  `osm_evidence`), at 25 a crossing of no stated type, and at 17 nothing. 52 had a
-  pedestrian or cyclist crash within 30 m since 2016 (Brighton Road at Parnell School: 6).
+  `osm_evidence`), at 23 a crossing of no stated type, and at 16 nothing. 48 had a
+  pedestrian or cyclist crash within 30 m since 2016 (Asquith Avenue at Gladstone School
+  and Hart Road at Hauraki School: 5 each).
 
-The 6.5% is a count under one set of rules, not a measurement. It leaves out crossings
-the street-centreline network cannot see (a child who walks along a busy road and has
-to change sides, roundabouts, the mouth of a busy road that ends) and crossings of roads
-whose footpaths are mapped separately, which the OSMnx walking network omits. An earlier
-version of the rule, which counted any junction touching a busy road, gave 9.1%; most of
-the difference was places where no busy road is crossed.
+The 6.8% is a count under one set of rules, not a measurement. It leaves out crossings
+the street-centreline network cannot see: a child who walks along a busy road and has
+to change sides, roundabouts, and the mouth of a busy road that ends.
 
 **Desk check from the air (top 40 hotspots).** Each of the 40 busiest crossing points was
 checked on Auckland Council's 2024-25 urban aerial imagery (about 7 cm), within the same
@@ -101,11 +99,10 @@ checked on Auckland Council's 2024-25 urban aerial imagery (about 7 cm), within 
 
 | What the imagery shows | Points | Children (est.) |
 |---|---|---|
-| No crossing provision on the busy road | 25 | 3,300 |
-| A pedestrian refuge or splitter island only | 11 | 1,600 |
+| No crossing provision on the busy road | 26 | 3,500 |
+| A pedestrian refuge or splitter island only | 11 | 1,300 |
 | A raised table without zebra stripes | 2 | 160 |
 | A zebra crossing | 1 | 150 |
-| Cannot tell (possible signals) | 1 | 100 |
 
 One of the 40 (Tripoli Road, Tāmaki School) has a zebra about 25 m from the point that
 the map data did not credit, and two have a raised table, one of them beside a school and
