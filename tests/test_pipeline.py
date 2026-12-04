@@ -142,3 +142,8 @@ def test_cluster_of_a_single_point():
     h = gpd.GeoDataFrame({"node": [1], "children_est": [5.0], "busy_road": ["A"], "schools": [{"x"}]},
                          geometry=[Point(0, 0)], crs=CRS)
     assert len(route.cluster(h)) == 1
+
+
+def test_tied_crossing_nodes_report_the_lower_node():
+    c = route.cluster(hot([(9, 30.0, "A Road", {1}, (0, 0)), (4, 30.0, "A Road", {1}, (0, 10))]))
+    assert c.top_node.tolist() == [4]

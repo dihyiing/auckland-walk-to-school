@@ -8,12 +8,12 @@ const GREY = "#c9cdd1";
 const METRICS = {
   b13: {
     label: "Children within 1.3 km walk",
-    note: "Up to about 1.3 km most children who can walk do. Darker is better.",
+    note: "Under 1.3 km the odds of walking or cycling to school are highest (Ikeda et al. 2018). Darker is better.",
     breaks: [0.4, 0.6, 0.8, 0.9], colors: BLUES,
   },
   b32: {
     label: "Children 2.3–3.2 km away",
-    note: "Too far to walk for most, yet under the 3.2 km threshold for Ministry school transport. Darker means more children squeezed.",
+    note: "Walking or cycling is rare beyond 2.3 km, yet these homes are under the 3.2 km distance in the Ministry's school transport rule. Darker means more children in this band.",
     breaks: [0.01, 0.05, 0.1, 0.2], colors: ORANGES,
   },
   other: {
@@ -151,7 +151,8 @@ map.on("load", () => {
       const zs = map.queryRenderedFeatures(e.point, { layers: ["zone-fill"] })
         .filter((f) => !seen.has(f.properties.id) && seen.add(f.properties.id));
       if (!zs.length) return;
-      html = zs.map((f) => zoneHtml(f.properties)).join("");
+      html = zs.map((f) => zoneHtml(f.properties)).join("") +
+        `<p class="caveat">A child in overlapping zones counts in each of them, except in the busy-road share, which counts them at the nearer school only.</p>`;
       if (zs.length > 1) html = `<p class="caveat" style="margin:0 0 6px">This spot is in ${zs.length} overlapping zones.</p>` + html;
     }
     const popup = new maplibregl.Popup({ maxWidth: "320px" }).setLngLat(e.lngLat).setHTML(html).addTo(map);

@@ -1,7 +1,7 @@
 [project]
 name = "schoolwalk"
 version = "0.1.0"
-description = "Can Auckland children walk to the school they are guaranteed a place at?"
+description = "How far Auckland children walk to the school they are guaranteed a place at, and which busy roads lie on the way"
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.12,<3.13"
