@@ -129,19 +129,10 @@ def crossings() -> int:
     return size
 
 
-def overview() -> None:
-    src = OUTPUTS / "overview.json"
-    if src.exists():
-        o = json.loads(src.read_text())
-        keep = {k: o[k] for k in ("schools", "children_est", "children_share_by_band", "children_share_nearest") if k in o}
-        (DATA_OUT / "overview.json").write_text(json.dumps(keep, indent=1))
-
-
 def run() -> None:
     DATA_OUT.mkdir(parents=True, exist_ok=True)
     zones()
     crossings()
-    overview()
     total = sum(p.stat().st_size for p in WEB.rglob("*") if p.is_file())
     print(f"web/ total: {total / 1e6:.2f} MB")
 
