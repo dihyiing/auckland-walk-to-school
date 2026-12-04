@@ -242,6 +242,8 @@ def fetch_at() -> Path:
 
 
 OVERPASS = "https://overpass-api.de/api/interpreter"
+# What a crossing is: its type, and the two tags that can say it is marked when the type is missing.
+CROSSING_TAGS = ("crossing", "crossing_ref", "crossing:markings")
 
 
 def overpass(q: str) -> list[dict]:
@@ -274,8 +276,8 @@ def fetch_crossings() -> Path:
     els = overpass(f"[out:json][timeout:300];(node[highway=crossing]{bb};"
                    f"node[highway=traffic_signals]{bb};node[crossing]{bb};);out;")
     df = pd.DataFrame([{"id": x["id"], "lon": x["lon"], "lat": x["lat"],
-                        "highway": x.get("tags", {}).get("highway", ""),
-                        "crossing": x.get("tags", {}).get("crossing", "")} for x in els])
+                        "highway": x.get("tags", {}).get("highway", "")}
+                       | {k: x.get("tags", {}).get(k, "") for k in CROSSING_TAGS} for x in els])
     f = gpd.GeoDataFrame(df, geometry=gpd.points_from_xy(df.lon, df.lat), crs=4326).to_crs(CRS)
     p = out_dir("osm") / "crossings.parquet"
     f.drop(columns=["lon", "lat"]).to_parquet(p)
@@ -283,8 +285,8 @@ def fetch_crossings() -> Path:
 
     els = overpass(f"[out:json][timeout:300];(way[footway=crossing]{bb};way[cycleway=crossing]{bb};"
                    f"way[highway=crossing]{bb};);out tags geom;")
-    rows = [{"id": x["id"], "crossing": x.get("tags", {}).get("crossing", ""),
-             "geometry": LineString([(g["lon"], g["lat"]) for g in x["geometry"]])}
+    rows = [{"id": x["id"]} | {k: x.get("tags", {}).get(k, "") for k in CROSSING_TAGS}
+            | {"geometry": LineString([(g["lon"], g["lat"]) for g in x["geometry"]])}
             for x in els if len(x.get("geometry", [])) >= 2]
     g = gpd.GeoDataFrame(rows, geometry="geometry", crs=4326).to_crs(CRS)
     pw = out_dir("osm") / "crossing_ways.parquet"
