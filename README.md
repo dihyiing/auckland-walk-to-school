@@ -16,9 +16,10 @@ home zone, walking only. An interactive map of the results is in `web/` (see Rep
 
 1. **Distance to the guaranteed school.** For every address in a home zone, the walking
    network distance to the zoned school, in four bands. The first two cut-offs are from
-   Ikeda et al. (2018), a pooled analysis of New Zealand studies in the *Journal of
-   Transport & Health*, as reported in the
-   [NZ Herald](https://www.nzherald.co.nz/nz/what-makes-kiwi-kids-more-likely-to-walk-to-school/535742TC3IGFDTQPDZTMSSAAEQ/);
+   Ikeda et al. (2018), "Built environment associates of active school travel in New
+   Zealand children and youth", *Journal of Transport & Health* 9, 117-131
+   ([doi:10.1016/j.jth.2018.04.007](https://doi.org/10.1016/j.jth.2018.04.007)), which
+   pooled five studies of 2,844 children and young people aged 6-19 in four cities;
    the third is the Ministry of Education's
    [distance rule for school transport assistance](https://www.education.govt.nz/parents-and-caregivers/schools-year-0-13/available-assistance/school-transport-assistance):
    - up to 1.3 km: walking or cycling to school is most likely;
@@ -274,14 +275,14 @@ Code: MIT (see `LICENSE`). Results in `outputs/` and `web/data/` combine:
   everything derived from them (distances, street flows, crossing points);
 - data under CC BY 4.0 from the Ministry of Education, Toitū Te Whenua LINZ, Stats NZ,
   NZ Transport Agency Waka Kotahi and Auckland Transport (home zones: CC BY 3.0 NZ);
-- NZDep2023, University of Otago, used under its own terms.
+- NZDep2023 (Atkinson J, Salmond C, Crampton P, Viggers H and Lacey K, 2024,
+  `NZDep2023_SA1.xlsx`, University of Otago), CC BY 4.0.
 
 - Auckland Council aerial imagery 2024-25 (published by LINZ, CC BY 4.0): what the
   `aerial_*` columns of the crossing tables record was read from it.
 
 The result tables and map data are offered under CC BY 4.0, except that anything
 derived from OpenStreetMap (walking distances, street flows, crossing points) is under
-the ODbL and must keep the OpenStreetMap attribution. The NZDep averages by zone are
-derived from NZDep2023; check its user's manual before reusing them.
+the ODbL and must keep the OpenStreetMap attribution.
 
 See [docs/data_sources.md](docs/data_sources.md) for each source.
