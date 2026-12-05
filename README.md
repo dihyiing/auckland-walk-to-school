@@ -152,16 +152,19 @@ checked on Auckland Council's 2024-25 urban aerial imagery (about 7 cm), within 
 
 | What the imagery shows | Points | Children (est.) |
 |---|---|---|
-| No crossing provision on the busy road | 26 | 3,500 |
+| No crossing provision on the busy road | 25 | 3,400 |
 | A pedestrian refuge or splitter island only | 11 | 1,300 |
 | A raised table without zebra stripes | 2 | 160 |
 | A zebra crossing | 1 | 150 |
+| A signalised pedestrian crossing | 1 | 70 |
 
 One of the 40 (Tripoli Road, Tāmaki School) has a zebra inside the radius. OpenStreetMap
 has it, as a marked crossing 27 m from where the shortest walk crosses, just beyond the
 20 m within which a crossing counts as protecting a point. Two have a raised table, mapped
 as unmarked crossings; neither has an Auckland Transport school patrol or kea crossing
-sign within 30 m. At three more a zebra or signals lies 33-47 m away, outside the radius: on the ground some children may walk the extra distance to use it, which the
+sign within 30 m. One (Ellerton Road, Maungawhau School) has a signalised pedestrian
+crossing about 25 m away, which neither OpenStreetMap nor the Auckland Transport assets
+place close enough to count. At two more a zebra or signals lies 40-47 m away, outside the radius: on the ground some children may walk the extra distance to use it, which the
 shortest-walk model does not assume. A refuge lets a child cross one direction of traffic
 at a time but gives no priority over cars, so it is not counted as protection. This is a
 check from above, not a site visit: signals are hard to see in aerial images, and
