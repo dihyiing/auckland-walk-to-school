@@ -11,9 +11,10 @@ import json
 
 import geopandas as gpd
 import pandas as pd
-from shapely.geometry import GeometryCollection, MultiPolygon, Polygon, mapping
+from shapely.geometry import mapping
 
 from .paths import INTERIM, OUTPUTS, REPO
+from .zones import polygonal
 
 WEB = REPO / "web"
 DATA_OUT = WEB / "data"
@@ -40,21 +41,6 @@ ZONE_FIELDS = {
 }
 
 
-def polygons_only(g):
-    """Keep only polygonal parts (some zones are GeometryCollections)."""
-    if isinstance(g, (Polygon, MultiPolygon)):
-        return g
-    if isinstance(g, GeometryCollection):
-        parts = []
-        for p in g.geoms:
-            if isinstance(p, Polygon):
-                parts.append(p)
-            elif isinstance(p, MultiPolygon):
-                parts.extend(p.geoms)
-        return MultiPolygon(parts) if parts else None
-    return None
-
-
 def rounded(obj):
     if isinstance(obj, float):
         return round(obj, ROUND)
@@ -79,7 +65,7 @@ def write_geojson(path, features):
 
 def zones() -> int:
     z = gpd.read_file(INTERIM / "zones.gpkg", layer="zones")
-    z["geometry"] = z.geometry.apply(polygons_only)
+    z["geometry"] = z.geometry.map(polygonal)
     z = z[z.geometry.notna() & ~z.geometry.is_empty]
     z["geometry"] = z.geometry.simplify(SIMPLIFY_M, preserve_topology=True)
 
