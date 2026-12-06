@@ -77,8 +77,9 @@ Caveats: children are spread evenly over each SA1's current addresses, residenti
 not; ages 11-12 are counted in every zone, though a contributing school stops at Year 6;
 SA1s whose counts Stats NZ withholds (about 2%) count as zero; 6% of children live within
 30 m of a zone boundary, where zone membership is uncertain; 6,500 address rows more than
-150 m from a mapped walkable street are left out (about 0.8% of children, mostly
-rural: 17 zones lose 10-22% of their address rows, probably their farthest homes, so
+150 m from the connected walking network are left out (about 0.8% of children, mostly
+rural; about 1,000 of the rows stand by a mapped street that has no mapped link to the
+rest and is dropped with other small fragments: 17 zones lose 10-22% of their address rows, probably their farthest homes, so
 those zones look nearer than they are; see `addresses_excluded` in `zone_summary.csv`);
 four zoned schools whose own zones are not loaded (three in the Waikato Region at the
 southern edge, and Southern Cross Campus, a composite school) always count as "another
@@ -112,21 +113,24 @@ protection, unless its `crossing_ref` (e.g. zebra) or `crossing:markings` tag sa
 - The share **falls** with deprivation: 8-9% in NZDep 1-4 areas, 4% in NZDep 9-10.
 - By zone the share is highest at Vauxhall, Whangaparaoa and Clayton Park (about half
   of the children), then Tāmaki and Huapai District (about 45%).
-- 158 unprotected crossing points lie on the shortest walk of 20 or more children
+- 159 unprotected crossing points lie on the shortest walk of 20 or more children
   (`outputs/route_overview.json`); the 200 busiest are in
   `outputs/route_unprotected_crossings.csv` (e.g. Dairy Flat Highway at Albany School,
-  Sunnyside Road at Sunnyvale School, Captain Springs Road at Te Papapa School). At 161
-  of the 200, OpenStreetMap mappers recorded an **unmarked** crossing (column
-  `osm_evidence`), at 23 a crossing of no stated type, and at 16 nothing. 48 had a
+  Sunnyside Road at Sunnyvale School, Captain Springs Road at Te Papapa School). At 141
+  of the 200, OpenStreetMap mappers recorded an **unmarked** crossing of the busy road
+  (column `osm_evidence`), at 14 a crossing of no stated type, and at 45 nothing on the
+  busy road (a crossing mapped over the side street does not count here). 48 had a
   pedestrian or cyclist crash within 30 m since 2016 (Asquith Avenue at Gladstone School
   and Hart Road at Hauraki School: 5 each).
 
 The 6.8% is a count under one set of rules, not a measurement. It leaves out crossings
 the street-centreline network cannot see: a child who walks along a busy road and has
-to change sides, roundabouts, and the mouth of a busy road that ends.
+to change sides, roundabouts, and the mouth of a busy road that ends. It also leaves
+out, by rule, a child who arrives or leaves along one busy road and crosses another at
+that junction; counting those gives 8.4% (last row of the table).
 
 Changing one rule at a time (`outputs/route_sensitivity.json`) moves it between 6.1%
-and 7.7% for every rule except one: if tertiary roads do not count as arterials, the
+and 8.4% for every rule except one: if tertiary roads do not count as arterials, the
 share falls to 2.7%. The headline therefore rests mostly on treating tertiary roads at
 50 km/h or more as busy. The crossing geometry and the shortest-walk assumption are not
 varied.
@@ -139,9 +143,10 @@ varied.
 | A crossing mapped with no type counts as protection | 6.2% |
 | A marked crossing on any nearby road counts, not only on a busy road | 6.3% |
 | Variable school-zone limits count at their permanent value, not the low one | 7.7% |
-| An Auckland Transport asset protects within 50 m, not 30 m | 6.6% |
+| An Auckland Transport asset protects within 50 m, not 30 m | 6.5% |
 | Tertiary roads are not arterials | 2.7% |
 | Any public road at 60 km/h or more is busy, not 70 | 6.7% |
+| Crossing one busy road while walking along another also counts | 8.4% |
 
 Lowering the speed for a non-arterial road to count as busy can lower the share: a
 street that becomes busy is then walked along rather than crossed.
@@ -163,7 +168,7 @@ has it, as a marked crossing 27 m from where the shortest walk crosses, just bey
 20 m within which a crossing counts as protecting a point. Two have a raised table, mapped
 as unmarked crossings; neither has an Auckland Transport school patrol or kea crossing
 sign within 30 m. One (Ellerton Road, Maungawhau School) has a signalised pedestrian
-crossing about 25 m away, which neither OpenStreetMap nor the Auckland Transport assets
+crossing at the edge of the radius (stop line about 24 m away, crossing lines about 30 m), which neither OpenStreetMap nor the Auckland Transport assets
 place close enough to count. At two more a zebra or signals lies 40-47 m away, outside the radius: on the ground some children may walk the extra distance to use it, which the
 shortest-walk model does not assume. A refuge lets a child cross one direction of traffic
 at a time but gives no priority over cars, so it is not counted as protection. This is a
@@ -235,7 +240,10 @@ files; the third follows its comparison of modelled access with Census travel.
 See [docs/data_sources.md](docs/data_sources.md). No raw data is committed; the fetch
 scripts download it again from public services that need no API key. Those services
 serve current data (addresses weekly, the Schools Directory nightly, OpenStreetMap
-continuously), so a rebuild will give slightly different numbers. The aerial check
+continuously), so a rebuild will give slightly different numbers. Even from the same
+input files the route tables are not identical on every machine: a rerun elsewhere gave
+11,391 children and 158 points where this one gives 11,382 and 159 (the shares were the
+same). The cause was not traced; walks that tie in length are the likely one. The aerial check
 table is made by hand and must be redone if the list of hotspots changes. `outputs/inputs.csv` lists
 what these results were built from, with fetch dates and SHA-256 checksums. Two sources must be
 downloaded by hand (see below).
@@ -283,8 +291,12 @@ Tests use toy data only and need none of the downloads: `uv run pytest`.
   limits say it does not cover personal safety on the walk. Three
   checks here follow TEAM's (see Checks against other records).
   <https://github.com/squirmen/transport-equity-access-model>
-- Yuan & Chuang (2026), *Examining children's active school travel at the neighbourhood
-  scale*, Cities & Health: network distance to the nearest school and active travel by SA2.
+- Yuan X & Chuang I-T (2026), "Examining children's active school travel at the
+  neighbourhood scale: accessibility and ethno-socioeconomic disparities in Auckland,
+  New Zealand", *Cities & Health*
+  ([doi:10.1080/23748834.2026.2653354](https://doi.org/10.1080/23748834.2026.2653354)):
+  distance to the nearest school and children's active travel across Auckland
+  neighbourhoods, from the 2018 Census (read from the abstract only).
 - Tang (c. 2020), University of Auckland: home zones of three Auckland primary schools
   compared with their 400 m pedestrian sheds.
 

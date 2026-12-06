@@ -3,15 +3,15 @@ children_est,nodes,busy_road,schools,ped_cycle_crashes_30m,osm_evidence,lat,lon
 272.6,2,Sunnyside Road,Sunnyvale School,1,unmarked crossing mapped,-36.89603,174.63564
 240.6,1,Captain Springs Road,Te Papapa School,1,crossing of unknown type mapped,-36.91502,174.79921
 220.3,1,Ladies Mile,Whangaparaoa School (Auckland),0,unmarked crossing mapped,-36.63444,174.75453
-198.4,1,Beachlands Road,Beachlands School,0,unmarked crossing mapped,-36.88679,174.99977
+198.4,1,Beachlands Road,Beachlands School,0,nothing mapped,-36.88679,174.99977
 195.8,2,Percy Greens,Silverdale School,0,unmarked crossing mapped,-36.60462,174.67201
 165.4,1,Whangaparaoa Road,Whangaparaoa School (Auckland),0,unmarked crossing mapped,-36.63903,174.75319
 160.5,2,Goldfinch Rise,Target Road School,0,unmarked crossing mapped,-36.76094,174.72158
-159.7,2,Beach Road,Whangaparaoa School (Auckland),0,unmarked crossing mapped,-36.62815,174.76587
+159.7,2,Beach Road,Whangaparaoa School (Auckland),0,nothing mapped,-36.62815,174.76587
 157.1,1,Plantation Avenue,Baverstock Oaks School,1,unmarked crossing mapped,-36.95953,174.92094
-149.1,1,Tripoli Road,Tāmaki School,1,unmarked crossing mapped,-36.89371,174.86332
+149.1,1,Tripoli Road,Tāmaki School,1,nothing mapped,-36.89371,174.86332
 148.3,1,Seabreeze Road,Vauxhall School,0,unmarked crossing mapped,-36.81428,174.79946
-147.0,1,Beach Road,Browns Bay School,2,crossing of unknown type mapped,-36.7235,174.74153
+147.0,1,Beach Road,Browns Bay School,2,nothing mapped,-36.7235,174.74153
 144.0,1,Athena Drive,Target Road School,0,unmarked crossing mapped,-36.75789,174.72707
 136.5,1,"Main Highway, Robert Street",Ellerslie School,2,unmarked crossing mapped,-36.89748,174.80841
 136.3,2,Grut Greens,Silverdale School,0,unmarked crossing mapped,-36.60832,174.67655
@@ -27,9 +27,9 @@ children_est,nodes,busy_road,schools,ped_cycle_crashes_30m,osm_evidence,lat,lon
 89.1,3,Forest Hill Road,Henderson Valley School,0,unmarked crossing mapped,-36.89934,174.6164
 88.0,1,Wattle Farm Road,Clayton Park School,0,unmarked crossing mapped,-37.04057,174.89678
 86.8,1,Princes Street,Pukekohe North School,1,unmarked crossing mapped,-37.19592,174.89684
-86.0,1,Beach Haven Road,Beach Haven School,0,unmarked crossing mapped,-36.79079,174.69001
+86.0,1,Beach Haven Road,Beach Haven School,0,nothing mapped,-36.79079,174.69001
 84.2,1,Te Atatū Road,Peninsula Primary School,0,unmarked crossing mapped,-36.83438,174.64964
-83.1,1,Albany Highway,Albany School,0,unmarked crossing mapped,-36.73969,174.69252
+83.1,1,Albany Highway,Albany School,0,nothing mapped,-36.73969,174.69252
 77.3,1,Inwood Street,Mt Albert School,2,unmarked crossing mapped,-36.87388,174.73584
 75.2,1,Prince Regent Drive,Wakaaranga School,0,crossing of unknown type mapped,-36.89755,174.89707
 75.1,1,Islington Avenue,New Lynn School,0,unmarked crossing mapped,-36.91542,174.68082
@@ -39,15 +39,14 @@ children_est,nodes,busy_road,schools,ped_cycle_crashes_30m,osm_evidence,lat,lon
 73.5,1,"Coxhead Road, Tington Avenue",Clayton Park School,0,nothing mapped,-37.04116,174.89723
 72.5,2,Luanda Drive,Birdwood School,0,unmarked crossing mapped,-36.85786,174.6043
 70.7,2,Ellerton Road,Maungawhau School,1,unmarked crossing mapped,-36.89303,174.75883
-70.4,1,Roscommon Road,Finlayson Park School,4,crossing of unknown type mapped,-37.03122,174.86869
+70.4,1,Roscommon Road,Finlayson Park School,4,nothing mapped,-37.03122,174.86869
 68.3,1,unnamed,Campbells Bay School,1,unmarked crossing mapped,-36.76139,174.75682
 68.1,1,Francis Street,Hauraki School,0,unmarked crossing mapped,-36.80038,174.77382
-67.7,1,Pah Road,Royal Oak School,0,unmarked crossing mapped,-36.90373,174.77174
+67.7,1,Pah Road,Royal Oak School,0,nothing mapped,-36.90373,174.77174
 67.5,1,Great South Road,Fairburn School,0,nothing mapped,-36.94965,174.8452
 67.3,2,Gulf Harbour Drive,Gulf Harbour School,0,unmarked crossing mapped,-36.61403,174.79126
-63.6,1,Kimber Hall Avenue,Marshall Laing School,0,unmarked crossing mapped,-36.91815,174.7186
-63.5,1,Schoolside Road,Huapai District School,0,unmarked crossing mapped,-36.77551,174.53887
-62.6,2,Totara Road,Whenuapai School,0,unmarked crossing mapped,-36.79132,174.61346
+63.5,1,Schoolside Road,Huapai District School,0,nothing mapped,-36.77551,174.53887
+62.6,2,Totara Road,Whenuapai School,0,nothing mapped,-36.79132,174.61346
 61.2,1,Grut Greens,Silverdale School,0,unmarked crossing mapped,-36.60851,174.67594
 61.2,1,Matua Road,Matua Ngaru School,0,unmarked crossing mapped,-36.76341,174.53203
 61.0,1,Masons Avenue,Bayfield School,0,unmarked crossing mapped,-36.84819,174.72927
@@ -55,7 +54,7 @@ children_est,nodes,busy_road,schools,ped_cycle_crashes_30m,osm_evidence,lat,lon
 58.7,1,Podgora Avenue,Huapai District School,0,nothing mapped,-36.77783,174.5389
 57.2,1,John Andrew Drive,Warkworth School,0,unmarked crossing mapped,-36.40909,174.66733
 57.0,1,Ridgedale Road,Silverdale School,0,unmarked crossing mapped,-36.6062,174.66877
-56.5,1,Schoolside Road,Huapai District School,0,unmarked crossing mapped,-36.77521,174.54064
+56.5,1,Schoolside Road,Huapai District School,0,nothing mapped,-36.77521,174.54064
 54.2,2,Lincoln Park Avenue,Lincoln Heights School,0,unmarked crossing mapped,-36.84459,174.61325
 53.5,2,Moore Street,Willow Park School,0,unmarked crossing mapped,-36.79652,174.73667
 51.2,2,"Wharf Road, unnamed",Peninsula Primary School,1,unmarked crossing mapped,-36.83167,174.64704
@@ -71,7 +70,7 @@ children_est,nodes,busy_road,schools,ped_cycle_crashes_30m,osm_evidence,lat,lon
 44.1,1,Moore Street,Owairoa Primary School,0,nothing mapped,-36.90171,174.92782
 43.9,1,Astley Avenue,New Lynn School,1,unmarked crossing mapped,-36.91531,174.68684
 43.4,1,Gulf Harbour Drive,Gulf Harbour School,0,unmarked crossing mapped,-36.60875,174.80384
-43.4,1,Mount Smart Road,Onehunga Primary School,1,unmarked crossing mapped,-36.91426,174.78633
+43.4,1,Mount Smart Road,Onehunga Primary School,1,nothing mapped,-36.91426,174.78633
 42.4,1,Tarapuka Road,Te Pae School (Proposed opening date: 2027-01-01),0,unmarked crossing mapped,-36.81616,174.59553
 42.2,1,Quadrant Road,Onehunga Primary School,1,unmarked crossing mapped,-36.92119,174.77866
 42.2,1,Butterworth Drive,St Leonards Road School,1,unmarked crossing mapped,-36.89951,174.65744
@@ -90,16 +89,16 @@ children_est,nodes,busy_road,schools,ped_cycle_crashes_30m,osm_evidence,lat,lon
 35.7,1,Bond Street,Te Uru Karaka Newton Central School,0,unmarked crossing mapped,-36.86927,174.74641
 35.6,1,Dryden Street,Richmond Road School,0,unmarked crossing mapped,-36.85656,174.73646
 35.5,1,Morningside Drive,Mt Albert School,2,unmarked crossing mapped,-36.87975,174.73452
-35.3,1,Hillcrest Avenue,Sunnybrae Normal School,0,unmarked crossing mapped,-36.79289,174.74212
+35.3,1,Hillcrest Avenue,Sunnybrae Normal School,0,nothing mapped,-36.79289,174.74212
 35.3,2,Church Street,Onehunga Primary School,1,unmarked crossing mapped,-36.92331,174.78078
 34.5,2,Reynolds Road,Valley School,1,unmarked crossing mapped,-37.19128,174.91729
 34.3,4,Shelly Beach Road,Ponsonby Primary School,0,unmarked crossing mapped,-36.84156,174.74302
-34.2,1,Sage Road,Kohimarama School,0,crossing of unknown type mapped,-36.85194,174.84628
+34.2,1,Sage Road,Kohimarama School,0,nothing mapped,-36.85194,174.84628
 33.9,1,Blockhouse Bay Road,Avondale Primary School (Auckland),0,unmarked crossing mapped,-36.89304,174.70084
 33.4,1,Dairy Flat Highway,Albany School,1,nothing mapped,-36.72336,174.69325
 32.4,4,Tington Avenue,Clayton Park School,0,unmarked crossing mapped,-37.04299,174.89773
 32.2,1,Glass Road,Hay Park School,1,unmarked crossing mapped,-36.92293,174.74032
-32.0,1,Orams Road,Hillpark School,0,crossing of unknown type mapped,-37.00796,174.89422
+32.0,1,Orams Road,Hillpark School,0,nothing mapped,-37.00796,174.89422
 32.0,3,"Luckens Road, West Harbour Drive",Marina View School,0,unmarked crossing mapped,-36.81956,174.6398
 31.8,1,Phelps Place,Glendene School,1,unmarked crossing mapped,-36.89216,174.65286
 31.8,1,New North Road,Gladstone School (Auckland),2,unmarked crossing mapped,-36.88275,174.71726
@@ -109,9 +108,9 @@ children_est,nodes,busy_road,schools,ped_cycle_crashes_30m,osm_evidence,lat,lon
 30.8,2,Western Springs Road,Mt Albert School,0,unmarked crossing mapped,-36.87345,174.73827
 30.3,2,Summerland Drive,Western Heights School (Auckland),0,unmarked crossing mapped,-36.88266,174.61456
 29.5,1,Maurice Kelly Road,Ahutoetoe School,0,unmarked crossing mapped,-36.61372,174.65721
-29.5,1,Wheturangi Road,Cornwall Park District School,0,unmarked crossing mapped,-36.89462,174.79349
+29.5,1,Wheturangi Road,Cornwall Park District School,0,nothing mapped,-36.89462,174.79349
 29.5,1,Marua Road,Stanhope Road School,0,nothing mapped,-36.89243,174.82907
-28.8,1,Reihana Street,Orakei School,0,unmarked crossing mapped,-36.85944,174.82196
+28.8,1,Reihana Street,Orakei School,0,nothing mapped,-36.85944,174.82196
 28.7,1,Henry Tayler Rise,Ahutoetoe School,0,unmarked crossing mapped,-36.61448,174.65508
 28.4,2,Hobsonville Point Road,Hobsonville Point Primary School,0,unmarked crossing mapped,-36.79048,174.66318
 27.6,1,Francis Street,Hauraki School,0,unmarked crossing mapped,-36.80135,174.77574
@@ -119,24 +118,25 @@ children_est,nodes,busy_road,schools,ped_cycle_crashes_30m,osm_evidence,lat,lon
 27.4,1,Torrens Road,Riverhills School,0,crossing of unknown type mapped,-36.92677,174.89709
 27.3,2,Ashby Avenue,Glen Taylor School,1,unmarked crossing mapped,-36.86948,174.85972
 27.2,1,Reid Road,New Lynn School,0,unmarked crossing mapped,-36.90611,174.68326
-27.1,1,Elliot Street,Papakura Central School,1,crossing of unknown type mapped,-37.06689,174.93277
+27.1,1,Elliot Street,Papakura Central School,1,nothing mapped,-37.06689,174.93277
 26.9,1,Hillcrest Avenue,Sunnybrae Normal School,0,unmarked crossing mapped,-36.78871,174.73867
 26.7,2,Queen Street,Pukekohe Hill School,0,unmarked crossing mapped,-37.21694,174.89974
 26.6,2,Ranfurly Road,Epsom Normal School,0,crossing of unknown type mapped,-36.88561,174.78022
 26.4,1,Duke Street,Dominion Road School,2,unmarked crossing mapped,-36.89961,174.74348
-25.9,1,Reagan Road,Papatoetoe East School,0,crossing of unknown type mapped,-36.98085,174.87965
+25.9,1,Reagan Road,Papatoetoe East School,0,nothing mapped,-36.98085,174.87965
 25.7,1,Meadowood Drive,Target Road School,0,unmarked crossing mapped,-36.75466,174.72441
 25.3,2,Saint Lukes Road,Mt Albert School,1,unmarked crossing mapped,-36.88063,174.73016
 25.1,1,White Swan Road,Marshall Laing School,0,unmarked crossing mapped,-36.91723,174.72201
 25.1,3,Church Street,Onehunga Primary School,3,unmarked crossing mapped,-36.92291,174.78521
-24.9,1,Hattaway Avenue,Bucklands Beach Primary School,0,crossing of unknown type mapped,-36.86371,174.9022
+24.9,1,Hattaway Avenue,Bucklands Beach Primary School,0,nothing mapped,-36.86371,174.9022
 24.7,2,Glass Road,Hay Park School,0,unmarked crossing mapped,-36.92378,174.73988
-24.4,1,Patteson Avenue,Kohimarama School,0,crossing of unknown type mapped,-36.85899,174.82975
+24.4,1,Patteson Avenue,Kohimarama School,0,nothing mapped,-36.85899,174.82975
 24.2,2,"Clonbern Road, Lillington Road",Remuera School,0,unmarked crossing mapped,-36.88641,174.79481
 24.0,1,Kupe Street,Orakei School,0,unmarked crossing mapped,-36.85981,174.82411
 24.0,1,Hutchinson Avenue,New Lynn School,0,unmarked crossing mapped,-36.91737,174.67887
-24.0,1,Maskell Street,St Heliers School,0,unmarked crossing mapped,-36.85672,174.86391
+24.0,1,Maskell Street,St Heliers School,0,nothing mapped,-36.85672,174.86391
 23.6,1,Victoria Street West,Tamaoho School,1,unmarked crossing mapped,-37.20189,174.89387
+23.6,1,Omahu Road,Remuera School,0,nothing mapped,-36.88085,174.79171
 23.0,1,Seabrook Avenue,New Lynn School,1,unmarked crossing mapped,-36.91326,174.67953
 22.3,2,Hart Road,Hauraki School,5,unmarked crossing mapped,-36.79613,174.77764
 22.1,2,Highbury Bypass,Birkenhead School,1,unmarked crossing mapped,-36.81084,174.72124
@@ -154,7 +154,8 @@ children_est,nodes,busy_road,schools,ped_cycle_crashes_30m,osm_evidence,lat,lon
 20.8,2,Henderson Valley Road,Henderson Valley School,0,unmarked crossing mapped,-36.89801,174.61298
 20.6,2,Asquith Avenue,Gladstone School (Auckland),5,unmarked crossing mapped,-36.88219,174.71786
 20.6,1,Maryvale Road,Ahutoetoe School,0,unmarked crossing mapped,-36.61218,174.65573
-20.5,1,Hillcrest Avenue,Sunnybrae Normal School,0,unmarked crossing mapped,-36.7905,174.73923
+20.5,1,Hillcrest Avenue,Sunnybrae Normal School,0,nothing mapped,-36.7905,174.73923
+20.3,1,Hobsonville Point Road,Hobsonville Point Primary School,0,unmarked crossing mapped,-36.79195,174.66216
 20.1,6,Patteson Avenue,Kohimarama School,0,unmarked crossing mapped,-36.85171,174.83099
 20.1,2,Rangatira Road,Beach Haven School,0,unmarked crossing mapped,-36.79757,174.69048
 19.8,2,Maurice Kelly Road,Ahutoetoe School,0,unmarked crossing mapped,-36.61193,174.65646
@@ -168,18 +169,18 @@ children_est,nodes,busy_road,schools,ped_cycle_crashes_30m,osm_evidence,lat,lon
 18.7,2,Alfriston Road,Manurewa East School,0,nothing mapped,-37.02058,174.9072
 18.3,1,Aranui Road,Bailey Road School,0,crossing of unknown type mapped,-36.91273,174.82586
 18.2,2,Langton Road,Stanmore Bay School,2,unmarked crossing mapped,-36.62731,174.73401
-18.2,1,Astley Avenue,New Lynn School,0,unmarked crossing mapped,-36.91791,174.68402
+18.2,1,Astley Avenue,New Lynn School,0,nothing mapped,-36.91791,174.68402
 18.0,1,unnamed,Stanhope Road School,1,unmarked crossing mapped,-36.89698,174.83138
-17.9,1,Ruawai Road,Sylvia Park School,0,crossing of unknown type mapped,-36.91336,174.8327
+17.9,1,Ruawai Road,Sylvia Park School,0,nothing mapped,-36.91336,174.8327
 17.8,1,Victoria Street,Pukekohe North School,0,unmarked crossing mapped,-37.20024,174.89692
 17.5,1,Whangaparaoa Road,Whangaparaoa School (Auckland),0,unmarked crossing mapped,-36.62502,174.7697
 17.4,1,Whangaparaoa Road,Gulf Harbour School,0,unmarked crossing mapped,-36.60384,174.79794
 17.2,1,Athena Drive,Target Road School,0,unmarked crossing mapped,-36.7581,174.72929
 17.2,1,"Pollock Road, Victoria Street West",Tamaoho School,1,unmarked crossing mapped,-37.20716,174.88414
-17.2,1,Podgora Avenue,Huapai District School,0,unmarked crossing mapped,-36.77836,174.53726
+17.2,1,Podgora Avenue,Huapai District School,0,nothing mapped,-36.77836,174.53726
 17.0,2,Maurice Kelly Road,Ahutoetoe School,0,unmarked crossing mapped,-36.61551,174.65799
 17.0,1,"Palmer Street, Pulham Road",Warkworth School,0,unmarked crossing mapped,-36.40319,174.66324
-16.9,1,Williamson Avenue,Grey Lynn School,2,unmarked crossing mapped,-36.86464,174.73835
+16.9,1,Williamson Avenue,Grey Lynn School,2,nothing mapped,-36.86464,174.73835
 16.7,2,Stanley Road,Windy Ridge School,0,unmarked crossing mapped,-36.78923,174.71714
 16.6,1,Craig Road,Maraetai Beach School,0,crossing of unknown type mapped,-36.87804,175.03652
 16.5,1,John Fair Drive,Ahutoetoe School,0,unmarked crossing mapped,-36.61772,174.65418
@@ -190,7 +191,7 @@ children_est,nodes,busy_road,schools,ped_cycle_crashes_30m,osm_evidence,lat,lon
 15.6,1,Konini Road,Kaurilands School,0,unmarked crossing mapped,-36.92414,174.64959
 15.2,1,Quadrant Road,Onehunga Primary School,0,unmarked crossing mapped,-36.91904,174.77959
 15.2,1,Whangaparaoa Road,Whangaparaoa School (Auckland),0,unmarked crossing mapped,-36.63816,174.76028
-15.1,3,Dominion Road,Dominion Road School,2,unmarked crossing mapped,-36.90303,174.74227
+15.1,3,Dominion Road,Dominion Road School,2,nothing mapped,-36.90303,174.74227
 15.1,2,Oakdale Road,Hay Park School,0,unmarked crossing mapped,-36.92571,174.7491
 14.9,1,Hart Road,Hauraki School,0,unmarked crossing mapped,-36.79937,174.77203
 14.8,1,Koraha Street,Ellerslie School,2,crossing of unknown type mapped,-36.88738,174.81831
@@ -198,4 +199,3 @@ children_est,nodes,busy_road,schools,ped_cycle_crashes_30m,osm_evidence,lat,lon
 14.6,1,Bader Drive,Nga Iwi School,2,nothing mapped,-36.96912,174.80372
 14.5,1,Forest Hill Road,Henderson South School,0,unmarked crossing mapped,-36.89378,174.61981
 14.3,1,Colwill Road,Colwill School Massey,0,unmarked crossing mapped,-36.83581,174.63421
-14.2,1,Shakespear Road,Gulf Harbour School,0,unmarked crossing mapped,-36.60556,174.80322

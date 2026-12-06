@@ -162,3 +162,16 @@ def test_hotspot_evidence_and_crashes():
     areas = gpd.GeoSeries([Point(0, 0), Point(100, 0).buffer(1)], crs=CRS)
     crashes = gpd.GeoDataFrame(geometry=[Point(25, 0), Point(40, 0), Point(130, 0)], crs=CRS)
     assert route.crashes_within(areas, crashes, 30).tolist() == [1, 1]
+
+
+def test_hotspot_evidence_looks_only_at_the_busy_road():
+    """A kerb ramp mapped over the side street is not evidence about the busy road."""
+    busy = gpd.GeoSeries([LineString([(0, 0), (300, 0)])], crs=CRS)
+    nodes = gpd.GeoDataFrame({"crossing": ["unmarked", "unmarked"]}, geometry=[Point(0, 12), Point(200, 2)], crs=CRS)
+    ways = gpd.GeoDataFrame({"crossing": ["unmarked", "unmarked"]}, crs=CRS, geometry=[
+        LineString([(95, 8), (105, 8)]),      # along the footpath, beside the road
+        LineString([(250, -8), (250, 8)])])   # over the road
+    mapped = [route.on_busy_road(nodes, busy, route.NODE_ON_ROAD_M), route.on_busy_road(ways, busy, route.WAY_ON_ROAD_M)]
+    points = gpd.GeoSeries([Point(0, 0), Point(100, 0), Point(200, 0), Point(250, 0)], crs=CRS)
+    assert route.osm_evidence(points, mapped).tolist() == [
+        "nothing mapped", "nothing mapped", "unmarked crossing mapped", "unmarked crossing mapped"]

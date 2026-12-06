@@ -47,6 +47,15 @@ def test_busy_edges():
     ]
 
 
+def test_which_roads_are_arterial_and_how_fast_is_fast_can_be_changed():
+    E = pd.DataFrame({"highway": ["tertiary", "secondary", "residential"]})
+    speed = np.array([50.0, 50.0, 60.0])
+    assert route.busy_edges(E, speed).tolist() == [True, True, False]
+    no_tertiary = route.ARTERIAL - {"tertiary", "tertiary_link"}
+    assert route.busy_edges(E, speed, arterials=no_tertiary).tolist() == [False, True, False]
+    assert route.busy_edges(E, speed, fast_kmh=60).tolist() == [True, True, True]
+
+
 def speed_zone(geom, value, low=None, start=-10, end=None):
     return {"geometry": geom, "speedLimitZoneValue": value, "speedLimitZoneMinValue": low,
             "whenEffective": T0 + start * DAY_MS, "whenIneffective": None if end is None else T0 + end * DAY_MS}

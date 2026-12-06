@@ -39,6 +39,10 @@ def test_load_keeps_crescents_and_loops_and_drops_fragments(tmp_path, monkeypatc
     net, nodes = network.load(path)
 
     assert len(net.all_edges) == 5  # each physical edge once, both directions folded
+    # Headings at a junction are read off each line's ends: it must run from u to v.
+    E, xy = net.all_edges, nodes.geometry.get_coordinates().to_numpy()
+    for u, v, g in zip(E.u, E.v, E.geometry):
+        assert np.allclose(g.coords[0], xy[u]) and np.allclose(g.coords[-1], xy[v])
     assert np.isclose(net.graph[0, 1], 100)  # routing takes the straight street
     home = network.attach(net, gpd.GeoSeries([Point(50, 78)], crs=CRS))  # on the crescent
     assert np.isclose(home.L.iloc[0], 2 * np.hypot(50, 80)) and home.off.iloc[0] < 3

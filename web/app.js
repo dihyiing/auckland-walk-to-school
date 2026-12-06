@@ -74,7 +74,7 @@ function crossingHtml(p) {
     <tr><td>School zone(s)</td><td>${esc(p.schools)}</td></tr>
     <tr><td>Children whose walk crosses here</td><td>${num(p.kids)}</td></tr>
     <tr><td>Pedestrian/cyclist crashes within 30 m</td><td>${num(p.crashes)}</td></tr>
-    <tr><td>On the map</td><td>${p.evidence === "unmarked crossing mapped" ? "an unmarked crossing (no zebra, signals or patrol)" : p.evidence === "crossing of unknown type mapped" ? "a crossing of unknown type" : "no crossing mapped"}</td></tr>
+    <tr><td>On the map</td><td>${p.evidence === "unmarked crossing mapped" ? "an unmarked crossing of the busy road (no zebra, signals or patrol)" : p.evidence === "crossing of unknown type mapped" ? "a crossing of unknown type" : "no crossing mapped on the busy road"}</td></tr>
   </table><p class="caveat">From OpenStreetMap and Auckland Transport records; a crossing may still exist on the street.</p></div>`;
 }
 

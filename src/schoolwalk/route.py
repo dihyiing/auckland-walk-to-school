@@ -28,7 +28,9 @@ covers a road, OSM maxspeed, then 50 km/h, is assumed.
 
 Limits: shortest paths only (real routes vary); the network is street centrelines,
 so a child who walks along a busy road and has to change sides is not seen, nor is a
-crossing at a roundabout or at the mouth of a busy road that ends; OSM crossing
+crossing at a roundabout or at the mouth of a busy road that ends; a walk that
+arrives or leaves along a busy road and crosses another one at that junction is not
+counted either (the "along another" sensitivity variant counts it); OSM crossing
 tagging is incomplete,
 so "unprotected" means "no marked crossing mapped" and needs checking on the ground.
 """
@@ -123,6 +125,15 @@ def osm_crossing_class(lay: pd.DataFrame) -> np.ndarray:
         ["unmarked", "unknown"], default="marked")
 
 
+def on_busy_road(lay: gpd.GeoDataFrame, busy: gpd.GeoSeries, tol: float) -> gpd.GeoDataFrame:
+    """The rows of lay (crossing nodes or ways) that lie within tol metres of a busy road."""
+    hit = busy.sindex.nearest(lay.geometry, return_all=False, max_distance=tol)
+    return lay.iloc[np.unique(hit[0])]
+
+
+NODE_ON_ROAD_M, WAY_ON_ROAD_M = 5, 1  # how close a crossing node, or way, must be to count as on a road
+
+
 def crossing_protection(nodes: gpd.GeoDataFrame, busy: gpd.GeoSeries, protect_m: float = PROTECT_M,
                         untyped_counts: bool = False, on_busy_only: bool = True,
                         at_m: float = AT_PROTECT_M) -> np.ndarray:
@@ -132,18 +143,15 @@ def crossing_protection(nodes: gpd.GeoDataFrame, busy: gpd.GeoSeries, protect_m:
     prot = np.zeros(len(nodes), bool)
 
     def on_busy(lay, tol):
-        if not on_busy_only:
-            return lay
-        hit = busy.sindex.nearest(lay.geometry, return_all=False, max_distance=tol)
-        return lay.iloc[np.unique(hit[0])]
+        return on_busy_road(lay, busy, tol) if on_busy_only else lay
 
     protects = {"marked", "unknown"} if untyped_counts else {"marked"}
     c = gpd.read_parquet(latest("osm/*/crossings.parquet")).to_crs(CRS)
-    layers = [on_busy(c[(c.highway == "traffic_signals") | np.isin(osm_crossing_class(c), list(protects))], 5)]
+    layers = [on_busy(c[(c.highway == "traffic_signals") | np.isin(osm_crossing_class(c), list(protects))], NODE_ON_ROAD_M)]
     ways = sorted(RAW.glob("osm/*/crossing_ways.parquet"))
     if ways:
         w = gpd.read_parquet(ways[-1]).to_crs(CRS)
-        layers.append(on_busy(w[np.isin(osm_crossing_class(w), list(protects))], 1))
+        layers.append(on_busy(w[np.isin(osm_crossing_class(w), list(protects))], WAY_ON_ROAD_M))
     radius = [protect_m] * len(layers)
     at = sorted(RAW.glob("at_roading/*/at_crossing_assets.parquet"))
     if at:  # Auckland Transport: signs stand on the footpath, intersections at their centre
@@ -168,9 +176,10 @@ class Roads:
     ang_v: np.ndarray
     busy_ang: dict  # node -> headings of its busy edges, for nodes with two or more
     through: np.ndarray  # per node: two or more busy edges meet here
+    along_busy: bool = False  # also count crossing one busy road while walking along another
 
 
-def roads(E: gpd.GeoDataFrame, busy_e: np.ndarray, protected: np.ndarray) -> Roads:
+def roads(E: gpd.GeoDataFrame, busy_e: np.ndarray, protected: np.ndarray, along_busy: bool = False) -> Roads:
     g = E.geometry.to_numpy()
     xy = [shapely.get_coordinates(shapely.get_point(g, i)) for i in (0, 1, -1, -2)]
     ang_u = np.arctan2(xy[1][:, 1] - xy[0][:, 1], xy[1][:, 0] - xy[0][:, 0])
@@ -184,7 +193,7 @@ def roads(E: gpd.GeoDataFrame, busy_e: np.ndarray, protected: np.ndarray) -> Roa
     through = np.zeros(len(protected), bool)
     through[list(busy_ang)] = True
     return Roads(busy_e=busy_e, protected=protected, eu=eu, ev=ev, elen=E.geometry.length.to_numpy(),
-                 ang_u=ang_u, ang_v=ang_v, busy_ang=busy_ang, through=through)
+                 ang_u=ang_u, ang_v=ang_v, busy_ang=busy_ang, through=through, along_busy=along_busy)
 
 
 def crosses(R: Roads, x: int, a_in: float, a_out: float) -> bool:
@@ -193,6 +202,8 @@ def crosses(R: Roads, x: int, a_in: float, a_out: float) -> bool:
     b = R.busy_ang.get(int(x))
     if b is None:
         return False
+    if R.along_busy:  # the busy edges the walk itself uses are walked along, not crossed
+        b = b[(b != a_in) & (b != a_out)]
     inside = int((((b - a_in) % TAU) < ((a_out - a_in) % TAU)).sum())
     return 0 < inside < len(b)
 
@@ -241,7 +252,7 @@ def trace(net: network.Net, R: Roads, sa: gpd.GeoDataFrame, sub: pd.DataFrame, l
         out_busy[x] = R.busy_e[k]
 
     def crossing(x: int, a_in: float) -> bool:
-        return not out_busy[x] and crosses(R, x, a_in, out_ang[x])
+        return (R.along_busy or not out_busy[x]) and crosses(R, x, a_in, out_ang[x])
 
     # Outward pass (school first): crossings and busy metres from each node to school.
     order = reach[np.argsort(D[reach])]
@@ -253,12 +264,12 @@ def trace(net: network.Net, R: Roads, sa: gpd.GeoDataFrame, sub: pd.DataFrame, l
             continue
         k = out_eid[x]
         busy = R.busy_e[k]
-        c = not busy and R.through[p] and not R.protected[p] and crossing(p, heading(k, p))
+        c = (R.along_busy or not busy) and R.through[p] and not R.protected[p] and crossing(p, heading(k, p))
         cross_to[x] = cross_to[p] + c
         busy_m[x] = busy_m[p] + (R.elen[k] if busy else 0.0)
     # The first node of each walk, reached from the address's own edge.
     first = np.zeros(len(sub), bool)
-    for i in np.flatnonzero(R.through[end] & ~entry_busy):
+    for i in np.flatnonzero(R.through[end] & (~entry_busy | R.along_busy)):
         first[i] = crossing(end[i], in_ang[i])
     n_cross = cross_to[end] + (first & ~R.protected[end])
 
@@ -273,7 +284,7 @@ def trace(net: network.Net, R: Roads, sa: gpd.GeoDataFrame, sub: pd.DataFrame, l
         k = out_eid[x]
         flow_e[k] += flow[x]
         flow[p] += flow[x]
-        if not R.busy_e[k] and R.through[p] and crossing(p, heading(k, p)):
+        if (R.along_busy or not R.busy_e[k]) and R.through[p] and crossing(p, heading(k, p)):
             cross_kids[p] += flow[x]
             touched.add(int(p))
     return n_cross, busy_m[end], touched
@@ -301,12 +312,12 @@ def load_inputs():
 
 
 def build_roads(net: network.Net, nodes: gpd.GeoDataFrame, school_time: bool = True, busy: dict | None = None,
-                speed: np.ndarray | None = None, **protection) -> Roads:
+                speed: np.ndarray | None = None, along_busy: bool = False, **protection) -> Roads:
     """speed: the edges' speeds for this school_time, if already worked out."""
     E = net.all_edges
     speed = edge_speeds(E, school_time) if speed is None else speed
     busy_e = busy_edges(E, speed, **(busy or {}))
-    return roads(E, busy_e, crossing_protection(nodes, E.geometry[busy_e], **protection))
+    return roads(E, busy_e, crossing_protection(nodes, E.geometry[busy_e], **protection), along_busy)
 
 
 def trace_all(a: gpd.GeoDataFrame, net: network.Net, R: Roads, s_att: gpd.GeoDataFrame):
@@ -356,7 +367,8 @@ def crashes_within(areas: gpd.GeoSeries, crashes: gpd.GeoDataFrame, m: float) ->
 
 def osm_evidence(points: gpd.GeoSeries, mapped: list) -> np.ndarray:
     """What mappers recorded within PROTECT_M of each point: an unmarked crossing (which
-    wins), a crossing of no stated type, or nothing. mapped: OSM crossing layers, no signals."""
+    wins), a crossing of no stated type, or nothing. mapped: OSM crossing layers on the
+    busy roads, no signals."""
     out = np.full(len(points), "nothing mapped", dtype=object)
     for kind, label in [("unknown", "crossing of unknown type mapped"), ("unmarked", "unmarked crossing mapped")]:
         for lay in mapped:
@@ -423,6 +435,9 @@ def run() -> None:
     mapped = [gpd.read_parquet(latest("osm/*/crossings.parquet")).to_crs(CRS)] + (
         [gpd.read_parquet(cw[-1]).to_crs(CRS)] if cw else [])
     mapped[0] = mapped[0][mapped[0].highway != "traffic_signals"]
+    # A kerb ramp over the side street says nothing about the busy road: keep what lies on it.
+    busy_g = E.geometry[busy_e]
+    mapped = [on_busy_road(lay, busy_g, tol) for lay, tol in zip(mapped, (NODE_ON_ROAD_M, WAY_ON_ROAD_M))]
     c["osm_evidence"] = osm_evidence(c.geometry, mapped)
     h = c.sort_values("children_est", ascending=False).reset_index(drop=True)
     h["lat"], h["lon"] = latlon(h.geometry)
@@ -461,6 +476,7 @@ VARIANTS = {
     "Auckland Transport assets protect within 50 m": {"at_m": 50},
     "tertiary roads are not arterials": {"busy": {"arterials": ARTERIAL - {"tertiary", "tertiary_link"}}},
     "any public road at 60 km/h or more is busy": {"busy": {"fast_kmh": 60}},
+    "crossing one busy road while walking along another also counts": {"along_busy": True},
 }
 
 
@@ -492,7 +508,7 @@ def figure(E, flow_e, busy_e, h, bounds) -> None:
     ax.set_axis_off()
     ax.set_title("Walks to the guaranteed school: blue quiet streets, red busy roads;\n"
                  "main urban area; black dots: the 50 busiest crossings of busy roads with no crossing mapped", fontsize=10)
-    fig.text(0.01, 0.01, "Line width: estimated children walking each segment on their shortest route. "
+    fig.text(0.01, 0.01, f"Line width: estimated children walking each segment on their shortest route ({MIN_FLOW} or more). "
              "Data: MoE, LINZ, Stats NZ, NZTA, Auckland Transport, © OpenStreetMap contributors.", fontsize=6)
     fig.savefig(OUTPUTS / "route_flows_urban.png", dpi=220, bbox_inches="tight")
     plt.close(fig)
