@@ -118,7 +118,7 @@ def figures(zones: gpd.GeoDataFrame, s: pd.DataFrame, a: pd.DataFrame) -> None:
     z = z[z.ranked.fillna(False)]
     for col, title, fname in [
         ("kids_share_<=1.3 km", "Share of children within 1.3 km walk of their guaranteed school", "map_within_1300m.png"),
-        ("kids_share_2.3-3.2 km", "Share of children 2.3-3.2 km away: too far to walk, too close for a school bus",
+        ("kids_share_2.3-3.2 km", "Share of children 2.3-3.2 km away: walking rare, under the 3.2 km transport distance",
          "map_squeeze_band.png"),
         ("kids_share_nearest_other zone", "Share of children whose nearest school is another school's zone",
          "map_nearest_other_zone.png"),

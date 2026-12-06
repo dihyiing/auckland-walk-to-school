@@ -4,5 +4,9 @@
   "protection radius 50 m (OSM crossings)": 0.061,
   "crossings of no stated type count as protection": 0.062,
   "a marked crossing on any road nearby counts": 0.063,
-  "variable school zones at their permanent limit": 0.077
+  "variable school zones at their permanent limit": 0.077,
+  "Auckland Transport assets protect within 50 m": 0.065,
+  "tertiary roads are not arterials": 0.027,
+  "any public road at 60 km/h or more is busy": 0.067,
+  "crossing one busy road while walking along another also counts": 0.084
 }

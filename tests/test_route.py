@@ -17,7 +17,7 @@ from schoolwalk.paths import CRS
 ENDS = {1: (-100, 0), 2: (100, 0), 3: (0, 100), 4: (0, -100)}
 
 
-def crossroads(busy_arms, protected=False):
+def crossroads(busy_arms, protected=False, along_busy=False):
     e = gpd.GeoDataFrame(
         {"u": [0] * 4 + [4], "v": [*ENDS, 5], "a": [0] * 4 + [4], "b": [*ENDS, 5]},
         geometry=[LineString([(0, 0), xy]) for xy in ENDS.values()] + [LineString([(0, -100), (0, -200)])], crs=CRS)
@@ -27,7 +27,7 @@ def crossroads(busy_arms, protected=False):
     busy = np.array([v in busy_arms for v in ENDS] + [False])
     prot = np.zeros(6, bool)
     prot[0] = protected
-    return net, route.roads(e, busy, prot)
+    return net, route.roads(e, busy, prot, along_busy)
 
 
 def walk(net, R, home, school=(5, 80)):
@@ -81,3 +81,17 @@ def test_busy_metres_are_those_walked_along_busy_tree_edges():
     net, R = crossroads({3, 4})  # the child's street and the school's are the busy road
     n_cross, busy_m, _ = walk(net, R, (5, -180))
     assert n_cross == 0 and np.isclose(busy_m, 100)
+
+
+def test_crossing_one_busy_road_while_on_another_counts_only_in_the_variant():
+    # Both roads are busy: the child walks north along one and over the other at the centre.
+    net, R = crossroads({1, 2, 3, 4})
+    assert walk(net, R, (5, -180))[0] == 0
+    net, R = crossroads({1, 2, 3, 4}, along_busy=True)
+    assert walk(net, R, (5, -180))[0] == 1
+    # Turning from one busy road into another crosses neither of them in full...
+    assert walk(net, R, (-80, 5))[0] == 0
+    # ...and the variant changes nothing where the walk is on quiet streets.
+    net, R = crossroads({1, 2}, along_busy=True)
+    assert walk(net, R, (5, -80)) == (1, 0.0, 2.0)
+    assert walk(net, R, (-80, 5))[0] == 0
