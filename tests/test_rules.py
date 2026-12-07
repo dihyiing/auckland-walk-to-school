@@ -84,6 +84,16 @@ def test_edge_speeds(raw):
     assert route.edge_speeds(e, school_time=False)[1] == 60
 
 
+@pytest.mark.parametrize("order", [[0, 1], [1, 0]])
+def test_edge_inside_two_zones_takes_the_lower_limit(raw, order):
+    # A school zone drawn over the street's own zone: both cover the whole edge. The lower
+    # limit counts, whichever zone the register lists first.
+    rows = [speed_zone(box(0, -5, 100, 5), 50), speed_zone(box(-20, -8, 120, 8), 30)]
+    put(raw, f"nzta_nslr/{FETCHED}/speed_zones_aoi.parquet", gpd.GeoDataFrame([rows[i] for i in order], crs=CRS))
+    e = gpd.GeoDataFrame({"maxspeed": [None]}, crs=CRS, geometry=[LineString([(10, 0), (90, 0)])])
+    assert route.edge_speeds(e).tolist() == [30]
+
+
 def crossing_rows(rows):
     return gpd.GeoDataFrame(rows, columns=["highway", "crossing", "geometry"], crs=CRS)
 
@@ -156,4 +166,5 @@ def test_web_export_lets_out_only_listed_fields(tmp_path, monkeypatch):
     z = json.loads((tmp_path / "zones.geojson").read_text())["features"][0]["properties"]
     c = json.loads((tmp_path / "crossings.geojson").read_text())["features"][0]["properties"]
     assert set(z) == set(webmap.ZONE_FIELDS.values())
-    assert set(c) == {"rank", "kids", "road", "schools", "crashes", "evidence"}
+    assert set(c) == {"rank", "kids", "road", "schools", "crashes", "evidence", "aerial"}
+    assert c["aerial"] is None   # no aerial check table beside it: nothing is said

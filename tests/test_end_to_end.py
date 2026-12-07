@@ -51,7 +51,8 @@ def town(tmp_path, monkeypatch):
                      crs=CRS).to_file(interim / "zones.gpkg")
     gpd.GeoDataFrame(
         {"School_Id": list(SCHOOLS), "Org_Name": [n for n, _, _ in SCHOOLS.values()],
-         "zoned": [z for _, _, z in SCHOOLS.values()]},
+         "zoned": [z for _, _, z in SCHOOLS.values()],
+         "in_mvp": [z for _, _, z in SCHOOLS.values()]},
         geometry=[Point(x, 10) for _, x, _ in SCHOOLS.values()], crs=CRS).to_file(interim / "schools.gpkg")
     a = gpd.GeoDataFrame(
         {"address_id": [*ADDRESSES, 99], "address_lifecycle": ["Current"] * len(ADDRESSES) + ["Retired"]},

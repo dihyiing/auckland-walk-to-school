@@ -70,6 +70,13 @@ def nearest_kinds(address_id, zone_id, nearest_id, zoned_ids) -> np.ndarray:
         ["zoned school", "overlapping zone", "open"], default="other zone")
 
 
+def zoned_school_ids(schools: pd.DataFrame) -> set:
+    """Schools (index: school number) that have a home zone: those with an enrolment scheme
+    in the Schools Directory, and any school whose zone this project loads (Nga Iwi School
+    has a zone in the Ministry's file but no scheme in the directory)."""
+    return set(schools.index[schools.zoned | schools.in_mvp])
+
+
 def run() -> None:
     zones = gpd.read_file(INTERIM / "zones.gpkg")
     schools = gpd.read_file(INTERIM / "schools.gpkg")
@@ -126,7 +133,7 @@ def run() -> None:
         if k % 50 == 0:
             print(f"  zoned distances: {k}/{len(zones)} schools")
 
-    zoned_ids = set(sid.index[sid.zoned])
+    zoned_ids = zoned_school_ids(sid)
     a["nearest_kind"] = nearest_kinds(a.address_id, a.SchoolID, a.nearest_id, zoned_ids)
     a["d_straight"] = a.geometry.distance(gpd.GeoSeries(sid.geometry.reindex(a.SchoolID).to_numpy(), crs=CRS, index=a.index))
     a["band"] = band(a.d_zoned.to_numpy())

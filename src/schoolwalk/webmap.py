@@ -96,6 +96,12 @@ def zones() -> int:
 
 def crossings() -> int:
     c = pd.read_csv(OUTPUTS / "route_unprotected_crossings.csv")
+    # What the desk check from the air found, for the points it covers (matched by position).
+    check = OUTPUTS / "route_hotspot_aerial_check.csv"
+    seen = {}
+    if check.exists():
+        a = pd.read_csv(check)
+        seen = dict(zip(zip(a.lat.round(ROUND), a.lon.round(ROUND)), a.aerial_verdict))
     feats = []
     for rank, row in enumerate(c.itertuples(index=False), start=1):
         feats.append({
@@ -107,6 +113,7 @@ def crossings() -> int:
                 "schools": clean(row.schools),
                 "crashes": int(row.ped_cycle_crashes_30m),
                 "evidence": clean(getattr(row, "osm_evidence", None)),
+                "aerial": seen.get((round(row.lat, ROUND), round(row.lon, ROUND))),
             },
             "geometry": {"type": "Point", "coordinates": [round(row.lon, ROUND), round(row.lat, ROUND)]},
         })

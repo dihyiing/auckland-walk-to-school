@@ -17,9 +17,9 @@
   },
   "children_share_nearest": {
     "zoned school": 0.843,
-    "open": 0.029,
-    "other zone": 0.128
+    "open": 0.028,
+    "other zone": 0.129
   },
   "children_share_near_boundary": 0.057,
-  "extra_walk_m_when_nearest_is_other_zone_median": 268
+  "extra_walk_m_when_nearest_is_other_zone_median": 267
 }

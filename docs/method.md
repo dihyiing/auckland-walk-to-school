@@ -13,7 +13,8 @@ pooled five studies of 2,844 children and young people aged 6-19 in four cities 
 the study's quartiles, not thresholds it tested); the third is the Ministry of Education's
 [distance rule for school transport assistance](https://www.education.govt.nz/parents-and-caregivers/schools-year-0-13/available-assistance/school-transport-assistance):
 
-- up to 1.3 km: walking or cycling to school is most likely;
+- up to 1.3 km: walking or cycling to school is most likely (the study's "active travel"
+  also takes in scooters and skateboards);
 - 1.3 to 2.3 km: the odds of walking or cycling are about a third of those under 1.3 km
   (odds ratio 0.29 in the final model, Ikeda et al. Table 4);
 - 2.3 to 3.2 km: the odds are near zero (0.07 for their 2.3-4.2 km quartile), but the
@@ -33,7 +34,8 @@ guaranteed school counts. Four of the 286 zones need a note:
   that day (the Ministry's file holds only the newest version of a zone, so the one in
   force today is not in it).
 - Nga Iwi School has a zone in the file (in effect since April 2023) but no enrolment
-  scheme in the Schools Directory of 3 December 2026; it is kept as a zone.
+  scheme in the Schools Directory of 3 December 2026; it is kept as a zone, and counts as
+  a zoned school in the nearest-school comparison too.
 - Richmond Road School is listed in the Ministry's release notes as a zone now given by
   written description only, so its polygon may be out of date.
 
@@ -68,7 +70,9 @@ A **busy road** is an arterial (OSM trunk to tertiary) with a school-time speed 
 50 km/h or more, or any other public road at 70 km/h or more. Speeds come from the NZTA
 National Speed Limit Register at its lowest current value, so variable school-zone limits
 count at their low setting; the register covers 74% of street segments and OSM `maxspeed`
-is used elsewhere.
+is used elsewhere. Where two zones of the register cover a segment's midpoint, the one
+covering more of the segment counts; where they cover it equally (a school zone drawn over
+the street's own zone), the lower limit counts.
 
 A walk **crosses** a busy road where it passes through a junction on quiet streets or
 paths with the busy road running through between them. Passing the end of a busy road, or
@@ -81,16 +85,17 @@ The crossing is **unprotected** unless one of these is mapped close by:
 - from Auckland Transport's road asset register, a school patrol or kea crossing sign or
   a signal-controlled intersection or crossing (within 30 m).
 
-A crossing mapped as unmarked, with no type, or only as a refuge island is not protection,
-unless its `crossing_ref` (e.g. zebra) or `crossing:markings` tag says it is marked.
+A crossing mapped as unmarked or informal is not protection. Nor is one with no type, or
+mapped only as a refuge island, unless its `crossing_ref` (e.g. zebra) or
+`crossing:markings` tag says it is marked.
 
 The count leaves out crossings the street-centreline network cannot see: a child who
 walks along a busy road and has to change sides, roundabouts, the mouth of a busy road
 that ends, and a mid-block crossing that is not on the mapped path network. It also
 leaves out, by rule, a child who arrives or leaves along one busy road and crosses another
-at that junction; counting those gives 8.4% (last row of the table below).
+at that junction; counting those gives 8.3% (last row of the table below).
 
-The 64% figure (children who cross unprotected or walk the full length of at least one
+The 63% figure (children who cross unprotected or walk the full length of at least one
 busy-road segment) leaves out children whose only contact with a busy road is a protected
 crossing or the segment their home or school stands on.
 
@@ -100,16 +105,16 @@ Changing one rule at a time (`outputs/route_sensitivity.json`):
 
 | Rule changed | Share of children |
 |---|---|
-| As published | 6.8% |
-| An OpenStreetMap crossing protects within 30 m, not 20 m | 6.6% |
+| As published | 6.7% |
+| An OpenStreetMap crossing protects within 30 m, not 20 m | 6.5% |
 | ... within 50 m | 6.1% |
-| A crossing mapped with no type counts as protection | 6.2% |
-| A marked crossing on any nearby road counts, not only on a busy road | 6.3% |
+| A crossing mapped with no type counts as protection | 6.1% |
+| A marked crossing on any nearby road counts, not only on a busy road | 6.2% |
 | Variable school-zone limits count at their permanent value, not the low one | 7.7% |
 | An Auckland Transport asset protects within 50 m, not 30 m | 6.5% |
 | Tertiary roads are not arterials | 2.7% |
 | Any public road at 60 km/h or more is busy, not 70 | 6.7% |
-| Crossing one busy road while walking along another also counts | 8.4% |
+| Crossing one busy road while walking along another also counts | 8.3% |
 
 Lowering the speed for a non-arterial road to count as busy can lower the share: a street
 that becomes busy is then walked along rather than crossed. The crossing geometry and the
@@ -117,7 +122,9 @@ shortest-walk assumption are not varied.
 
 ## Hotspots
 
-Graph nodes within 30 m of each other count as one crossing point. 159 points lie on the
+Graph nodes count as one crossing point when each lies within 30 m of another of them (so
+a chain of nodes can be longer than 30 m); the point carries the largest node count, not
+the sum. 155 points lie on the
 shortest walk of 20 or more children (`outputs/route_overview.json`); the 200 busiest are
 in `outputs/route_unprotected_crossings.csv`. Its `osm_evidence` column records what
 OpenStreetMap has on the busy road at each: at 141 of the 200 an **unmarked** crossing, at
@@ -135,21 +142,21 @@ aerial imagery (about 7 cm), within the same 30 m radius
 
 | What the imagery shows | Points | Children (est.) |
 |---|---|---|
-| No crossing provision on the busy road | 25 | 3,400 |
-| A pedestrian refuge or splitter island only | 11 | 1,300 |
+| No crossing provision on the busy road | 21 | 2,900 |
+| A pedestrian refuge or splitter island only | 16 | 1,900 |
 | A raised table without zebra stripes | 2 | 160 |
 | A zebra crossing | 1 | 150 |
-| A signalised pedestrian crossing | 1 | 70 |
 
 - The zebra (Tripoli Road, Tāmaki School) is in OpenStreetMap as a marked crossing 27 m
   from where the shortest walk crosses, just beyond the 20 m within which a crossing
   counts as protecting a point.
 - The two raised tables are mapped as unmarked crossings; neither has an Auckland
   Transport school patrol or kea crossing sign within 30 m.
-- The signalised crossing (Ellerton Road, Maungawhau School) is at the edge of the radius
-  (stop line about 24 m away, crossing lines about 30 m); neither OpenStreetMap nor the
-  Auckland Transport assets place it close enough to count.
-- At two more points a zebra or signals lies 40-47 m away, outside the radius: on the
+- At five points (Goldfinch Rise, The Avenue, Picasso Drive, Luanda Drive, Ellerton Road)
+  the busy road crossed is the arm of a junction with a wider road, and the verdict is for
+  that arm: each has a splitter or median island at its mouth. At Ellerton Road a
+  signalised crossing lies about 30 m away, but over the wider road, not over the arm.
+- At two more points a zebra lies 40-47 m away, outside the radius: on the
   ground some children may walk the extra distance to use it, which the shortest-walk
   model does not assume.
 - A refuge lets a child cross one direction of traffic at a time but gives no priority
@@ -165,4 +172,6 @@ The public services serve current data (addresses weekly, the Schools Directory 
 OpenStreetMap continuously), so a rebuild will give slightly different numbers. Even from
 the same input files the route tables can differ slightly between machines: one rerun
 moved 9 of about 11,400 children and one crossing point, with the shares unchanged. The
-cause was not traced; walks that tie in length are the likely one.
+cause was not traced. Two ties that the sort algorithm used to settle now follow a rule
+(speed zones that cover a segment equally, and hotspots with equal counts); an address
+equally near two streets at a junction was tested and does not change the tables.

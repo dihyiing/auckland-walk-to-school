@@ -23,7 +23,7 @@ const METRICS = {
   },
   cross: {
     label: "Route crosses a busy road unprotected",
-    note: "Children whose shortest walk crosses a busy road at least once where no marked crossing, signals or school patrol is mapped (OpenStreetMap, Auckland Transport). Where zones overlap, each child counts in the zone of the nearer school.",
+    note: "Children whose shortest walk crosses a busy road at least once where no marked crossing, signals or school patrol is mapped (OpenStreetMap, Auckland Transport). A busy road is an arterial, tertiary roads included, at 50 km/h or more, or any other public road at 70 km/h or more. Where zones overlap, each child counts in the zone of the nearer school.",
     breaks: [0.02, 0.1, 0.25, 0.5], colors: ORANGES,
   },
 };
@@ -69,12 +69,23 @@ function zoneHtml(p) {
     .map(([a, b]) => `<tr><td>${a}</td><td>${b}</td></tr>`).join("")}</table>${caveat}</div>`;
 }
 
+// What the desk check from the air found (top 40 points only).
+const AERIAL = {
+  none: "no crossing provision on the busy road",
+  refuge: "a pedestrian refuge or splitter island only",
+  raised_table: "a raised table without zebra stripes",
+  zebra: "a zebra crossing nearby, beyond the 20 m within which a mapped crossing counts",
+  signals: "a signalised crossing nearby, beyond the distance within which one counts",
+};
+
 function crossingHtml(p) {
+  const air = AERIAL[p.aerial] ? `
+    <tr><td>Seen from the air (2024-25 imagery)</td><td>${AERIAL[p.aerial]}</td></tr>` : "";
   return `<div class="pop"><h3>${esc(p.road)}</h3><table>
     <tr><td>School zone(s)</td><td>${esc(p.schools)}</td></tr>
     <tr><td>Children whose walk crosses here</td><td>${num(p.kids)}</td></tr>
     <tr><td>Pedestrian/cyclist crashes within 30 m</td><td>${num(p.crashes)}</td></tr>
-    <tr><td>On the map</td><td>${p.evidence === "unmarked crossing mapped" ? "an unmarked crossing of the busy road (no zebra, signals or patrol)" : p.evidence === "crossing of unknown type mapped" ? "a crossing of unknown type" : "no crossing mapped on the busy road"}</td></tr>
+    <tr><td>On the map</td><td>${p.evidence === "unmarked crossing mapped" ? "an unmarked crossing of the busy road (no zebra, signals or patrol)" : p.evidence === "crossing of unknown type mapped" ? "a crossing of unknown type" : "no crossing mapped on the busy road within 20 m"}</td></tr>${air}
   </table><p class="caveat">From OpenStreetMap and Auckland Transport records; a crossing may still exist on the street.</p></div>`;
 }
 

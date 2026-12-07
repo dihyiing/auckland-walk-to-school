@@ -4,7 +4,8 @@
 
 A home zone gives every child who lives inside it the right to enrol at that school
 (Education and Training Act 2020, section 74(1)); a child living outside it gets in only
-by ballot or direction (section 74(2)).
+if offered a place under the school's scheme, usually by ballot, or by direction
+(section 74(2)).
 This project asks what that right means on foot: how far the walk really is along
 streets and paths, whether the guaranteed school is the nearest one, and where the
 route to it is hard to walk.
@@ -44,8 +45,8 @@ December 2026. The rules and caveats behind every figure are in
 
 - For 13% of children the nearest state school by walking is a school whose zone does not
   cover their home, reachable only by out-of-zone ballot; for those addresses the
-  guaranteed school is a median 268 m further. A further 3% live nearest to a school with
-  no zone; 11 of those 25 schools teach in te reo Māori and have their own entry criteria.
+  guaranteed school is a median 267 m further. A further 3% live nearest to a school with
+  no zone; 11 of those 24 schools teach in te reo Māori and have their own entry criteria.
 - The "squeeze band" (2.3-3.2 km) concentrates in a few zones, e.g. Henderson Valley
   (57% of children), Alfriston (45%), Albany, Botany Downs and St Thomas (about 30% each).
 - Within the main urban area, more deprived zones have **more** children within 1.3 km
@@ -64,26 +65,29 @@ a marked crossing or traffic signals (OpenStreetMap, within 20 m) or an Auckland
 Transport school patrol sign, kea crossing sign or signal-controlled intersection (within
 30 m) is mapped close by.
 
-- About **6.8% of children** (roughly 11,400) cross at least one busy road without such a
-  crossing on the shortest walk to their guaranteed school. 64% either do that or walk
+- About **6.7% of children** (roughly 11,300) cross at least one busy road without such a
+  crossing on the shortest walk to their guaranteed school. 63% either do that or walk
   the full length of at least one busy-road segment.
 - The share **falls** with deprivation: 8-9% in NZDep 1-4 areas, 4% in NZDep 9-10.
 - By zone the share is highest at Vauxhall, Whangaparaoa and Clayton Park (about half
   of the children), then Tāmaki and Huapai District (about 45%).
-- 159 unprotected crossing points lie on the shortest walk of 20 or more children, e.g.
+- 155 unprotected crossing points lie on the shortest walk of 20 or more children, e.g.
   Dairy Flat Highway at Albany School, Sunnyside Road at Sunnyvale School and Captain
   Springs Road at Te Papapa School. Of the 200 busiest, 48 had a pedestrian or cyclist
   crash within 30 m since 2016 (Asquith Avenue at Gladstone School and Hart Road at
   Hauraki School: 5 each).
-- **Seen from the air**, 25 of the 40 busiest points have no crossing provision on the
-  busy road, 11 a refuge or splitter island only, 2 a raised table without zebra
-  stripes, 1 a zebra 27 m away (a mapped crossing protects
-  within 20 m) and 1 a signalised crossing at the edge of the 30 m radius.
+- **Seen from the air**, 21 of the 40 busiest points have no crossing provision on the
+  busy road, 16 a refuge or splitter island only, 2 a raised table without zebra
+  stripes and 1 a zebra 27 m away (a mapped crossing protects within 20 m).
 
-The 6.8% is a count under one set of rules, not a measurement. Changing one rule at a
-time moves it between 6.1% and 8.4% for every rule except one: if tertiary roads do not
+The 6.7% is a count under one set of rules, not a measurement. Changing one rule at a
+time moves it between 6.1% and 8.3% for every rule except one: if tertiary roads do not
 count as arterials, it falls to 2.7%. The headline therefore rests mostly on treating
-tertiary roads at 50 km/h or more as busy. "Unprotected" means no marked crossing is
+tertiary roads at 50 km/h or more as busy. These variants change the rules, not what the
+street-centreline network can see: a child who walks along a busy road and has to change
+sides, or whose home stands on one, is not seen crossing it
+([docs/method.md](docs/method.md)), so the count misses some crossings as well as some
+protection. "Unprotected" means no marked crossing is
 mapped: the aerial check is not a site visit, and each hotspot needs checking on the
 ground.
 

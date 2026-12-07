@@ -91,12 +91,17 @@ def edge_speeds(e: gpd.GeoDataFrame, school_time: bool = True) -> np.ndarray:
     j = gpd.sjoin(mid, z[["school_time_kmh", "geometry"]], predicate="within", how="left")
     nslr = j.groupby(level=0).school_time_kmh.min()
     # Zone polygons overlap near junctions. Where the zones at an edge's midpoint
-    # disagree, the edge takes the zone that covers most of its length.
+    # disagree, the edge takes the zone that covers most of its length. Most such edges
+    # lie wholly inside both zones (a school zone drawn over the street's own zone): the
+    # covers are then equal, and the lower limit counts. Covers are compared to the
+    # millimetre, so that rounding in the geometry cannot decide which zone wins.
     amb = j[j.index.isin(nslr.index[j.groupby(level=0).school_time_kmh.nunique() > 1])]
     if len(amb):
         cover = gpd.GeoSeries(e.geometry.loc[amb.index].to_numpy()).intersection(
             gpd.GeoSeries(z.geometry.to_numpy()[amb.index_right.astype(int).to_numpy()]).make_valid()).length.to_numpy()
-        best = amb.assign(cover=cover).sort_values("cover").groupby(level=0).school_time_kmh.last()
+        best = (amb.assign(cover=cover.round(3))
+                .sort_values(["cover", "school_time_kmh"], ascending=[True, False], kind="stable")
+                .groupby(level=0).school_time_kmh.last())
         nslr.loc[best.index] = best
     nslr = nslr.reindex(e.index)
     speed = nslr.fillna(e.maxspeed.map(kmh)).fillna(50.0).to_numpy()
@@ -439,7 +444,8 @@ def run() -> None:
     busy_g = E.geometry[busy_e]
     mapped = [on_busy_road(lay, busy_g, tol) for lay, tol in zip(mapped, (NODE_ON_ROAD_M, WAY_ON_ROAD_M))]
     c["osm_evidence"] = osm_evidence(c.geometry, mapped)
-    h = c.sort_values("children_est", ascending=False).reset_index(drop=True)
+    # Ties go to the lower node number, so the list does not depend on the sort algorithm.
+    h = c.sort_values(["children_est", "top_node"], ascending=[False, True], kind="stable").reset_index(drop=True)
     h["lat"], h["lon"] = latlon(h.geometry)
     # Round the children only: a blanket round() would cut lat and lon to one decimal.
     h.drop(columns=["geometry", "top_node"]).head(200).round({"children_est": 1}).to_csv(OUTPUTS / "route_unprotected_crossings.csv", index=False)

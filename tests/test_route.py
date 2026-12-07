@@ -95,3 +95,24 @@ def test_crossing_one_busy_road_while_on_another_counts_only_in_the_variant():
     net, R = crossroads({1, 2}, along_busy=True)
     assert walk(net, R, (5, -80)) == (1, 0.0, 2.0)
     assert walk(net, R, (-80, 5))[0] == 0
+
+
+def test_changing_sides_along_a_busy_road_is_not_seen():
+    """A known limit, stated in docs/method.md: side streets that meet a busy road 50 m
+    apart on opposite sides. The child walks along the busy road between them and must
+    cross it somewhere, but no crossing is counted, in the published rule or the variant."""
+    lines = [(0, 1, [(-100, 0), (0, 0)]), (1, 2, [(0, 0), (50, 0)]), (2, 3, [(50, 0), (150, 0)]),
+             (1, 4, [(0, 0), (0, -100)]), (2, 5, [(50, 0), (50, 100)])]
+    e = gpd.GeoDataFrame({"u": [x[0] for x in lines], "v": [x[1] for x in lines], "a": [x[0] for x in lines],
+                          "b": [x[1] for x in lines]}, geometry=[LineString(x[2]) for x in lines], crs=CRS)
+    m = sp.coo_matrix((e.geometry.length, (e.u, e.v)), shape=(6, 6))
+    net = network.Net(graph=(m + m.T).tocsr(), edges=e.reset_index(names="eid"), n_real=6, all_edges=e,
+                      pair_eid={(a, b): i for i, (a, b) in enumerate(zip(e.a, e.b))})
+    busy = np.array([True, True, True, False, False])
+    for along in (False, True):
+        R = route.roads(e, busy, np.zeros(6, bool), along)
+        sa = network.attach(net, gpd.GeoSeries([Point(53, 80)], crs=CRS))
+        sub = pd.DataFrame(network.attach(net, gpd.GeoSeries([Point(3, -80)], crs=CRS)).drop(columns="geometry"))
+        sub["w_kids"] = 1.0
+        n_cross, busy_m, _ = route.trace(net, R, sa, sub, 1e6, np.zeros(5), np.zeros(6))
+        assert int(n_cross[0]) == 0 and np.isclose(busy_m[0], 50)

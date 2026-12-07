@@ -9,7 +9,7 @@ import pytest
 from shapely.geometry import LineString, Point, box
 
 from schoolwalk import network, route
-from schoolwalk.distances import nearest_kinds
+from schoolwalk.distances import nearest_kinds, zoned_school_ids
 from schoolwalk.paths import CRS
 from schoolwalk.summary import spread
 from schoolwalk.zones import one_zone_per_school
@@ -151,3 +151,25 @@ def test_cluster_of_a_single_point():
 def test_tied_crossing_nodes_report_the_lower_node():
     c = route.cluster(hot([(9, 30.0, "A Road", {1}, (0, 0)), (4, 30.0, "A Road", {1}, (0, 10))]))
     assert c.top_node.tolist() == [4]
+
+
+def test_a_school_kept_as_a_zone_is_zoned_in_the_nearest_school_comparison():
+    # School 3 has a zone in the Ministry's file but no scheme in the directory.
+    s = pd.DataFrame({"zoned": [True, False, False], "in_mvp": [True, False, True]}, index=[1, 2, 3])
+    ids = zoned_school_ids(s)
+    assert ids == {1, 3}
+    kinds = nearest_kinds(address_id=[7, 8], zone_id=[1, 1], nearest_id=[3, 2], zoned_ids=ids)
+    assert kinds.tolist() == ["other zone", "open"]
+
+
+def test_published_tables_can_be_read_back():
+    """Every row of every published table has the header's number of fields."""
+    import csv
+
+    from schoolwalk.paths import OUTPUTS
+
+    for f in sorted(OUTPUTS.glob("*.csv")):
+        with open(f, newline="") as fh:
+            rows = list(csv.reader(fh))
+        assert {len(r) for r in rows} == {len(rows[0])}, f.name
+        assert len(pd.read_csv(f)) == len(rows) - 1, f.name

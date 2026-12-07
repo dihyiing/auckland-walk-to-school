@@ -2,13 +2,13 @@ SchoolID,Org_Name,children_est,kids_share_unprotected_busy_crossing,kids_share_a
 565,Stonefields School,761.207,0.08,0.69,25.127,3.263
 570,Mission Heights Primary School,919.119,0.008,0.575,208.631,3.558
 588,Hingaia Peninsula School,636.198,0.001,0.999,644.738,2.617
-593,Te Uho O Te Nikau Primary School,672.209,0.0,0.909,776.265,4.108
+593,Te Uho O Te Nikau Primary School,672.209,0.0,0.909,743.719,4.108
 594,Te Kura Rau Iti,148.046,0.0,0.183,0.0,3.771
 595,Kauri Flats School,325.069,0.0,0.114,0.0,4.702
 625,Tamaoho School,655.921,0.062,0.595,170.305,5.867
 688,Ormiston Primary School,1100.16,0.0,0.652,68.115,4.644
 723,Te Pae School (Proposed opening date: 2027-01-01),182.203,0.32,1.0,1327.223,4.838
-725,Scott Point School,550.79,0.0,0.928,58.602,2.326
+725,Scott Point School,550.79,0.0,0.617,0.0,2.326
 748,Ngākōroa School,155.313,0.146,0.638,0.0,5.905
 764,Ahutoetoe School,311.936,0.325,0.604,0.0,1.379
 767,Nukumea Primary School - Te Kura Tuatahi O Nukumea,172.731,0.019,0.927,243.586,1.824
@@ -22,7 +22,7 @@ SchoolID,Org_Name,children_est,kids_share_unprotected_busy_crossing,kids_share_a
 1204,Anchorage Park School,225.523,0.0,0.32,0.0,7.155
 1206,Arahoe School,577.017,0.015,0.288,0.0,5.881
 1208,Ardmore School,99.282,0.009,0.924,2147.758,3.989
-1213,Avondale Primary School (Auckland),897.529,0.055,0.882,102.354,6.861
+1213,Avondale Primary School (Auckland),897.529,0.055,0.849,102.354,6.861
 1216,Bailey Road School,456.015,0.112,0.633,2.924,7.707
 1218,Bairds Mainfreight Primary School,395.306,0.0,0.211,0.0,9.877
 1219,Balmoral School (Auckland),638.637,0.039,0.506,31.511,3.937
@@ -54,7 +54,7 @@ SchoolID,Org_Name,children_est,kids_share_unprotected_busy_crossing,kids_share_a
 1252,Coatesville School,246.552,0.01,0.885,2586.952,2.405
 1253,Cockle Bay School,681.488,0.0,0.726,530.14,2.391
 1254,Colwill School Massey,545.806,0.027,0.635,16.024,7.188
-1255,Conifer Grove School,615.6,0.037,0.961,769.916,5.388
+1255,Conifer Grove School,615.6,0.037,0.952,739.723,5.388
 1256,Cornwall Park District School,531.349,0.055,0.623,43.038,4.096
 1257,Cosgrove School,1318.836,0.0,0.872,338.153,7.856
 1258,Dairy Flat School,568.424,0.0,0.973,5363.846,4.069
@@ -75,7 +75,7 @@ SchoolID,Org_Name,children_est,kids_share_unprotected_busy_crossing,kids_share_a
 1276,Flanshaw Road School,443.109,0.0,0.216,0.0,6.862
 1277,Flat Bush School,547.405,0.0,0.24,0.0,9.934
 1278,Forrest Hill School,827.09,0.022,0.781,240.373,4.699
-1279,Freemans Bay School,749.934,0.014,0.389,0.0,6.82
+1279,Freemans Bay School,749.934,0.014,0.128,0.0,6.82
 1280,Freyberg Community School,436.586,0.0,0.11,0.0,7.066
 1281,Fruitvale Road School,639.383,0.0,0.334,0.0,6.843
 1282,Gladstone School (Auckland),1022.664,0.053,0.411,0.0,5.207
@@ -87,19 +87,19 @@ SchoolID,Org_Name,children_est,kids_share_unprotected_busy_crossing,kids_share_a
 1291,Glenbrae Primary School,466.878,0.156,0.438,0.0,7.571
 1292,Glenbrook School,236.626,0.003,0.988,6754.143,4.025
 1293,Glendene School,524.63,0.309,0.605,0.0,7.428
-1294,Glendowie School,606.191,0.0,0.55,18.173,2.558
+1294,Glendowie School,606.191,0.0,0.381,0.0,2.558
 1296,Glenfield Primary School,515.95,0.019,0.776,100.438,5.87
 1298,Green Bay Primary School,719.806,0.01,0.167,0.0,4.471
 1299,Greenhithe School,650.417,0.019,0.408,0.0,1.67
 1301,Grey Lynn School,415.747,0.127,0.783,75.415,4.762
-1302,Halsey Drive School,429.909,0.281,0.616,7.867,4.443
+1302,Halsey Drive School,429.909,0.281,0.591,0.0,4.443
 1304,Hauraki School,576.756,0.307,0.541,0.0,3.368
 1305,Hay Park School,531.132,0.137,0.751,80.009,7.043
 1306,Helensville School,508.108,0.0,0.704,398.061,4.841
 1308,Henderson North School,482.213,0.004,0.366,0.0,8.541
-1309,Te Kura o Te Kōpua Henderson Primary School,458.621,0.046,0.491,9.018,8.288
+1309,Te Kura o Te Kōpua Henderson Primary School,458.621,0.046,0.344,0.0,8.288
 1310,Henderson South School,519.608,0.059,0.63,32.467,8.779
-1311,Henderson Valley School,508.752,0.306,0.803,1657.067,7.176
+1311,Henderson Valley School,508.752,0.306,0.732,1657.067,7.176
 1312,Hillpark School,598.717,0.054,0.998,218.044,6.489
 1313,Hillsborough School,561.235,0.001,0.271,0.0,4.346
 1314,Hobsonville School,473.581,0.098,0.579,0.0,3.503
@@ -132,10 +132,10 @@ SchoolID,Org_Name,children_est,kids_share_unprotected_busy_crossing,kids_share_a
 1356,Manurewa West School,761.351,0.0,0.738,237.223,9.46
 1357,Maraetai Beach School,280.002,0.251,0.778,384.567,2.343
 1361,Marlborough School,454.589,0.009,0.333,0.0,5.98
-1362,Marshall Laing School,588.898,0.113,0.346,0.0,6.378
+1362,Marshall Laing School,588.898,0.046,0.254,0.0,6.378
 1363,Massey Primary School,468.437,0.006,0.901,45.114,7.836
 1364,Matakana School,306.593,0.0,0.982,6666.715,2.855
-1365,Matipo Road School,574.854,0.003,0.737,18.841,5.967
+1365,Matipo Road School,574.854,0.003,0.489,18.841,5.967
 1366,Mauku School,65.581,0.0,0.803,829.989,2.361
 1367,Maungawhau School,593.695,0.2,0.405,0.0,3.233
 1368,May Road School,716.695,0.0,0.38,0.0,8.035
@@ -143,22 +143,22 @@ SchoolID,Org_Name,children_est,kids_share_unprotected_busy_crossing,kids_share_a
 1371,Mellons Bay School,545.286,0.0,0.48,0.0,2.169
 1375,Milford School (Auckland),494.287,0.005,0.853,611.288,3.876
 1378,Mt Eden Normal School,665.055,0.033,0.655,103.938,4.43
-1380,Mountain View School,500.135,0.0,0.462,16.937,8.974
-1381,Mt Albert School,773.139,0.241,0.737,145.468,4.958
-1384,Mt Roskill Primary School,403.231,0.042,0.824,76.635,7.887
+1380,Mountain View School,500.135,0.0,0.255,0.0,8.974
+1381,Mt Albert School,773.139,0.208,0.694,82.147,4.958
+1384,Mt Roskill Primary School,403.231,0.042,0.545,0.0,7.887
 1387,Murrays Bay School,894.638,0.0,0.832,212.065,3.203
 1388,Macleans Primary School,848.527,0.0,0.576,113.129,5.548
 1389,New Lynn School,583.899,0.374,0.821,144.809,7.673
 1390,New Windsor School,671.424,0.0,0.353,0.0,6.59
-1391,Newmarket School,648.072,0.032,0.941,228.476,5.703
+1391,Newmarket School,648.072,0.002,0.927,218.209,5.703
 1392,Te Uru Karaka Newton Central School,359.996,0.201,0.435,0.0,4.876
 1393,Nga Iwi School,418.663,0.038,0.744,180.994,9.864
 1395,Northcote School (Auckland),644.28,0.023,0.709,200.859,2.998
-1399,Onehunga Primary School,768.145,0.243,0.878,83.092,6.03
+1399,Onehunga Primary School,768.145,0.243,0.823,79.991,6.03
 1400,Onepoto School,249.311,0.001,0.338,0.0,6.847
 1401,Opaheke School,575.576,0.218,0.71,187.215,7.112
 1402,Orakei School,471.992,0.147,0.802,188.903,5.774
-1403,Oranga School,655.65,0.04,0.436,0.0,5.893
+1403,Oranga School,655.65,0.04,0.43,0.0,5.893
 1404,Oratia School,627.356,0.002,0.83,3296.141,3.978
 1406,Orewa Beach School,522.659,0.059,0.677,309.799,4.883
 1407,Orewa Primary School,598.303,0.073,0.648,221.073,2.242
@@ -168,8 +168,8 @@ SchoolID,Org_Name,children_est,kids_share_unprotected_busy_crossing,kids_share_a
 1414,Paerata School,161.186,0.017,0.361,0.0,3.983
 1416,Pakuranga Heights School,518.613,0.0,0.347,0.0,6.869
 1418,Panama Road School,682.701,0.0,0.096,0.0,8.946
-1419,Panmure Bridge School,235.594,0.036,0.242,0.0,8.253
-1420,Panmure District School,332.37,0.065,0.983,156.405,7.482
+1419,Panmure Bridge School,235.594,0.036,0.231,0.0,8.253
+1420,Panmure District School,332.37,0.065,0.646,73.472,7.482
 1421,Papakura Central School,630.017,0.062,0.564,117.936,6.957
 1423,Papakura Normal School,970.783,0.012,0.79,243.355,7.297
 1426,Papatoetoe Central School,1148.036,0.02,0.511,0.0,7.946
@@ -187,7 +187,7 @@ SchoolID,Org_Name,children_est,kids_share_unprotected_busy_crossing,kids_share_a
 1444,Pomaria Road School,821.098,0.148,0.73,128.108,9.008
 1446,Ponsonby Primary School,279.082,0.13,0.733,22.782,2.814
 1447,Te Kura ki Hikurangi (Auckland),1105.481,0.068,0.411,0.0,7.645
-1448,Puhinui School,894.608,0.01,0.909,367.148,8.034
+1448,Puhinui School,894.608,0.01,0.549,300.544,8.034
 1450,Pukekohe East School,119.752,0.0,0.909,2066.795,3.604
 1451,Pukekohe Hill School,696.536,0.05,0.497,0.0,5.642
 1453,Pukekohe North School,951.138,0.113,0.346,9.769,8.925
@@ -196,7 +196,7 @@ SchoolID,Org_Name,children_est,kids_share_unprotected_busy_crossing,kids_share_a
 1458,Rānui Primary School,659.303,0.014,0.643,87.209,8.865
 1459,Redhill School,395.55,0.0,0.729,167.31,8.503
 1460,Redoubt North School,596.349,0.0,0.557,35.094,8.523
-1462,Remuera School,1007.261,0.067,0.767,517.841,3.148
+1462,Remuera School,1007.261,0.043,0.725,396.819,3.148
 1463,Richmond Road School,318.605,0.112,0.277,0.0,3.177
 1464,Riverhead School,610.544,0.012,0.736,583.844,2.541
 1465,Riverhills School,481.767,0.062,0.539,450.137,6.589
@@ -216,7 +216,7 @@ SchoolID,Org_Name,children_est,kids_share_unprotected_busy_crossing,kids_share_a
 1482,Silverdale School,1611.329,0.207,1.0,552.09,2.334
 1489,St Heliers School,670.289,0.067,0.552,0.0,2.099
 1499,St Leonards Road School,727.403,0.073,0.291,0.0,8.488
-1510,St Thomas School (Auckland),987.802,0.0,0.672,830.705,2.769
+1510,St Thomas School (Auckland),987.802,0.0,0.633,796.686,2.769
 1511,Stanhope Road School,897.691,0.188,0.828,23.166,4.871
 1512,Stanley Bay School,234.038,0.0,0.253,0.0,1.496
 1513,Stanmore Bay School,939.748,0.139,0.579,135.157,3.923
@@ -231,7 +231,7 @@ SchoolID,Org_Name,children_est,kids_share_unprotected_busy_crossing,kids_share_a
 1525,Takapuna School,501.819,0.067,0.693,0.0,4.682
 1526,Tāmaki School,328.189,0.454,0.686,0.0,9.468
 1528,Target Road School,1120.37,0.349,0.708,129.267,5.062
-1529,Taupaki School,140.098,0.0,0.864,421.014,5.046
+1529,Taupaki School,140.098,0.0,0.848,395.695,5.046
 1531,Peninsula Primary School,769.056,0.256,0.851,114.89,6.259
 1532,Te Hihi School,141.895,0.024,0.972,3099.886,4.813
 1534,Te Papapa School,608.921,0.402,0.718,215.536,7.492
@@ -271,7 +271,7 @@ SchoolID,Org_Name,children_est,kids_share_unprotected_busy_crossing,kids_share_a
 1592,Marina View School,430.475,0.408,0.67,0.0,3.836
 6741,Te Matauranga,472.039,0.0,0.221,0.0,9.213
 6759,Snells Beach Primary School,515.252,0.0,0.765,678.834,4.83
-6788,Hobsonville Point Primary School,878.912,0.21,0.72,118.407,1.871
+6788,Hobsonville Point Primary School,878.912,0.186,0.491,101.234,1.871
 6920,Gulf Harbour School,875.365,0.189,0.606,0.0,2.815
 6921,Point View School,835.945,0.015,0.993,680.06,2.978
 6922,Waiheke Primary School,320.375,0.033,0.999,1133.597,5.268
@@ -280,7 +280,7 @@ SchoolID,Org_Name,children_est,kids_share_unprotected_busy_crossing,kids_share_a
 6939,Kohia Terrace School,180.913,0.004,0.549,16.949,4.991
 6944,Randwick Park School,681.021,0.0,0.992,432.565,8.859
 6946,Oteha Valley School,937.735,0.0,0.738,201.587,4.198
-6947,The Gardens School,456.988,0.011,0.472,3.609,3.661
+6947,The Gardens School,456.988,0.011,0.445,0.0,3.661
 6955,Upper Harbour Primary School,744.404,0.0,0.42,0.0,2.69
 6959,Willowbank School (Howick),1027.647,0.005,0.589,172.186,4.437
 6960,Baverstock Oaks School,853.109,0.186,0.617,22.182,4.573
